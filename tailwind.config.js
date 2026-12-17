@@ -14,12 +14,13 @@ export default {
         muted: '#A7A7A2',
       },
       fontFamily: {
-        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['Manrope', 'system-ui', 'sans-serif'],
+        display: ['Peyda', 'Vazirmatn', 'system-ui', 'sans-serif'],
+        sans: ['Vazirmatn', 'Peyda', 'system-ui', 'sans-serif'],
       },
+      /* Persian script must never be tracked tightly — it breaks the joins. */
       letterSpacing: {
-        label: '0.24em',
-        wide2: '0.34em',
+        label: '0.02em',
+        wide2: '0.08em',
       },
       maxWidth: {
         shell: '1400px',

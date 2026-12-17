@@ -18,35 +18,33 @@ const readLayout = () => {
 
 function HeroCopy({ innerRef, className = '' }) {
   return (
-    <div ref={innerRef} className={`relative max-w-[680px] pl-6 lg:pl-8 ${className}`}>
-      <span className="absolute left-0 top-1 h-14 w-px bg-gold/70 lg:h-16" />
+    <div ref={innerRef} className={`relative max-w-[720px] ps-6 lg:ps-8 ${className}`}>
+      <span className="absolute start-0 top-1 h-14 w-px bg-gold/70 lg:h-16" />
 
       <div className="animate-hero-in" style={{ animationDelay: '80ms' }}>
-        <p className="label text-gold">Architecture that inspires</p>
+        <p className="label text-gold">معماری الهام‌بخش</p>
       </div>
 
       <h1
-        className="mt-6 animate-hero-in font-display text-[clamp(2.9rem,6vw,5.3rem)] font-light leading-[1.03] tracking-[-0.01em] text-white"
+        className="mt-5 animate-hero-in font-display text-[clamp(2.05rem,4.4vw,3.9rem)] font-medium leading-[1.45] text-white"
         style={{ animationDelay: '180ms' }}
       >
-        We Build
+        ما فضاهایی <em className="not-italic text-gold">ماندگار</em> می‌سازیم؛
         <br />
-        <em className="font-normal italic text-gold">Timeless Spaces.</em>
-        <br />
-        Built Around You.
+        متناسب با رؤیای شما.
       </h1>
 
       <p
-        className="mt-7 max-w-md animate-hero-in text-[14px] leading-relaxed text-white/70 lg:text-[15px]"
+        className="mt-6 max-w-lg animate-hero-in text-[15px] leading-[1.95] text-white/70 lg:text-[16px]"
         style={{ animationDelay: '300ms' }}
       >
-        From concept to completion, we craft extraordinary spaces that elevate living and stand the
-        test of time.
+        از نخستین ایده تا آخرین جزئیات اجرا، فضاهایی منحصربه‌فرد خلق می‌کنیم که کیفیت زندگی را
+        ارتقا می‌دهند و در گذر زمان ماندگار می‌مانند.
       </p>
 
       <div className="mt-9 animate-hero-in" style={{ animationDelay: '420ms' }}>
         <Button href="#featured-projects" variant="light">
-          Explore our work
+          مشاهده پروژه‌ها
         </Button>
       </div>
     </div>
@@ -119,10 +117,10 @@ export default function CinematicHero() {
       ref={sectionRef}
       className="relative w-full bg-night"
       style={{ height: stageHeight }}
-      aria-label="ARCOVA introduction"
+      aria-label="معرفی آرکووا"
     >
       <div className="sticky top-0 h-[100dvh] w-full overflow-hidden">
-        {/* Media stack — the poster holds the frame until the video can paint. */}
+        {/* لایه رسانه — تصویر پوستر تا آماده شدن ویدیو صحنه را نگه می‌دارد */}
         <div className="absolute inset-0">
           <div ref={layerRef} className="absolute -inset-[6%] will-change-transform">
             <img
@@ -153,37 +151,37 @@ export default function CinematicHero() {
           </div>
         </div>
 
-        {/* Cinematic grade for text legibility */}
+        {/* پرده سینمایی برای خوانایی متن */}
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0D0E] via-[#0B0D0E]/35 to-[#0A0C0D]/70" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0A0C0D]/90 via-[#0A0C0D]/30 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#0A0C0D]/90 via-[#0A0C0D]/30 to-transparent" />
 
-        {/* Hero copy — drifts and fades as the sequence advances */}
+        {/* متن هیرو — با پیشرفت توالی جابه‌جا و محو می‌شود */}
         <div ref={contentRef} className="absolute inset-0 z-20 will-change-[transform,opacity]">
           <div className="shell flex h-full items-end pb-28 pt-28 lg:pb-36">
             <HeroCopy />
           </div>
         </div>
 
-        {/* Scroll progress */}
-        <div className="absolute bottom-8 right-6 z-20 flex flex-col items-end gap-3 lg:bottom-10 lg:right-12">
+        {/* نشانگر پیشرفت */}
+        <div className="absolute bottom-8 end-6 z-20 flex flex-col items-end gap-3 lg:bottom-10 lg:end-12">
           <div className="flex items-center gap-3">
             <span
               ref={hintRef}
-              className="hidden text-[9px] font-semibold uppercase tracking-label text-white/55 sm:inline"
+              className="hidden text-[12px] text-white/55 sm:inline"
             >
-              {failed ? 'Sequence unavailable' : ready ? 'Scroll to explore' : 'Loading sequence'}
+              {failed ? 'ویدیو در دسترس نیست' : ready ? 'برای دیدن، اسکرول کنید' : 'در حال آماده‌سازی'}
             </span>
             <span
               ref={percentRef}
-              className="font-sans text-[11px] font-medium tabular-nums tracking-[0.18em] text-gold"
+              className="num font-sans text-[12.5px] font-medium text-gold"
             >
-              0%
+              ۰٪
             </span>
           </div>
           <div className="relative h-px w-40 overflow-hidden bg-white/20 sm:w-52">
             <span
               ref={barRef}
-              className="absolute inset-0 origin-left bg-gold"
+              className="absolute inset-0 origin-right bg-gold"
               style={{ transform: 'scaleX(0)' }}
             />
           </div>

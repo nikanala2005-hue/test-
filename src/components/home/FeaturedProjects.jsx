@@ -11,20 +11,20 @@ export default function FeaturedProjects() {
     <section id="featured-projects" className="scroll-mt-24 bg-ivory py-20 lg:py-28">
       <div className="shell">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
-          <Reveal className="lg:col-span-3 lg:pr-4">
+          <Reveal className="lg:col-span-3 lg:pe-4">
             <div className="flex items-center gap-3">
               <span className="h-px w-7 bg-gold-muted" />
-              <p className="label text-gold-muted">Featured projects</p>
+              <p className="label text-gold-muted">پروژه‌های منتخب</p>
             </div>
-            <h2 className="mt-6 font-display text-[clamp(2.2rem,3.4vw,3.15rem)] font-light leading-[1.08] text-ink">
-              Spaces
+            <h2 className="mt-6 font-display text-[clamp(1.75rem,2.8vw,2.5rem)] font-medium leading-[1.5] text-ink">
+              فضاهایی
               <br />
-              That Define
+              فراتر از
               <br />
-              Excellence
+              استانداردها
             </h2>
             <Button to="/projects" variant="outline-dark" className="mt-9">
-              View all projects
+              مشاهده همه پروژه‌ها
             </Button>
           </Reveal>
 

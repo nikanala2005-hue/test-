@@ -17,6 +17,23 @@ import {
 } from '../lib/store'
 import { projects as seedProjects } from '../data/content'
 import { CloseIcon } from '../components/Icons'
+import { faNum, faDateTime } from '../lib/format'
+
+/* Stored values stay in English (see store.js) — these are display labels only. */
+const statusLabels = {
+  New: 'جدید',
+  'In Review': 'در حال بررسی',
+  Contacted: 'تماس گرفته شد',
+  Archived: 'بایگانی‌شده',
+}
+
+/* Legacy English filter values kept in localStorage — mapped for display only. */
+const filterLabels = {
+  Residential: 'مسکونی',
+  Commercial: 'تجاری',
+  'Interior Design': 'طراحی داخلی',
+  'Luxury Villas': 'ویلاهای لوکس',
+}
 
 function Login({ onSuccess }) {
   const [code, setCode] = useState('')
@@ -25,24 +42,22 @@ function Login({ onSuccess }) {
   const submit = (event) => {
     event.preventDefault()
     if (signInAdmin(code)) onSuccess()
-    else setError('That access code is not recognised.')
+    else setError('این کد دسترسی شناسایی نشد.')
   }
 
   return (
     <section className="flex min-h-screen items-center bg-ink px-6 py-32 text-white">
-      <PageMeta title="Studio Dashboard — ARCOVA" description="ARCOVA studio administration." />
+      <PageMeta title="داشبورد استودیو — ARCOVA" description="مدیریت داخلی استودیو ARCOVA." />
       <div className="mx-auto w-full max-w-md">
-        <p className="label text-gold">Studio access</p>
-        <h1 className="mt-5 font-display text-4xl font-light">Dashboard</h1>
-        <p className="mt-4 text-[13px] leading-relaxed text-white/50">
-          This area is reserved for the ARCOVA team. Enter the studio access code to manage
-          inquiries, projects and site statistics.
+        <p className="label text-gold">ورود استودیو</p>
+        <h1 className="mt-5 font-display text-4xl font-medium leading-[1.4]">داشبورد</h1>
+        <p className="mt-4 text-[13px] leading-[1.9] text-white/50">
+          این بخش ویژه تیم ARCOVA است. کد دسترسی استودیو را وارد کنید تا درخواست‌ها، پروژه‌ها و آمار
+          سایت را مدیریت کنید.
         </p>
         <form onSubmit={submit} className="mt-8 space-y-4">
           <label className="block">
-            <span className="mb-2 block text-[9px] font-semibold uppercase tracking-[0.2em] text-white/40">
-              Access code
-            </span>
+            <span className="mb-2 block text-[11.5px] font-semibold text-white/40">کد دسترسی</span>
             <input
               type="password"
               value={code}
@@ -51,21 +66,25 @@ function Login({ onSuccess }) {
                 setError('')
               }}
               className="field-dark"
-              placeholder="Enter access code"
+              placeholder="کد دسترسی را وارد کنید"
               autoFocus
             />
           </label>
           {error && <p className="text-[12px] text-[#d9a48f]">{error}</p>}
           <button
             type="submit"
-            className="w-full bg-gold px-7 py-4 text-[10px] font-semibold uppercase tracking-label text-ink transition-colors hover:bg-[#caa974]"
+            className="w-full bg-gold px-7 py-4 text-[12px] font-semibold text-ink transition-colors hover:bg-[#caa974]"
           >
-            Enter dashboard
+            ورود به داشبورد
           </button>
         </form>
-        <p className="mt-6 border border-white/10 px-4 py-3 text-[11px] leading-relaxed text-white/35">
-          Preview access code: <span className="text-white/60">{ADMIN_PASSCODE}</span>. This is a
-          local preview gate; connect a secure authentication provider before publishing.
+        <p className="mt-6 border border-white/10 px-4 py-3 text-[11px] leading-[1.9] text-white/35">
+          کد دسترسی پیش‌نمایش:{' '}
+          <span className="text-white/60" dir="ltr">
+            {ADMIN_PASSCODE}
+          </span>
+          . این دروازه صرفاً برای پیش‌نمایش محلی است؛ پیش از انتشار، یک سرویس احراز هویت امن متصل
+          کنید.
         </p>
       </div>
     </section>
@@ -75,8 +94,8 @@ function Login({ onSuccess }) {
 const emptyProject = {
   title: '',
   location: '',
-  category: 'Residential Architecture',
-  filter: 'Residential',
+  category: 'معماری مسکونی',
+  filter: 'مسکونی',
   year: String(new Date().getFullYear()),
   area: '',
   image: '',
@@ -97,13 +116,13 @@ function Inquiries() {
   return (
     <div>
       <div className="flex items-center justify-between">
-        <h2 className="font-display text-2xl text-ink">Inquiries</h2>
-        <span className="text-[10px] uppercase tracking-[0.2em] text-ink/40">{list.length} total</span>
+        <h2 className="font-display text-2xl leading-[1.4] text-ink">درخواست‌ها</h2>
+        <span className="text-[11.5px] text-ink/40">{faNum(list.length)} مورد</span>
       </div>
 
       {list.length === 0 ? (
-        <p className="mt-8 border border-dashed border-ink/15 px-6 py-14 text-center text-[13px] text-ink/45">
-          No inquiries yet. Submissions from the contact form appear here.
+        <p className="mt-8 border border-dashed border-ink/15 px-6 py-14 text-center text-[13px] leading-[1.9] text-ink/45">
+          هنوز درخواستی ثبت نشده است. فرم‌های ارسال‌شده از صفحه تماس اینجا نمایش داده می‌شوند.
         </p>
       ) : (
         <ul className="mt-6 space-y-3">
@@ -118,7 +137,8 @@ function Inquiries() {
                     {inquiry.location ? ` · ${inquiry.location}` : ''}
                   </p>
                   <p className="mt-1 text-[10.5px] text-ink/35">
-                    {new Date(inquiry.createdAt).toLocaleString()} · ref {inquiry.id.slice(-6).toUpperCase()}
+                    {faDateTime(inquiry.createdAt)} · کد پیگیری{' '}
+                    <bdi>{inquiry.id.slice(-6).toUpperCase()}</bdi>
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
@@ -126,26 +146,26 @@ function Inquiries() {
                     value={inquiry.status}
                     onChange={(event) => changeStatus(inquiry.id, event.target.value)}
                     className="border border-ink/15 bg-transparent px-3 py-2 text-[11px] text-ink outline-none focus:border-gold-muted"
-                    aria-label={`Status for ${inquiry.fullName}`}
+                    aria-label={`وضعیت درخواست ${inquiry.fullName}`}
                   >
                     {inquiryStatuses.map((status) => (
                       <option key={status} value={status}>
-                        {status}
+                        {statusLabels[status] || status}
                       </option>
                     ))}
                   </select>
                   <button
                     type="button"
                     onClick={() => setOpenId(openId === inquiry.id ? null : inquiry.id)}
-                    className="border border-ink/15 px-3 py-2 text-[10px] uppercase tracking-[0.16em] text-ink/60 transition-colors hover:border-gold-muted hover:text-gold-muted"
+                    className="border border-ink/15 px-3 py-2 text-[11px] text-ink/60 transition-colors hover:border-gold-muted hover:text-gold-muted"
                   >
-                    {openId === inquiry.id ? 'Hide' : 'View'}
+                    {openId === inquiry.id ? 'بستن' : 'مشاهده'}
                   </button>
                   <button
                     type="button"
-                    aria-label="Delete inquiry"
+                    aria-label="حذف درخواست"
                     onClick={() => {
-                      if (window.confirm(`Delete the inquiry from ${inquiry.fullName}?`)) {
+                      if (window.confirm(`درخواست «${inquiry.fullName}» حذف شود؟`)) {
                         deleteInquiry(inquiry.id)
                         setVersion((value) => value + 1)
                       }
@@ -160,13 +180,19 @@ function Inquiries() {
               {openId === inquiry.id && (
                 <div className="mt-4 grid gap-4 border-t border-ink/10 pt-4 text-[12.5px] text-ink/70 sm:grid-cols-2">
                   <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-ink/40">Contact</p>
-                    <p className="mt-1">{inquiry.email}</p>
-                    {inquiry.phone && <p className="mt-0.5">{inquiry.phone}</p>}
+                    <p className="text-[11px] text-ink/40">اطلاعات تماس</p>
+                    <p className="mt-1">
+                      <bdi>{inquiry.email}</bdi>
+                    </p>
+                    {inquiry.phone && (
+                      <p className="mt-0.5">
+                        <bdi>{inquiry.phone}</bdi>
+                      </p>
+                    )}
                   </div>
                   <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-ink/40">Message</p>
-                    <p className="mt-1 whitespace-pre-line leading-relaxed">{inquiry.message}</p>
+                    <p className="text-[11px] text-ink/40">پیام</p>
+                    <p className="mt-1 whitespace-pre-line leading-[1.9]">{inquiry.message}</p>
                   </div>
                 </div>
               )}
@@ -231,14 +257,13 @@ function ProjectsAdmin() {
     <div className="grid gap-10 lg:grid-cols-12">
       <div className="lg:col-span-7">
         <div className="flex items-center justify-between">
-          <h2 className="font-display text-2xl text-ink">Added projects</h2>
-          <span className="text-[10px] uppercase tracking-[0.2em] text-ink/40">
-            {custom.length} custom
-          </span>
+          <h2 className="font-display text-2xl leading-[1.4] text-ink">پروژه‌های افزوده‌شده</h2>
+          <span className="text-[11.5px] text-ink/40">{faNum(custom.length)} پروژه</span>
         </div>
         {custom.length === 0 ? (
-          <p className="mt-6 border border-dashed border-ink/15 px-6 py-10 text-center text-[12.5px] text-ink/45">
-            No added projects yet. Use the form to publish a new project to the portfolio.
+          <p className="mt-6 border border-dashed border-ink/15 px-6 py-10 text-center text-[12.5px] leading-[1.9] text-ink/45">
+            هنوز پروژه‌ای افزوده نشده است. با همین فرم می‌توانید پروژه‌ای تازه را در نمونه‌کارها منتشر
+            کنید.
           </p>
         ) : (
           <ul className="mt-6 space-y-3">
@@ -256,46 +281,47 @@ function ProjectsAdmin() {
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-[13.5px] font-medium text-ink">{project.title}</p>
                   <p className="text-[11px] text-ink/45">
-                    {project.filter} · {project.location} · {project.year}
+                    {filterLabels[project.filter] || project.filter} · {project.location} ·{' '}
+                    <bdi>{faNum(project.year)}</bdi>
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => startEdit(project)}
-                  className="text-[10px] uppercase tracking-[0.16em] text-gold-muted hover:text-ink"
+                  className="text-[11px] text-gold-muted hover:text-ink"
                 >
-                  Edit
+                  ویرایش
                 </button>
                 <button
                   type="button"
                   onClick={() => {
-                    if (window.confirm(`Delete ${project.title}?`)) {
+                    if (window.confirm(`پروژه «${project.title}» حذف شود؟`)) {
                       deleteProject(project.slug)
                       setVersion((value) => value + 1)
                     }
                   }}
-                  className="text-[10px] uppercase tracking-[0.16em] text-ink/40 hover:text-[#9a3d2b]"
+                  className="text-[11px] text-ink/40 hover:text-[#9a3d2b]"
                 >
-                  Delete
+                  حذف
                 </button>
               </li>
             ))}
           </ul>
         )}
-        <p className="mt-6 text-[11px] leading-relaxed text-ink/40">
-          The featured studio projects are part of the site design and are maintained in code.
-          Projects published here appear immediately in the portfolio.
+        <p className="mt-6 text-[11px] leading-[1.9] text-ink/40">
+          پروژه‌های شاخص استودیو بخشی از طراحی سایت‌اند و در کد نگهداری می‌شوند. پروژه‌هایی که اینجا
+          منتشر می‌شوند، بلافاصله در صفحه نمونه‌کارها ظاهر می‌شوند.
         </p>
       </div>
 
       <form onSubmit={submit} className="lg:col-span-5">
-        <h2 className="font-display text-2xl text-ink">
-          {editing ? 'Edit project' : 'Add a project'}
+        <h2 className="font-display text-2xl leading-[1.4] text-ink">
+          {editing ? 'ویرایش پروژه' : 'افزودن پروژه'}
         </h2>
         <div className="mt-5 space-y-4">
           <input
             className="field"
-            placeholder="Project title *"
+            placeholder="عنوان پروژه *"
             value={form.title}
             onChange={update('title')}
             required
@@ -303,16 +329,16 @@ function ProjectsAdmin() {
           <div className="grid grid-cols-2 gap-4">
             <input
               className="field"
-              placeholder="Location *"
+              placeholder="موقعیت مکانی *"
               value={form.location}
               onChange={update('location')}
               required
             />
-            <input className="field" placeholder="Year" value={form.year} onChange={update('year')} />
+            <input className="field" placeholder="سال" value={form.year} onChange={update('year')} />
           </div>
           <div className="grid grid-cols-2 gap-4">
             <select className="field" value={form.filter} onChange={update('filter')}>
-              {['Residential', 'Commercial', 'Interior Design', 'Luxury Villas'].map((option) => (
+              {['مسکونی', 'تجاری', 'طراحی داخلی', 'ویلاهای لوکس'].map((option) => (
                 <option key={option} value={option}>
                   {option}
                 </option>
@@ -320,28 +346,34 @@ function ProjectsAdmin() {
             </select>
             <input
               className="field"
-              placeholder="Category label"
+              placeholder="برچسب دسته‌بندی"
               value={form.category}
               onChange={update('category')}
             />
           </div>
-          <input className="field" placeholder="Scale (e.g. 4,200 sq ft)" value={form.area} onChange={update('area')} />
           <input
             className="field"
-            placeholder="Image URL"
-            value={form.image}
-            onChange={update('image')}
+            placeholder="متراژ (مثلاً ۴٬۲۰۰ فوت مربع)"
+            value={form.area}
+            onChange={update('area')}
           />
           <input
             className="field"
-            placeholder="One-line summary"
+            placeholder="آدرس تصویر (URL)"
+            value={form.image}
+            onChange={update('image')}
+            dir="ltr"
+          />
+          <input
+            className="field"
+            placeholder="خلاصه یک‌خطی"
             value={form.summary}
             onChange={update('summary')}
           />
           <textarea
             className="field resize-none"
             rows={4}
-            placeholder="Description — separate paragraphs with a blank line"
+            placeholder="توضیحات — پاراگراف‌ها را با یک خط خالی از هم جدا کنید"
             value={form.descriptionText}
             onChange={update('descriptionText')}
           />
@@ -349,9 +381,9 @@ function ProjectsAdmin() {
         <div className="mt-5 flex items-center gap-4">
           <button
             type="submit"
-            className="bg-ink px-6 py-3.5 text-[10px] font-semibold uppercase tracking-label text-white transition-colors hover:bg-gold hover:text-ink"
+            className="bg-ink px-6 py-3.5 text-[12px] font-semibold text-white transition-colors hover:bg-gold hover:text-ink"
           >
-            {editing ? 'Save changes' : 'Publish project'}
+            {editing ? 'ذخیره تغییرات' : 'انتشار پروژه'}
           </button>
           {editing && (
             <button
@@ -360,12 +392,12 @@ function ProjectsAdmin() {
                 setEditing(null)
                 setForm(emptyProject)
               }}
-              className="text-[10px] uppercase tracking-[0.16em] text-ink/45 hover:text-ink"
+              className="text-[11px] text-ink/45 hover:text-ink"
             >
-              Cancel
+              انصراف
             </button>
           )}
-          {saved && <span className="text-[11px] text-gold-muted">Saved</span>}
+          {saved && <span className="text-[11px] text-gold-muted">ذخیره شد</span>}
         </div>
       </form>
     </div>
@@ -383,9 +415,9 @@ function Statistics() {
 
   return (
     <div className="max-w-2xl">
-      <h2 className="font-display text-2xl text-ink">Site statistics</h2>
-      <p className="mt-2 text-[12.5px] text-ink/50">
-        These figures appear in the statistics panel on the homepage and the About page.
+      <h2 className="font-display text-2xl leading-[1.4] text-ink">آمار سایت</h2>
+      <p className="mt-2 text-[12.5px] leading-[1.9] text-ink/50">
+        این اعداد در بخش آمار صفحه اصلی و صفحه «درباره ما» نمایش داده می‌شوند.
       </p>
       <div className="mt-7 space-y-4">
         {stats.map((stat) => (
@@ -397,13 +429,13 @@ function Statistics() {
               className="field"
               value={stat.value}
               onChange={update(stat.id, 'value')}
-              aria-label={`${stat.label} value`}
+              aria-label={`مقدار ${stat.label}`}
             />
             <input
               className="field"
               value={stat.suffix}
               onChange={update(stat.id, 'suffix')}
-              aria-label={`${stat.label} suffix`}
+              aria-label={`پسوند ${stat.label}`}
             />
           </div>
         ))}
@@ -415,11 +447,11 @@ function Statistics() {
           setSaved(true)
           setTimeout(() => setSaved(false), 2500)
         }}
-        className="mt-7 bg-ink px-6 py-3.5 text-[10px] font-semibold uppercase tracking-label text-white transition-colors hover:bg-gold hover:text-ink"
+        className="mt-7 bg-ink px-6 py-3.5 text-[12px] font-semibold text-white transition-colors hover:bg-gold hover:text-ink"
       >
-        Save statistics
+        ذخیره آمار
       </button>
-      {saved && <span className="ml-4 text-[11px] text-gold-muted">Saved</span>}
+      {saved && <span className="ms-4 text-[11px] text-gold-muted">ذخیره شد</span>}
     </div>
   )
 }
@@ -431,23 +463,23 @@ export default function Admin() {
   if (!authed) return <Login onSuccess={() => setAuthed(true)} />
 
   const tabs = [
-    { id: 'inquiries', label: 'Inquiries' },
-    { id: 'projects', label: 'Projects' },
-    { id: 'stats', label: 'Statistics' },
+    { id: 'inquiries', label: 'درخواست‌ها' },
+    { id: 'projects', label: 'پروژه‌ها' },
+    { id: 'stats', label: 'آمار' },
   ]
 
   return (
     <>
-      <PageMeta title="Studio Dashboard — ARCOVA" description="ARCOVA studio administration." />
+      <PageMeta title="داشبورد استودیو — ARCOVA" description="مدیریت داخلی استودیو ARCOVA." />
       <section className="bg-ink pb-12 pt-32 text-white">
         <div className="shell flex flex-wrap items-end justify-between gap-6">
           <div>
-            <p className="label text-gold">Studio dashboard</p>
-            <h1 className="mt-4 font-display text-[clamp(2.2rem,4vw,3.2rem)] font-light">
-              Good day, studio.
+            <p className="label text-gold">داشبورد استودیو</p>
+            <h1 className="mt-4 font-display text-[clamp(2.2rem,4vw,3.2rem)] font-medium leading-[1.4]">
+              روز بخیر، استودیو.
             </h1>
-            <p className="mt-2 text-[12px] text-white/45">
-              Manage inquiries, portfolio projects and the figures shown across the site.
+            <p className="mt-2 text-[12px] leading-[1.9] text-white/45">
+              درخواست‌ها، پروژه‌های نمونه‌کار و اعداد نمایش‌داده‌شده در سراسر سایت را مدیریت کنید.
             </p>
           </div>
           <button
@@ -456,9 +488,9 @@ export default function Admin() {
               signOutAdmin()
               setAuthed(false)
             }}
-            className="border border-white/25 px-5 py-3 text-[9.5px] uppercase tracking-[0.2em] text-white/70 transition-colors hover:border-gold hover:text-gold"
+            className="border border-white/25 px-5 py-3 text-[11px] text-white/70 transition-colors hover:border-gold hover:text-gold"
           >
-            Sign out
+            خروج
           </button>
         </div>
       </section>
@@ -471,7 +503,7 @@ export default function Admin() {
                 key={item.id}
                 type="button"
                 onClick={() => setTab(item.id)}
-                className={`text-[10px] font-semibold uppercase tracking-[0.2em] transition-colors ${
+                className={`text-[11.5px] font-semibold transition-colors ${
                   tab === item.id ? 'text-gold-muted' : 'text-ink/40 hover:text-ink'
                 }`}
               >

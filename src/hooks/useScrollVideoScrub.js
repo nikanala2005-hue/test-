@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { faNum } from '../lib/format'
 
 /**
  * Maps the scroll position inside `sectionRef` onto a frame of `videoRef`.
@@ -74,7 +75,7 @@ export default function useScrollVideoScrub({
       if (percent) {
         const value = Math.round(p * 100)
         if (value !== lastPercent) {
-          percent.textContent = `${value}%`
+          percent.textContent = `${faNum(value)}٪`
           lastPercent = value
         }
       }

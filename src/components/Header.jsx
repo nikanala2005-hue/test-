@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { navigation, socials, studio } from '../data/content'
 import { LogoMark, MenuIcon, CloseIcon, ArrowRight, socialIcons, MailIcon, PhoneIcon, PinIcon } from './Icons'
+import { faNum } from '../lib/format'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -37,25 +38,25 @@ export default function Header() {
         }`}
       >
         <div className="shell flex h-20 items-center justify-between gap-6 lg:h-[96px]">
-          <Link to="/" className="flex items-center gap-3.5" aria-label="ARCOVA home">
+          <Link to="/" className="flex items-center gap-3.5" aria-label="صفحه اصلی آرکووا">
             <LogoMark className="h-10 w-10 shrink-0 text-gold lg:h-11 lg:w-11" />
             <span className="flex flex-col">
-              <span className="font-display text-[22px] leading-none tracking-[0.32em] text-white lg:text-[25px]">
+              <span className="font-display text-[22px] leading-none tracking-[0.3em] text-white lg:text-[25px]">
                 ARCOVA
               </span>
-              <span className="mt-1.5 text-[7.5px] font-medium uppercase tracking-[0.3em] text-white/45 lg:text-[8px]">
-                Architecture &amp; Construction
+              <span className="mt-2 text-[10px] font-medium leading-none text-white/45 lg:text-[11px]">
+                {studio.tagline}
               </span>
             </span>
           </Link>
 
-          <nav className="hidden items-center gap-9 lg:flex" aria-label="Primary">
+          <nav className="hidden items-center gap-8 lg:flex" aria-label="منوی اصلی">
             {navigation.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 className={({ isActive }) =>
-                  `link-underline text-[10.5px] font-semibold uppercase tracking-[0.2em] transition-colors duration-300 ${
+                  `link-underline text-[13.5px] font-medium transition-colors duration-300 ${
                     isActive ? 'active text-gold' : 'text-white/75 hover:text-white'
                   }`
                 }
@@ -68,15 +69,15 @@ export default function Header() {
           <div className="flex items-center gap-3">
             <Link
               to="/contact"
-              className="hidden items-center gap-2.5 rounded-full border border-white/35 px-6 py-3 text-[9.5px] font-semibold uppercase tracking-[0.2em] text-white transition-all duration-500 hover:border-gold hover:text-gold sm:inline-flex"
+              className="hidden items-center gap-2.5 rounded-full border border-white/35 px-6 py-3 text-[12.5px] font-medium text-white transition-all duration-500 hover:border-gold hover:text-gold sm:inline-flex"
             >
-              Get in touch
-              <ArrowRight className="h-3 w-3" />
+              ارتباط با ما
+              <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
             </Link>
             <button
               type="button"
               onClick={() => setOpen(true)}
-              aria-label="Open menu"
+              aria-label="باز کردن منو"
               className="grid h-10 w-10 place-items-center rounded-full border border-white/30 text-white transition-colors duration-300 hover:border-gold hover:text-gold lg:h-11 lg:w-11"
             >
               <MenuIcon />
@@ -90,7 +91,7 @@ export default function Header() {
         />
       </header>
 
-      {/* Mobile / extended navigation drawer */}
+      {/* منوی موبایل و منوی کامل */}
       <div
         className={`fixed inset-0 z-[60] transition-opacity duration-500 ${
           open ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'
@@ -99,45 +100,45 @@ export default function Header() {
       >
         <button
           type="button"
-          aria-label="Close menu"
+          aria-label="بستن منو"
           className="absolute inset-0 bg-black/60 backdrop-blur-sm"
           onClick={() => setOpen(false)}
         />
         <aside
-          className={`absolute right-0 top-0 flex h-full w-full max-w-[420px] flex-col justify-between overflow-y-auto border-l border-white/10 bg-[#0C0F10] px-8 pb-10 pt-7 transition-transform duration-500 ease-silk ${
-            open ? 'translate-x-0' : 'translate-x-full'
+          className={`absolute end-0 top-0 flex h-full w-full max-w-[420px] flex-col justify-between overflow-y-auto border-s border-white/10 bg-[#0C0F10] px-8 pb-10 pt-7 transition-transform duration-500 ease-silk ${
+            open ? 'translate-x-0' : 'translate-x-full rtl:-translate-x-full'
           }`}
         >
           <div>
             <div className="flex items-center justify-between">
               <span className="flex items-center gap-3">
                 <LogoMark className="h-9 w-9 text-gold" />
-                <span className="font-display text-xl tracking-[0.32em] text-white">ARCOVA</span>
+                <span className="font-display text-xl tracking-[0.3em] text-white">ARCOVA</span>
               </span>
               <button
                 type="button"
                 onClick={() => setOpen(false)}
-                aria-label="Close menu"
+                aria-label="بستن منو"
                 className="grid h-10 w-10 place-items-center rounded-full border border-white/25 text-white transition-colors hover:border-gold hover:text-gold"
               >
                 <CloseIcon />
               </button>
             </div>
 
-            <nav className="mt-14 flex flex-col" aria-label="Menu">
+            <nav className="mt-14 flex flex-col" aria-label="منو">
               {navigation.map((item, index) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
                   className={({ isActive }) =>
-                    `group flex items-baseline justify-between border-b border-white/10 py-5 font-display text-3xl transition-colors duration-300 ${
+                    `group flex items-baseline justify-between border-b border-white/10 py-5 font-display text-2xl transition-colors duration-300 ${
                       isActive ? 'text-gold' : 'text-white hover:text-gold'
                     }`
                   }
                 >
                   <span>{item.label}</span>
-                  <span className="text-[9px] font-sans uppercase tracking-[0.24em] text-white/30">
-                    0{index + 1}
+                  <span className="text-[11px] font-sans text-white/30 num">
+                    {faNum(String(index + 1).padStart(2, '0'))}
                   </span>
                 </NavLink>
               ))}
@@ -145,19 +146,19 @@ export default function Header() {
           </div>
 
           <div className="mt-12 space-y-5 text-white/60">
-            <div className="flex items-center gap-3 text-[12.5px]">
+            <div className="flex items-center gap-3 text-[13.5px]">
               <MailIcon className="h-4 w-4 text-gold" />
-              <a href={`mailto:${studio.email}`} className="hover:text-white">
+              <a href={`mailto:${studio.email}`} className="hover:text-white" dir="ltr">
                 {studio.email}
               </a>
             </div>
-            <div className="flex items-center gap-3 text-[12.5px]">
+            <div className="flex items-center gap-3 text-[13.5px]">
               <PhoneIcon className="h-4 w-4 text-gold" />
               <a href={studio.phoneHref} className="hover:text-white">
-                {studio.phone}
+                <bdi>{studio.phone}</bdi>
               </a>
             </div>
-            <div className="flex items-start gap-3 text-[12.5px]">
+            <div className="flex items-start gap-3 text-[13.5px]">
               <PinIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
               <span>
                 {studio.address[0]}

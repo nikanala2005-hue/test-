@@ -11,15 +11,15 @@ export default function InsightsSection() {
         <Reveal className="lg:col-span-3">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-gold" />
-            <p className="label text-gold">Insights</p>
+            <p className="label text-gold">مجله معماری</p>
           </div>
-          <h2 className="mt-6 font-display text-[clamp(2.2rem,3.2vw,2.95rem)] font-light leading-[1.1] text-white">
-            Ideas. Trends.
+          <h2 className="mt-6 font-display text-[clamp(1.75rem,2.7vw,2.4rem)] font-medium leading-[1.5] text-white">
+            ایده‌ها، روندها
             <br />
-            Inspiration.
+            و الهام
           </h2>
           <Button to="/insights" variant="outline-light" className="mt-9">
-            View all articles
+            مشاهده همه مقالات
           </Button>
         </Reveal>
 
@@ -36,15 +36,13 @@ export default function InsightsSection() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent opacity-70" />
                 </div>
-                <p className="mt-5 text-[9.5px] uppercase tracking-[0.2em] text-white/40">
-                  {article.date}
-                </p>
-                <h3 className="mt-2.5 max-w-[280px] font-display text-[19px] leading-snug text-white transition-colors duration-300 group-hover:text-gold">
+                <p className="mt-5 text-[11.5px] text-white/40">{article.date}</p>
+                <h3 className="mt-2.5 max-w-[300px] font-display text-[18px] font-medium leading-[1.6] text-white transition-colors duration-300 group-hover:text-gold">
                   {article.title}
                 </h3>
-                <span className="mt-4 inline-flex items-center gap-2 text-[9.5px] font-semibold uppercase tracking-[0.22em] text-gold">
-                  Read more
-                  <ArrowRight className="h-3 w-3 transition-transform duration-500 group-hover:translate-x-1" />
+                <span className="mt-4 inline-flex items-center gap-2 text-[12px] font-medium text-gold">
+                  ادامه مطلب
+                  <ArrowRight className="h-3 w-3 transition-transform duration-500 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
                 </span>
               </Link>
             </Reveal>

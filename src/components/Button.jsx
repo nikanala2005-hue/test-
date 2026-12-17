@@ -20,13 +20,13 @@ export default function Button({
   onClick,
   disabled,
 }) {
-  const classes = `group inline-flex items-center justify-center gap-3 px-7 py-4 text-[10px] font-semibold uppercase tracking-label transition-all duration-500 ease-silk disabled:cursor-not-allowed disabled:opacity-50 ${styles[variant] || styles.light} ${className}`
+  const classes = `group inline-flex items-center justify-center gap-3 px-7 py-4 text-[12.5px] font-medium leading-none transition-all duration-500 ease-silk disabled:cursor-not-allowed disabled:opacity-50 ${styles[variant] || styles.light} ${className}`
 
   const content = (
     <>
       <span>{children}</span>
       {arrow && (
-        <ArrowRight className="h-3.5 w-3.5 transition-transform duration-500 ease-silk group-hover:translate-x-1" />
+        <ArrowRight className="h-3.5 w-3.5 transition-transform duration-500 ease-silk group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
       )}
     </>
   )
@@ -45,6 +45,7 @@ export default function Button({
       <a
         href={href}
         className={classes}
+        onClick={onClick}
         {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
       >
         {content}

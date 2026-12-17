@@ -7,7 +7,7 @@ function Wireframe() {
   return (
     <svg
       viewBox="0 0 260 220"
-      className="pointer-events-none absolute -right-6 bottom-0 hidden h-52 w-60 text-white/[0.13] sm:block"
+      className="pointer-events-none absolute -end-6 bottom-0 hidden h-52 w-60 text-white/[0.13] sm:block"
       fill="none"
       stroke="currentColor"
       strokeWidth="0.8"
@@ -25,34 +25,38 @@ export default function Footer() {
     <footer className="relative overflow-hidden bg-night text-white">
       <div className="shell relative grid gap-14 py-20 lg:grid-cols-12 lg:gap-10 lg:py-24">
         <div className="lg:col-span-4">
-          <h2 className="max-w-[320px] font-display text-[clamp(2.1rem,3.4vw,3.1rem)] font-light leading-[1.1] text-white">
-            Let&rsquo;s Build
+          <h2 className="max-w-[340px] font-display text-[clamp(1.9rem,3vw,2.7rem)] font-medium leading-[1.45] text-white">
+            بیایید فضایی
             <br />
-            Something
+            متفاوت خلق
             <br />
-            Extraordinary
+            کنیم
           </h2>
           <Button to="/contact" variant="gold" className="mt-9">
-            Start your project
+            شروع پروژه شما
           </Button>
         </div>
 
-        <div className="lg:col-span-4 lg:pl-6">
-          <ul className="space-y-6 text-[13px] leading-relaxed text-white/70">
+        <div className="lg:col-span-4 lg:ps-6">
+          <ul className="space-y-6 text-[14px] leading-[1.9] text-white/70">
             <li className="flex items-start gap-3.5">
-              <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-              <a href={`mailto:${studio.email}`} className="transition-colors hover:text-white">
+              <MailIcon className="mt-1 h-4 w-4 shrink-0 text-gold" />
+              <a
+                href={`mailto:${studio.email}`}
+                className="transition-colors hover:text-white"
+                dir="ltr"
+              >
                 {studio.email}
               </a>
             </li>
             <li className="flex items-start gap-3.5">
-              <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+              <PhoneIcon className="mt-1 h-4 w-4 shrink-0 text-gold" />
               <a href={studio.phoneHref} className="transition-colors hover:text-white">
-                {studio.phone}
+                <bdi>{studio.phone}</bdi>
               </a>
             </li>
             <li className="flex items-start gap-3.5">
-              <PinIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+              <PinIcon className="mt-1 h-4 w-4 shrink-0 text-gold" />
               <span>
                 {studio.address[0]}
                 <br />
@@ -61,9 +65,7 @@ export default function Footer() {
             </li>
           </ul>
 
-          <p className="mt-9 text-[9.5px] font-semibold uppercase tracking-[0.24em] text-white/40">
-            Follow us
-          </p>
+          <p className="mt-9 text-[12px] font-medium text-white/40">ما را دنبال کنید</p>
           <div className="mt-4 flex items-center gap-2.5">
             {socials.map((social) => {
               const Icon = socialIcons[social.label]
@@ -84,11 +86,11 @@ export default function Footer() {
         </div>
 
         <div className="relative lg:col-span-4">
-          <Link to="/" className="inline-flex items-center gap-3" aria-label="ARCOVA home">
+          <Link to="/" className="inline-flex items-center gap-3" aria-label="صفحه اصلی آرکووا">
             <LogoMark className="h-9 w-9 text-gold" />
             <span className="font-display text-[26px] tracking-[0.3em] text-white">ARCOVA</span>
           </Link>
-          <p className="mt-6 max-w-[280px] text-[13px] leading-relaxed text-white/50">
+          <p className="mt-6 max-w-[300px] text-[13.5px] leading-[1.95] text-white/50">
             {studio.description}
           </p>
           <Wireframe />
@@ -96,14 +98,14 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="shell flex flex-col gap-3 py-6 text-[9px] font-medium uppercase tracking-[0.2em] text-white/35 sm:flex-row sm:items-center sm:justify-between">
-          <span>&copy; 2026 ARCOVA. All rights reserved.</span>
+        <div className="shell flex flex-col gap-3 py-6 text-[12px] text-white/35 sm:flex-row sm:items-center sm:justify-between">
+          <span>&copy; ۱۴۰۵ ARCOVA. تمامی حقوق محفوظ است.</span>
           <div className="flex items-center gap-8">
             <Link to="/privacy" className="transition-colors hover:text-white/70">
-              Privacy Policy
+              حریم خصوصی
             </Link>
             <Link to="/terms" className="transition-colors hover:text-white/70">
-              Terms of Service
+              شرایط استفاده
             </Link>
           </div>
         </div>

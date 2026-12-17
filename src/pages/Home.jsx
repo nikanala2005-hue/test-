@@ -11,8 +11,8 @@ export default function Home() {
   return (
     <>
       <PageMeta
-        title="ARCOVA — Architecture & Construction"
-        description="We build timeless spaces, built around you. Residential and commercial architecture, construction, interiors and project management from concept to completion."
+        title="ARCOVA — معماری و ساخت‌وساز"
+        description="ما فضاهایی ماندگار می‌سازیم؛ متناسب با رؤیای شما. معماری، ساخت، طراحی داخلی و مدیریت پروژه از ایده تا اجرا."
       />
       <CinematicHero />
       <StatsBar stats={getStats()} />

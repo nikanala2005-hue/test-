@@ -7,7 +7,7 @@ export default function PageHero({ label, title, description, image, children })
         className="absolute inset-0 h-full w-full object-cover"
         fetchpriority="high"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#0B0D0E]/92 via-[#0B0D0E]/65 to-[#0B0D0E]/25" />
+      <div className="absolute inset-0 bg-gradient-to-l from-[#0B0D0E]/92 via-[#0B0D0E]/65 to-[#0B0D0E]/25" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D0E] via-transparent to-[#0B0D0E]/40" />
 
       <div className="shell relative">
@@ -15,11 +15,11 @@ export default function PageHero({ label, title, description, image, children })
           <span className="h-px w-8 bg-gold" />
           <p className="label text-gold">{label}</p>
         </div>
-        <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.6rem,5.4vw,4.8rem)] font-light leading-[1.05] text-white">
+        <h1 className="mt-6 max-w-4xl font-display text-[clamp(2rem,4.4vw,3.8rem)] font-medium leading-[1.35] text-white">
           {title}
         </h1>
         {description && (
-          <p className="mt-6 max-w-xl text-[14.5px] leading-relaxed text-white/65">{description}</p>
+          <p className="mt-6 max-w-xl text-[15px] leading-[1.95] text-white/65">{description}</p>
         )}
         {children}
       </div>

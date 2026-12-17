@@ -4,25 +4,26 @@ import Reveal from '../components/Reveal'
 import Button from '../components/Button'
 import { history, team } from '../data/content'
 import { getStats } from '../lib/store'
+import { faNum } from '../lib/format'
 
 const img = (id, w = 1600) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`
 
 const principles = [
   {
-    label: 'Philosophy',
-    title: 'Restraint is the ultimate luxury',
-    text: 'We remove until only the essential remains. Proportion, light and material do the work that decoration never can.',
+    label: 'فلسفه',
+    title: 'خویشتن‌داری، غایی‌ترین تجمل است',
+    text: 'آن‌قدر حذف می‌کنیم تا تنها ضروری باقی بماند. تناسبات، نور و مصالح همان کاری را انجام می‌دهند که تزیین هرگز از عهده‌اش برنمی‌آید.',
   },
   {
-    label: 'Mission',
-    title: 'Build what outlives the trend',
-    text: 'To design and construct spaces of enduring quality — places that serve their owners beautifully today and still feel right in fifty years.',
+    label: 'مأموریت',
+    title: 'ساختن آنچه از گذر مد فراتر می‌رود',
+    text: 'طراحی و اجرای فضاهایی با کیفیت ماندگار — مکان‌هایی که امروز زیبا به مالکان خود خدمت می‌کنند و پنجاه سال بعد هم همچنان درست حس می‌شوند.',
   },
   {
-    label: 'Vision',
-    title: 'A quieter standard for the built world',
-    text: 'To prove that considered, low-impact architecture can be the most desirable architecture, one project at a time.',
+    label: 'چشم‌انداز',
+    title: 'استانداردی آرام‌تر برای جهانِ ساخته‌شده',
+    text: 'اثبات اینکه معماریِ اندیشیده و کم‌اثر می‌تواند مطلوب‌ترین معماری باشد؛ پروژه‌ای پس از پروژه‌ای.',
   },
 ]
 
@@ -32,20 +33,20 @@ export default function About() {
   return (
     <>
       <PageMeta
-        title="About — ARCOVA Architecture & Construction"
-        description="A New York studio of architects, builders and designers creating timeless residential and commercial architecture since 2011."
+        title="درباره ما — آرکووا | معماری و ساخت‌وساز"
+        description="استودیویی در نیویورک از معماران، سازندگان و طراحان که از سال ۲۰۱۱ میلادی معماری مسکونی و تجاریِ ماندگار می‌آفرینند."
       />
 
       <PageHero
-        label="About ARCOVA"
+        label="درباره آرکووا"
         title={
           <>
-            Architecture
+            معماری
             <br />
-            With Intention.
+            اندیشیده.
           </>
         }
-        description="A studio of architects, builders and designers working as one team — from the first sketch to the final detail."
+        description="استودیویی از معماران، سازندگان و طراحان که همچون یک تیم واحد کار می‌کنند — از نخستین اسکیس تا واپسین جزئیات."
         image={img('1518005020951-eccb494ad742', 2200)}
       />
 
@@ -54,25 +55,25 @@ export default function About() {
           <Reveal className="lg:col-span-3">
             <div className="flex items-center gap-3">
               <span className="h-px w-7 bg-gold-muted" />
-              <p className="label text-gold-muted">The studio</p>
+              <p className="label text-gold-muted">استودیو</p>
             </div>
           </Reveal>
           <Reveal className="lg:col-span-9" delay={100}>
-            <p className="max-w-3xl font-display text-[clamp(1.6rem,2.7vw,2.4rem)] font-light leading-[1.35] text-ink">
-              ARCOVA was founded on a simple conviction: that the spaces we inhabit shape the lives
-              we lead. We design and build with patience, precision and a deep respect for place.
+            <p className="max-w-3xl font-display text-[clamp(1.6rem,2.7vw,2.4rem)] font-medium leading-[1.5] text-ink">
+              آرکووا بر باوری ساده بنیان شد: فضاهایی که در آن‌ها زندگی می‌کنیم، زندگی‌ای را که
+              می‌سازیم شکل می‌دهد. ما با صبر، دقت و احترامی عمیق به مکان طراحی و اجرا می‌کنیم.
             </p>
-            <div className="mt-10 grid gap-8 text-[14px] leading-relaxed text-ink/65 sm:grid-cols-2">
+            <div className="mt-10 grid gap-8 text-[14px] leading-[1.9] text-ink/65 sm:grid-cols-2">
               <p>
-                Our studio brings architecture, interiors and construction under one roof. That
-                integration is deliberate — it removes the gaps where ambition usually leaks away
-                between drawing and building. The person who designed your stair is the person who
-                signs off its handrail.
+                استودیوی ما معماری، طراحی داخلی و ساخت‌وساز را زیر یک سقف گرد هم آورده است. این
+                یکپارچگی آگاهانه است — شکاف‌هایی را از میان برمی‌دارد که جاه‌طلبی معمولاً در
+                فاصله‌ی نقشه و اجرا از میان می‌رود. کسی که پله‌ی شما را طراحی کرده، همان کسی است
+                که نهاییِ نرده‌ی آن را تأیید می‌کند.
               </p>
               <p>
-                Over fifteen years we have completed more than 320 projects across the United
-                States, from hillside houses in California to a LEED Platinum tower in Midtown. The
-                scale changes; the standard does not.
+                در این پانزده سال بیش از ۳۲۰ پروژه در سراسر ایالات متحده به پایان رسانده‌ایم؛ از
+                خانه‌های دامنه‌ای کالیفرنیا تا برج LEED Platinum در میدتاون. مقیاس تغییر می‌کند؛
+                استاندارد هرگز.
               </p>
             </div>
           </Reveal>
@@ -84,10 +85,10 @@ export default function About() {
           {principles.map((item, index) => (
             <Reveal key={item.label} delay={index * 110} className="border-t border-white/12 pt-8">
               <p className="label text-gold">{item.label}</p>
-              <h2 className="mt-5 font-display text-2xl font-light leading-snug text-white">
+              <h2 className="mt-5 font-display text-2xl font-medium leading-[1.5] text-white">
                 {item.title}
               </h2>
-              <p className="mt-4 text-[13px] leading-relaxed text-white/55">{item.text}</p>
+              <p className="mt-4 text-[13px] leading-[1.9] text-white/55">{item.text}</p>
             </Reveal>
           ))}
         </div>
@@ -96,7 +97,7 @@ export default function About() {
       <section className="relative overflow-hidden bg-ink">
         <img
           src={img('1600607687939-ce8a6c25118c', 2200)}
-          alt="Interior of a contemporary ARCOVA residence with warm oak and stone"
+          alt="نمای داخلی یک اقامتگاه معاصر آرکووا با بلوط گرم و سنگ"
           className="h-[420px] w-full object-cover lg:h-[520px]"
           loading="lazy"
         />
@@ -104,13 +105,13 @@ export default function About() {
         <div className="absolute inset-0 flex items-center">
           <div className="shell">
             <Reveal>
-              <p className="label text-gold">In our words</p>
-              <blockquote className="mt-6 max-w-3xl font-display text-[clamp(1.7rem,3.4vw,2.9rem)] font-light leading-[1.3] text-white">
-                &ldquo;A building should feel inevitable — as though it could not have been placed
-                anywhere else, or made any other way.&rdquo;
+              <p className="label text-gold">به قلم ما</p>
+              <blockquote className="mt-6 max-w-3xl font-display text-[clamp(1.7rem,3.4vw,2.9rem)] font-medium leading-[1.5] text-white">
+                «یک ساختمان باید اجتناب‌ناپذیر حس شود — گویی نمی‌شد آن را در هیچ جای دیگری
+                نشاند و به هیچ گونه دیگری ساخت.»
               </blockquote>
-              <p className="mt-6 text-[11px] uppercase tracking-[0.22em] text-white/50">
-                Elena Marchetti — Founding Principal
+              <p className="mt-6 text-[12px] leading-[1.8] text-white/50">
+                النا مارکتی — بنیان‌گذار و مدیر ارشد
               </p>
             </Reveal>
           </div>
@@ -122,12 +123,12 @@ export default function About() {
           <Reveal className="lg:col-span-3">
             <div className="flex items-center gap-3">
               <span className="h-px w-7 bg-gold-muted" />
-              <p className="label text-gold-muted">Our history</p>
+              <p className="label text-gold-muted">مسیر ما</p>
             </div>
-            <h2 className="mt-6 font-display text-[clamp(2rem,3vw,2.8rem)] font-light leading-[1.1] text-ink">
-              Fifteen years
+            <h2 className="mt-6 font-display text-[clamp(2rem,3vw,2.8rem)] font-medium leading-[1.4] text-ink">
+              پانزده سال
               <br />
-              of building
+              ساخت‌وساز
             </h2>
           </Reveal>
           <div className="lg:col-span-9">
@@ -139,12 +140,12 @@ export default function About() {
                   delay={index * 70}
                   className="grid gap-2 border-b border-ink/10 py-6 sm:grid-cols-[110px_1fr] sm:gap-8"
                 >
-                  <span className="font-display text-xl text-gold-muted">{item.year}</span>
+                  <span className="num font-display text-xl text-gold-muted">{item.year}</span>
                   <div>
-                    <h3 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+                    <h3 className="text-[13px] font-semibold leading-[1.8] text-ink">
                       {item.title}
                     </h3>
-                    <p className="mt-2 max-w-lg text-[13px] leading-relaxed text-ink/55">
+                    <p className="mt-2 max-w-lg text-[14px] leading-[1.9] text-ink/55">
                       {item.text}
                     </p>
                   </div>
@@ -160,12 +161,12 @@ export default function About() {
           <Reveal>
             <div className="flex items-center gap-3">
               <span className="h-px w-7 bg-gold" />
-              <p className="label text-gold">The people</p>
+              <p className="label text-gold">تیم ما</p>
             </div>
-            <h2 className="mt-6 max-w-xl font-display text-[clamp(2rem,3.2vw,2.9rem)] font-light leading-[1.1]">
-              A small studio
+            <h2 className="mt-6 max-w-xl font-display text-[clamp(2rem,3.2vw,2.9rem)] font-medium leading-[1.4]">
+              استودیویی کوچک
               <br />
-              with a long memory
+              با حافظه‌ای بلند
             </h2>
           </Reveal>
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -174,9 +175,7 @@ export default function About() {
                 <div className="group border border-white/12 p-7 transition-colors duration-500 hover:border-gold/45">
                   <span className="font-display text-4xl text-gold/80">{member.initials}</span>
                   <h3 className="mt-8 font-display text-xl text-white">{member.name}</h3>
-                  <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-white/40">
-                    {member.role}
-                  </p>
+                  <p className="mt-2 text-[11.5px] leading-[1.8] text-white/40">{member.role}</p>
                 </div>
               </Reveal>
             ))}
@@ -185,11 +184,11 @@ export default function About() {
           <div className="mt-14 grid grid-cols-2 gap-8 border-t border-white/10 pt-10 lg:grid-cols-4">
             {stats.map((stat) => (
               <div key={stat.id}>
-                <p className="font-display text-4xl text-white">
-                  {stat.value}
+                <p className="num font-display text-4xl text-white">
+                  {faNum(stat.value)}
                   {stat.suffix}
                 </p>
-                <p className="mt-2 text-[10.5px] tracking-wide text-white/45">{stat.label}</p>
+                <p className="mt-2 text-[11.5px] leading-[1.8] text-white/45">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -199,13 +198,13 @@ export default function About() {
       <section className="bg-ivory py-20 lg:py-24">
         <div className="shell flex flex-col items-start justify-between gap-8 border border-ink/10 px-8 py-12 md:flex-row md:items-center lg:px-12">
           <div>
-            <p className="label text-gold-muted">Begin a conversation</p>
-            <h2 className="mt-4 max-w-lg font-display text-[clamp(1.8rem,3vw,2.6rem)] font-light leading-tight text-ink">
-              Tell us about the place you want to create.
+            <p className="label text-gold-muted">آغاز گفت‌وگو</p>
+            <h2 className="mt-4 max-w-lg font-display text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-[1.5] text-ink">
+              از مکانی که می‌خواهید بسازید، برایمان بگویید.
             </h2>
           </div>
           <Button to="/contact" variant="gold">
-            Start your project
+            شروع پروژه شما
           </Button>
         </div>
       </section>

@@ -75,7 +75,7 @@ export function saveProject(project) {
   const record = {
     ...project,
     slug,
-    filter: project.filter || 'Residential',
+    filter: project.filter || 'مسکونی',
     titlePosition: 'bottom',
     gallery: project.gallery || [],
     description: project.description || [],
@@ -99,8 +99,9 @@ export function slugify(value) {
   return String(value)
     .toLowerCase()
     .trim()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/(^-|-$)/g, '')
+    .replace(/\u200c/g, '-')
+    .replace(/[^\p{L}\p{N}]+/gu, '-')
+    .replace(/^-+|-+$/g, '')
 }
 
 /* ----------------------------------- stats ----------------------------------- */

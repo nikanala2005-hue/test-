@@ -11,18 +11,18 @@ export default function ServicesSection() {
         <Reveal className="lg:col-span-4">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-gold" />
-            <p className="label text-gold">Our services</p>
+            <p className="label text-gold">خدمات ما</p>
           </div>
-          <h2 className="mt-6 font-display text-[clamp(2.2rem,3.4vw,3.15rem)] font-light leading-[1.08] text-white">
-            End-to-End
+          <h2 className="mt-6 font-display text-[clamp(1.75rem,2.8vw,2.5rem)] font-medium leading-[1.5] text-white">
+            راهکارهای
             <br />
-            Solutions
+            جامع
           </h2>
-          <p className="mt-6 max-w-[280px] text-[13.5px] leading-relaxed text-white/55">
-            Integrated expertise across every stage of design and construction.
+          <p className="mt-6 max-w-[300px] text-[14.5px] leading-[1.95] text-white/55">
+            تخصص یکپارچه در تمام مراحل طراحی و ساخت.
           </p>
           <Button to="/services" variant="outline-light" className="mt-9">
-            Explore services
+            مشاهده خدمات
           </Button>
         </Reveal>
 
@@ -42,10 +42,10 @@ export default function ServicesSection() {
                   <span className="text-gold transition-transform duration-500 ease-silk group-hover:-translate-y-0.5">
                     <Icon className="h-7 w-7" />
                   </span>
-                  <h3 className="mt-6 text-[11px] font-semibold uppercase leading-relaxed tracking-[0.16em] text-white">
+                  <h3 className="mt-6 text-[13.5px] font-medium leading-[1.7] text-white">
                     {service.short}
                   </h3>
-                  <p className="mt-3 text-[11.5px] leading-relaxed text-white/45">{service.blurb}</p>
+                  <p className="mt-3 text-[12.5px] leading-[1.85] text-white/45">{service.blurb}</p>
                 </Link>
               </Reveal>
             )

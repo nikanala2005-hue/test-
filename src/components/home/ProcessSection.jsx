@@ -6,7 +6,7 @@ function Blueprint() {
   return (
     <svg
       viewBox="0 0 700 420"
-      className="pointer-events-none absolute -right-10 top-0 hidden h-full w-[58%] text-ink/[0.10] lg:block"
+      className="pointer-events-none absolute -end-10 top-0 hidden h-full w-[58%] text-ink/[0.10] lg:block"
       fill="none"
       stroke="currentColor"
       strokeWidth="0.9"
@@ -30,31 +30,31 @@ export default function ProcessSection() {
         <Reveal className="lg:col-span-4">
           <div className="flex items-center gap-3">
             <span className="h-px w-7 bg-gold-muted" />
-            <p className="label text-gold-muted">Our process</p>
+            <p className="label text-gold-muted">مراحل همکاری</p>
           </div>
-          <h2 className="mt-6 font-display text-[clamp(2.1rem,3.2vw,2.95rem)] font-light leading-[1.1] text-ink">
-            A Seamless Journey
+          <h2 className="mt-6 font-display text-[clamp(1.75rem,2.7vw,2.4rem)] font-medium leading-[1.5] text-ink">
+            مسیری یکپارچه
             <br />
-            From Vision to Reality
+            از ایده تا اجرا
           </h2>
           <Button to="/services#process" variant="outline-dark" className="mt-9">
-            How we work
+            نحوه همکاری ما
           </Button>
         </Reveal>
 
         <div className="lg:col-span-8 lg:pt-2">
           <div className="relative">
-            <span className="absolute bottom-4 left-[17px] top-4 w-px bg-ink/15 lg:bottom-auto lg:left-0 lg:right-0 lg:top-[18px] lg:h-px lg:w-auto" />
+            <span className="absolute bottom-4 start-[17px] top-4 w-px bg-ink/15 lg:bottom-auto lg:left-0 lg:right-0 lg:top-[18px] lg:h-px lg:w-auto" />
             <ol className="relative grid gap-10 lg:grid-cols-5 lg:gap-4">
               {processSteps.map((step, index) => (
-                <Reveal as="li" key={step.number} delay={index * 100} className="relative pl-14 lg:pl-0">
-                  <span className="absolute left-0 top-0 grid h-9 w-9 place-items-center rounded-full border border-gold bg-ivory text-[10.5px] font-semibold tracking-wide text-gold-muted lg:relative lg:mb-7">
+                <Reveal as="li" key={step.number} delay={index * 100} className="relative ps-14 lg:ps-0">
+                  <span className="absolute start-0 top-0 grid h-9 w-9 place-items-center rounded-full border border-gold bg-ivory text-[12px] font-medium text-gold-muted num lg:relative lg:mb-7">
                     {step.number}
                   </span>
-                  <h3 className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-ink lg:mt-0">
+                  <h3 className="text-[14px] font-medium leading-[1.7] text-ink lg:mt-0">
                     {step.title}
                   </h3>
-                  <p className="mt-3 max-w-[170px] text-[12.5px] leading-relaxed text-ink/55">
+                  <p className="mt-2.5 max-w-[190px] text-[13px] leading-[1.9] text-ink/55">
                     {step.description}
                   </p>
                 </Reveal>

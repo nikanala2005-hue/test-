@@ -2,6 +2,80 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ------------------------------ Persian fonts ------------------------------ */
+/* Peyda — headings · Vazirmatn — body. Both self-hosted, swap on load. */
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/Peyda-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/Peyda-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/Peyda-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/Peyda-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/Peyda-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -9,7 +83,31 @@
 
   body {
     @apply bg-ivory font-sans text-ink antialiased;
+    font-size: 15px;
+    line-height: 1.9;
     text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+
+  /* Persian must never inherit tight tracking from a Latin-first design. */
+  p,
+  li,
+  a,
+  span,
+  label,
+  button,
+  input,
+  textarea,
+  select {
+    letter-spacing: normal;
   }
 
   ::selection {
@@ -30,12 +128,6 @@
   ::-webkit-scrollbar-thumb:hover {
     background: #92764f;
   }
-
-  h1,
-  h2,
-  h3 {
-    text-wrap: balance;
-  }
 }
 
 @layer components {
@@ -44,7 +136,7 @@
   }
 
   .label {
-    @apply text-[10px] font-semibold uppercase tracking-label;
+    @apply text-[11px] font-medium leading-[1.8];
   }
 
   .hairline-gold {
@@ -64,18 +156,25 @@
   }
 
   .field {
-    @apply w-full border border-ink/15 bg-transparent px-4 py-3.5 text-[14px] text-ink outline-none transition-colors duration-300 placeholder:text-ink/35 focus:border-gold-muted;
+    @apply w-full border border-ink/15 bg-transparent px-4 py-3.5 text-[14px] leading-[1.9] text-ink outline-none transition-colors duration-300 placeholder:text-ink/35 focus:border-gold-muted;
   }
 
   select.field {
-    padding-right: 2.75rem;
+    padding-inline-end: 2.75rem;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23111416' stroke-opacity='0.45' stroke-width='1.2'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
-    background-position: right 1rem center;
+    background-position: left 1rem center;
   }
 
   .field-dark {
-    @apply w-full border border-white/15 bg-white/[0.02] px-4 py-3.5 text-[14px] text-white outline-none transition-colors duration-300 placeholder:text-white/30 focus:border-gold;
+    @apply w-full border border-white/15 bg-white/[0.02] px-4 py-3.5 text-[14px] leading-[1.9] text-white outline-none transition-colors duration-300 placeholder:text-white/30 focus:border-gold;
+  }
+
+  select.field-dark {
+    padding-inline-end: 2.75rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23ffffff' stroke-opacity='0.5' stroke-width='1.2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: left 1rem center;
   }
 
   .link-underline {
@@ -84,7 +183,7 @@
   .link-underline::after {
     content: '';
     position: absolute;
-    left: 0;
+    inset-inline-start: 0;
     bottom: -4px;
     height: 1px;
     width: 100%;
@@ -97,6 +196,15 @@
   .link-underline.active::after {
     transform: scaleX(1);
     transform-origin: left;
+  }
+
+  /* Brand wordmark keeps its Latin tracking; Persian text never does. */
+  .wordmark {
+    @apply font-display tracking-[0.3em];
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
   }
 }
 
