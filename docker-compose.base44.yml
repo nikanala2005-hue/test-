@@ -1,0 +1,26 @@
+services:
+  web:
+    image: node:22-alpine
+    working_dir: /workspace
+    ports:
+      - "3000:3000"
+    volumes:
+      - ${BASE44_PROJECT_ROOT}:/workspace
+      - arcova_node_modules:/workspace/node_modules
+    environment:
+      - BASE44_PREVIEW_MODE
+      - __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS
+    command:
+      - sh
+      - -ec
+      - npm install --prefer-offline --no-audit --no-fund && exec npm run dev -- --host 0.0.0.0 --port 3000
+    restart: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1:3000/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 120s
+
+volumes:
+  arcova_node_modules:
