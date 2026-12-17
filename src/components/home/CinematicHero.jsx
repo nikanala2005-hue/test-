@@ -6,8 +6,8 @@ import useScrollVideoScrub from '../../hooks/useScrollVideoScrub'
 const SCROLL_LENGTH = { desktop: 200, tablet: 170, mobile: 130 }
 
 const MEDIA = {
-  desktop: { src: '/video/hero-scrub.mp4', poster: '/video/hero-poster.jpg' },
-  mobile: { src: '/video/hero-scrub-mobile.mp4', poster: '/video/hero-poster.jpg' },
+  desktop: { src: '/video/hero-scrub-2.mp4', poster: '/video/hero-poster-2.jpg' },
+  mobile: { src: '/video/hero-scrub-2-mobile.mp4', poster: '/video/hero-poster-2.jpg' },
 }
 
 const readLayout = () => {
