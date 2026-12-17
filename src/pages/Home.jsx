@@ -1,5 +1,5 @@
 import PageMeta from '../components/PageMeta'
-import Hero from '../components/home/Hero'
+import CinematicHero from '../components/home/CinematicHero'
 import StatsBar from '../components/StatsBar'
 import FeaturedProjects from '../components/home/FeaturedProjects'
 import ServicesSection from '../components/home/ServicesSection'
@@ -14,7 +14,7 @@ export default function Home() {
         title="ARCOVA — Architecture & Construction"
         description="We build timeless spaces, built around you. Residential and commercial architecture, construction, interiors and project management from concept to completion."
       />
-      <Hero />
+      <CinematicHero />
       <StatsBar stats={getStats()} />
       <FeaturedProjects />
       <ServicesSection />
