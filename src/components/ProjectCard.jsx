@@ -5,6 +5,7 @@ export default function ProjectCard({ project, className = '', titleTop = false,
   return (
     <Link
       to={`/projects/${project.slug}`}
+      data-category={project.filter}
       className={`group relative block overflow-hidden bg-ink2 ${className}`}
       aria-label={`مشاهده پروژه ${project.title}`}
     >

@@ -46,6 +46,7 @@ export default function Projects() {
                   type="button"
                   onClick={() => setFilter(option)}
                   aria-pressed={filter === option}
+                  data-filter={option}
                   className={`text-[13px] font-medium transition-colors duration-300 ${
                     filter === option ? 'text-gold-muted' : 'text-ink/45 hover:text-ink'
                   }`}
@@ -54,7 +55,7 @@ export default function Projects() {
                 </button>
               ))}
             </div>
-            <p className="text-[12px] font-medium text-ink/40">
+            <p className="text-[12px] font-medium text-ink/40" data-project-count>
               {faNum(visible.length)} پروژه
             </p>
           </div>

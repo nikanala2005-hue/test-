@@ -118,11 +118,12 @@ export default function CinematicHero() {
       className="relative w-full bg-night"
       style={{ height: stageHeight }}
       aria-label="معرفی آرکووا"
+      data-hero
     >
       <div className="sticky top-0 h-[100dvh] w-full overflow-hidden">
         {/* لایه رسانه — تصویر پوستر تا آماده شدن ویدیو صحنه را نگه می‌دارد */}
         <div className="absolute inset-0">
-          <div ref={layerRef} className="absolute -inset-[6%] will-change-transform">
+          <div ref={layerRef} data-hero-layer className="absolute -inset-[6%] will-change-transform">
             <img
               src={media.poster}
               alt=""
@@ -133,6 +134,7 @@ export default function CinematicHero() {
             <video
               key={media.src}
               ref={videoRef}
+              data-hero-video
               src={media.src}
               poster={media.poster}
               muted
@@ -156,7 +158,7 @@ export default function CinematicHero() {
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#0A0C0D]/90 via-[#0A0C0D]/30 to-transparent" />
 
         {/* متن هیرو — با پیشرفت توالی جابه‌جا و محو می‌شود */}
-        <div ref={contentRef} className="absolute inset-0 z-20 will-change-[transform,opacity]">
+        <div ref={contentRef} data-hero-content className="absolute inset-0 z-20 will-change-[transform,opacity]">
           <div className="shell flex h-full items-end pb-28 pt-28 lg:pb-36">
             <HeroCopy />
           </div>
@@ -167,12 +169,14 @@ export default function CinematicHero() {
           <div className="flex items-center gap-3">
             <span
               ref={hintRef}
+              data-hero-hint
               className="hidden text-[12px] text-white/55 sm:inline"
             >
               {failed ? 'ویدیو در دسترس نیست' : ready ? 'برای دیدن، اسکرول کنید' : 'در حال آماده‌سازی'}
             </span>
             <span
               ref={percentRef}
+              data-hero-percent
               className="num font-sans text-[12.5px] font-medium text-gold"
             >
               ۰٪
@@ -181,6 +185,7 @@ export default function CinematicHero() {
           <div className="relative h-px w-40 overflow-hidden bg-white/20 sm:w-52">
             <span
               ref={barRef}
+              data-hero-bar
               className="absolute inset-0 origin-right bg-gold"
               style={{ transform: 'scaleX(0)' }}
             />

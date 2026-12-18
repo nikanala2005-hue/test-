@@ -198,6 +198,7 @@ export default function Contact() {
                     <Field label="نام و نام خانوادگی *" error={errors.fullName}>
                       <input
                         type="text"
+                        name="fullName"
                         className="field"
                         value={values.fullName}
                         onChange={update('fullName')}
@@ -209,6 +210,7 @@ export default function Contact() {
                     <Field label="ایمیل *" error={errors.email}>
                       <input
                         type="email"
+                        name="email"
                         className="field"
                         value={values.email}
                         onChange={update('email')}
@@ -221,6 +223,7 @@ export default function Contact() {
                     <Field label="شماره تماس" error={errors.phone}>
                       <input
                         type="tel"
+                        name="phone"
                         className="field"
                         value={values.phone}
                         onChange={update('phone')}
@@ -232,6 +235,7 @@ export default function Contact() {
                     <Field label="موقعیت پروژه">
                       <input
                         type="text"
+                        name="location"
                         className="field"
                         value={values.location}
                         onChange={update('location')}
@@ -240,6 +244,7 @@ export default function Contact() {
                     </Field>
                     <Field label="نوع پروژه *" error={errors.projectType}>
                       <select
+                        name="projectType"
                         className="field appearance-none"
                         value={values.projectType}
                         onChange={update('projectType')}
@@ -255,6 +260,7 @@ export default function Contact() {
                     </Field>
                     <Field label="بازه بودجه تقریبی">
                       <select
+                        name="budget"
                         className="field appearance-none"
                         value={values.budget}
                         onChange={update('budget')}
@@ -270,6 +276,7 @@ export default function Contact() {
                     <Field label="درباره پروژه بنویسید *" error={errors.message} className="sm:col-span-2">
                       <textarea
                         rows={5}
+                        name="message"
                         className="field resize-none"
                         value={values.message}
                         onChange={update('message')}

@@ -25,7 +25,7 @@ function CountUp({ value, suffix = '', start }) {
   }, [start, value])
 
   return (
-    <span className="num">
+    <span className="num" data-countup={value} data-suffix={suffix}>
       {faNum(display)}
       {suffix}
     </span>

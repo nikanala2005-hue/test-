@@ -62,6 +62,7 @@ export default function Insights() {
                   type="button"
                   onClick={() => setCategory(item)}
                   aria-pressed={category === item}
+                  data-category={item}
                   className={`text-[12px] font-semibold transition-colors duration-300 ${
                     category === item ? 'text-gold-muted' : 'text-ink/45 hover:text-ink'
                   }`}
@@ -73,6 +74,7 @@ export default function Insights() {
             <label className="flex w-full items-center gap-3 border border-ink/15 px-4 py-3 lg:w-[300px]">
               <SearchIcon className="h-4 w-4 text-ink/40" />
               <input
+                id="insights-search"
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
@@ -85,7 +87,13 @@ export default function Insights() {
 
           {featured && (
             <Reveal className="mt-10">
-              <Link to={`/insights/${featured.slug}`} className="group grid gap-6 lg:grid-cols-12 lg:items-center">
+              <Link
+                to={`/insights/${featured.slug}`}
+                className="group grid gap-6 lg:grid-cols-12 lg:items-center"
+                data-featured
+                data-category={featured.category}
+                data-search={`${featured.title} ${featured.excerpt} ${featured.category}`}
+              >
                 <div className="overflow-hidden lg:col-span-7">
                   <img
                     src={featured.hero}
@@ -116,7 +124,12 @@ export default function Insights() {
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((article, index) => (
               <Reveal key={article.slug} delay={index * 90}>
-                <Link to={`/insights/${article.slug}`} className="group block">
+                <Link
+                  to={`/insights/${article.slug}`}
+                  className="group block"
+                  data-category={article.category}
+                  data-search={`${article.title} ${article.excerpt} ${article.category}`}
+                >
                   <div className="overflow-hidden">
                     <img
                       src={article.image}
