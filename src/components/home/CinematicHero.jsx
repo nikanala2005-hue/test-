@@ -26,7 +26,7 @@ function HeroCopy({ innerRef, className = '' }) {
       </div>
 
       <h1
-        className="mt-5 animate-hero-in font-display text-[clamp(2.05rem,4.4vw,3.9rem)] font-medium leading-[1.45] text-white"
+        className="relative top-7 mt-5 animate-hero-in font-display text-[clamp(2.05rem,4.4vw,3.9rem)] font-medium leading-[1.45] text-white sm:top-8 lg:top-9"
         style={{ animationDelay: '180ms' }}
       >
         ما فضاهایی <em className="not-italic text-gold">ماندگار</em> می‌سازیم؛

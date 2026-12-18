@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { socials, studio } from '../data/content'
+import { footerContact, socials, studio } from '../data/content'
 import { LogoMark, MailIcon, PhoneIcon, PinIcon, socialIcons } from './Icons'
 import Button from './Button'
 
@@ -51,16 +51,20 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-3.5">
               <PhoneIcon className="mt-1 h-4 w-4 shrink-0 text-gold" />
-              <a href={studio.phoneHref} className="transition-colors hover:text-white">
-                <bdi>{studio.phone}</bdi>
+              <a
+                href={footerContact.phoneHref}
+                className="transition-colors hover:text-white"
+                aria-label="تماس تلفنی با آرکووا"
+              >
+                <bdi dir="ltr">{footerContact.phone}</bdi>
               </a>
             </li>
             <li className="flex items-start gap-3.5">
               <PinIcon className="mt-1 h-4 w-4 shrink-0 text-gold" />
               <span>
-                {studio.address[0]}
+                {footerContact.address[0]}
                 <br />
-                {studio.address[1]}
+                {footerContact.address[1]}
               </span>
             </li>
           </ul>
