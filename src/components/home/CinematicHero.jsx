@@ -19,9 +19,9 @@ const readLayout = () => {
 function HeroCopy({ innerRef, className = '' }) {
   return (
     <div ref={innerRef} className={`relative max-w-[720px] ps-6 lg:ps-8 ${className}`}>
-      <span className="absolute start-0 top-1 h-14 w-px bg-gold/70 lg:h-16" />
+      <span className="absolute start-0 top-1 h-14 w-px bg-gold/70 lg:top-[19px] lg:h-16" />
 
-      <div className="animate-hero-in" style={{ animationDelay: '80ms' }}>
+      <div className="relative animate-hero-in lg:top-[15px]" style={{ animationDelay: '80ms' }}>
         <p className="label text-gold">معماری الهام‌بخش</p>
       </div>
 
