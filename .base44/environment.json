@@ -1,0 +1,13 @@
+{
+  "previewPort": 3000,
+  "healthPath": "/",
+  "startCommand": "docker compose -f docker-compose.base44.yml up -d",
+  "notes": "Next.js 15 dev server inside node:22. SQLite database at prisma/dev.db (gitignored). The container syncs dependencies, runs `prisma generate`, `prisma db push` and the idempotent seed on every start.",
+  "secrets": [
+    {
+      "name": "AUTH_SECRET",
+      "description": "HMAC key used to sign customer session cookies. A development placeholder ships in .env.base44-defaults; set a real value in the Secrets dashboard before any production deployment.",
+      "requiredAtBoot": false
+    }
+  ]
+}

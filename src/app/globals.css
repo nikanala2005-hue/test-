@@ -1,0 +1,151 @@
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('/fonts/CormorantGaramond-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --header-h: 116px;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink antialiased;
+    font-feature-settings: 'ss01';
+  }
+
+  ::selection {
+    @apply bg-ink text-cream-100;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight;
+    line-height: 1.6;
+  }
+
+  :focus-visible {
+    outline: 2px solid #3a2922;
+    outline-offset: 3px;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .container-luxe {
+    @apply mx-auto w-full max-w-8xl px-5 sm:px-6 lg:px-10;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 whitespace-nowrap border text-[13px] font-medium transition-all duration-300 ease-luxe disabled:cursor-not-allowed disabled:opacity-50;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-primary {
+    @apply btn border-ink-900 bg-ink-900 px-7 py-3.5 text-cream-100 hover:border-ink-700 hover:bg-ink-700;
+  }
+
+  .btn-outline {
+    @apply btn border-ink-900 bg-transparent px-7 py-3.5 text-ink-900 hover:bg-ink-900 hover:text-cream-100;
+  }
+
+  .btn-ghost {
+    @apply btn border-line bg-transparent px-5 py-2.5 text-ink hover:border-ink hover:bg-cream-100;
+  }
+
+  .btn-cream {
+    @apply btn border-cream-100 bg-cream-100 px-7 py-3.5 text-ink-900 hover:border-white hover:bg-white;
+  }
+
+  .field {
+    @apply w-full border border-line bg-white px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-muted/70 focus:border-ink-900;
+  }
+
+  .label {
+    @apply mb-2 block text-[12px] font-medium text-ink;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase text-muted;
+    letter-spacing: 0.28em;
+  }
+
+  .section-title {
+    @apply text-2xl font-semibold text-ink sm:text-3xl;
+  }
+
+  .link-underline {
+    position: relative;
+  }
+
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 0;
+    background: currentColor;
+    transition: width 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .link-underline:hover::after {
+    width: 100%;
+  }
+
+  .skeleton {
+    @apply animate-soft-pulse bg-cream-200;
+  }
+
+  .hairline {
+    @apply border-line;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
