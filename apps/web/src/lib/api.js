@@ -1,6 +1,11 @@
+import { isStaticDemo, staticRequest } from '../static/api-static';
+
 const BASE = '/api';
 
-async function request(path, { method = 'GET', body } = {}) {
+async function request(path, options = {}) {
+  // The static demo build ships a JSON snapshot instead of a server.
+  if (isStaticDemo()) return staticRequest(path, options);
+  const { method = 'GET', body } = options;
   const res = await fetch(BASE + path, {
     method,
     credentials: 'include',

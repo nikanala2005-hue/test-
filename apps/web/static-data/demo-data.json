@@ -1,0 +1,6095 @@
+{
+ "generatedAt": "2026-12-20T15:43:04.350Z",
+ "demoAccounts": [
+  {
+   "email": "admin@autodrive.ir",
+   "password": "Admin@12345",
+   "role": "admin"
+  },
+  {
+   "email": "user@autodrive.ir",
+   "password": "User@12345",
+   "role": "customer"
+  }
+ ],
+ "categories": [
+  {
+   "id": 1,
+   "slug": "brakes",
+   "name": "ترمزها",
+   "description": "دیسک، لنت و کالیپر ترمز با استانداردهای ایمنی جهانی.",
+   "image": "/images/products/disc.jpg",
+   "productCount": 3
+  },
+  {
+   "id": 2,
+   "slug": "filters",
+   "name": "فیلترها",
+   "description": "فیلتر هوا، روغن و کابین برای تنفس سالم موتور.",
+   "image": "/images/products/airfilter.jpg",
+   "productCount": 1
+  },
+  {
+   "id": 3,
+   "slug": "suspension",
+   "name": "سیستم تعلیق",
+   "description": "کمک فنر، فنر لول و قطعات تعلیق برای سواری پایدار.",
+   "image": "/images/products/shock.jpg",
+   "productCount": 1
+  },
+  {
+   "id": 4,
+   "slug": "engine",
+   "name": "قطعات موتور",
+   "description": "شمع، تسمه تایم و قطعات اصلی موتور.",
+   "image": "/images/products/plugs.svg",
+   "productCount": 1
+  },
+  {
+   "id": 5,
+   "slug": "exhaust",
+   "name": "اگزوز",
+   "description": "اگزوز اسپرت و منیفولد با صدای اصیل.",
+   "image": "/images/products/exhaust.jpg",
+   "productCount": 1
+  },
+  {
+   "id": 6,
+   "slug": "lighting",
+   "name": "چراغ و روشنایی",
+   "description": "چراغ جلو، لامپ LED و زنون با نوردهی بالا.",
+   "image": "/images/products/headlight.svg",
+   "productCount": 2
+  },
+  {
+   "id": 7,
+   "slug": "battery",
+   "name": "باتری",
+   "description": "باتری‌های سیلد و AGM با گارانتی معتبر.",
+   "image": "/images/products/battery.svg",
+   "productCount": 1
+  },
+  {
+   "id": 8,
+   "slug": "wheels",
+   "name": "رینگ و لاستیک",
+   "description": "رینگ آلومینیومی و لاستیک‌های عملکردی.",
+   "image": "/images/products/rim.svg",
+   "productCount": 1
+  },
+  {
+   "id": 9,
+   "slug": "body",
+   "name": "قطعات بدنه",
+   "description": "آینه، سپر و قطعات بدنه با رنگ کارخانه.",
+   "image": "/images/products/mirror.svg",
+   "productCount": 1
+  },
+  {
+   "id": 10,
+   "slug": "accessories",
+   "name": "لوازم جانبی خودرو",
+   "description": "لوازم مراقبت، ابزار و تجهیزات خودرو.",
+   "image": "/images/products/accessory.svg",
+   "productCount": 1
+  },
+  {
+   "id": 11,
+   "slug": "drivetrain",
+   "name": "سیستم انتقال قدرت",
+   "description": "کیت کلاچ، دیسک و بلبرینگ انتقال قدرت.",
+   "image": "/images/products/clutch.svg",
+   "productCount": 1
+  },
+  {
+   "id": 12,
+   "slug": "oils",
+   "name": "روغن و روانکارها",
+   "description": "روغن موتور و روانکارهای تمام‌سنتتیک.",
+   "image": "/images/products/oil.svg",
+   "productCount": 1
+  }
+ ],
+ "brands": [
+  {
+   "id": 7,
+   "slug": "bilstein",
+   "name": "Bilstein",
+   "logoText": "Bilstein",
+   "description": "کمک فنرهای عملکردی برای رانندگی دقیق.",
+   "country": "آلمان",
+   "productCount": 1
+  },
+  {
+   "id": 2,
+   "slug": "bosch",
+   "name": "Bosch",
+   "logoText": "Bosch",
+   "description": "تأمین‌کننده اصلی قطعات برقی و مصرفی خودرو.",
+   "country": "آلمان",
+   "productCount": 2
+  },
+  {
+   "id": 1,
+   "slug": "brembo",
+   "name": "Brembo",
+   "logoText": "Brembo",
+   "description": "پیشرو جهانی در سیستم‌های ترمز عملکردی.",
+   "country": "ایتالیا",
+   "productCount": 3
+  },
+  {
+   "id": 9,
+   "slug": "castrol",
+   "name": "Castrol",
+   "logoText": "Castrol",
+   "description": "روانکارهای موتوری با فرمول مسابقه‌ای.",
+   "country": "انگلستان",
+   "productCount": 1
+  },
+  {
+   "id": 6,
+   "slug": "flowmaster",
+   "name": "Flowmaster",
+   "logoText": "Flowmaster",
+   "description": "اگزوزهای اسپرت با آکوستیک اختصاصی.",
+   "country": "آمریکا",
+   "productCount": 1
+  },
+  {
+   "id": 4,
+   "slug": "kn",
+   "name": "K&N",
+   "logoText": "K&N",
+   "description": "فیلترهای هوای قابل شست‌وشو با جریان بالا.",
+   "country": "آمریکا",
+   "productCount": 1
+  },
+  {
+   "id": 5,
+   "slug": "kyb",
+   "name": "KYB",
+   "logoText": "KYB",
+   "description": "کمک فنر و سیستم تعلیق OEM.",
+   "country": "ژاپن",
+   "productCount": 0
+  },
+  {
+   "id": 3,
+   "slug": "ngk",
+   "name": "NGK",
+   "logoText": "NGK",
+   "description": "تخصص در شمع و سنسورهای احتراق.",
+   "country": "ژاپن",
+   "productCount": 1
+  },
+  {
+   "id": 8,
+   "slug": "philips",
+   "name": "Philips",
+   "logoText": "Philips",
+   "description": "روشنایی خودرو با فناوری LED.",
+   "country": "هلند",
+   "productCount": 1
+  },
+  {
+   "id": 11,
+   "slug": "rtx",
+   "name": "RTX",
+   "logoText": "RTX",
+   "description": "رینگ‌های آلومینیومی سبک و مقاوم.",
+   "country": "کانادا",
+   "productCount": 1
+  },
+  {
+   "id": 10,
+   "slug": "sachs",
+   "name": "Sachs",
+   "logoText": "Sachs",
+   "description": "کلاچ و قطعات انتقال قدرت.",
+   "country": "آلمان",
+   "productCount": 1
+  },
+  {
+   "id": 12,
+   "slug": "valeo",
+   "name": "Valeo",
+   "logoText": "Valeo",
+   "description": "روشنایی و سیستم‌های الکترونیکی خودرو.",
+   "country": "فرانسه",
+   "productCount": 2
+  }
+ ],
+ "vehicles": [
+  {
+   "make": "BMW",
+   "models": [
+    {
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "model": "520i",
+     "yearFrom": 2017,
+     "yearTo": 2022
+    },
+    {
+     "model": "X3",
+     "yearFrom": 2018,
+     "yearTo": 2023
+    }
+   ]
+  },
+  {
+   "make": "Hyundai",
+   "models": [
+    {
+     "model": "Sonata",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    }
+   ]
+  },
+  {
+   "make": "Iran Khodro",
+   "models": [
+    {
+     "model": "Dena",
+     "yearFrom": 2012,
+     "yearTo": 2021
+    },
+    {
+     "model": "Samand",
+     "yearFrom": 2003,
+     "yearTo": 2019
+    }
+   ]
+  },
+  {
+   "make": "Kia",
+   "models": [
+    {
+     "model": "Cerato",
+     "yearFrom": 2015,
+     "yearTo": 2020
+    },
+    {
+     "model": "Sportage",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    }
+   ]
+  },
+  {
+   "make": "Mercedes-Benz",
+   "models": [
+    {
+     "model": "C200",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "model": "E250",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    }
+   ]
+  },
+  {
+   "make": "Peugeot",
+   "models": [
+    {
+     "model": "206",
+     "yearFrom": 2005,
+     "yearTo": 2012
+    },
+    {
+     "model": "405",
+     "yearFrom": 1995,
+     "yearTo": 2003
+    },
+    {
+     "model": "Pars",
+     "yearFrom": 2003,
+     "yearTo": 2011
+    }
+   ]
+  },
+  {
+   "make": "Renault",
+   "models": [
+    {
+     "model": "L90",
+     "yearFrom": 2007,
+     "yearTo": 2013
+    },
+    {
+     "model": "Sandero",
+     "yearFrom": 2013,
+     "yearTo": 2018
+    }
+   ]
+  },
+  {
+   "make": "Saipa",
+   "models": [
+    {
+     "model": "Quick",
+     "yearFrom": 2009,
+     "yearTo": 2019
+    },
+    {
+     "model": "Shahin",
+     "yearFrom": 2019,
+     "yearTo": 2023
+    }
+   ]
+  },
+  {
+   "make": "Toyota",
+   "models": [
+    {
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    },
+    {
+     "model": "Corolla",
+     "yearFrom": 2014,
+     "yearTo": 2022
+    },
+    {
+     "model": "Land Cruiser",
+     "yearFrom": 2010,
+     "yearTo": 2021
+    }
+   ]
+  }
+ ],
+ "banners": [
+  {
+   "id": 1,
+   "title": "پیشنهاد محدود زمانی",
+   "subtitle": "تا ۱۸٪ تخفیف",
+   "text": "روی قطعات عملکردی منتخب",
+   "image": "/images/banner-brakes.jpg",
+   "ctaLabel": "همین حالا خرید کنید",
+   "ctaLink": "/shop?discounted=1",
+   "position": "promo"
+  },
+  {
+   "id": 2,
+   "title": "برندهای برتر، کیفیت تضمین‌شده",
+   "subtitle": "قطعاتی که عملکرد خودرو را افزایش می‌دهند.",
+   "text": "بیش از ۲۰ برند معتبر جهانی در یک فروشگاه",
+   "image": "/images/banner-brands.jpg",
+   "ctaLabel": "مشاهده بیشتر",
+   "ctaLink": "/brands",
+   "position": "promo"
+  }
+ ],
+ "reviews": [
+  {
+   "id": 10,
+   "author_name": "فاطمه زارعی",
+   "rating": 5,
+   "title": "اصل",
+   "comment": "بارکد و هولوگرام سالم بود. ارسال سریع.",
+   "created_at": "2026-12-18T15:08:00.857Z",
+   "product_name": "روغن موتور کاسترول EDGE 5W-30",
+   "product_slug": "castrol-edge-5w30-oil"
+  },
+  {
+   "id": 5,
+   "author_name": "نگار احمدی",
+   "rating": 5,
+   "title": "سواری متحول شد",
+   "comment": "جاده‌های ناهموار کاملاً محسوس بهتر شد. ارزش خرید دارد.",
+   "created_at": "2026-12-17T15:08:00.857Z",
+   "product_name": "کمک فنر بیلشتاین B6",
+   "product_slug": "bilstein-b6-shock-absorber"
+  },
+  {
+   "id": 8,
+   "author_name": "مریم حسینی",
+   "rating": 5,
+   "title": "سبک و شیک",
+   "comment": "وزنش کم است و ظاهر خودرو را کاملاً عوض کرد.",
+   "created_at": "2026-12-15T15:08:00.857Z",
+   "product_name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+   "product_slug": "rtx-alloy-wheel-17"
+  },
+  {
+   "id": 1,
+   "author_name": "امیر رضایی",
+   "rating": 5,
+   "title": "کیفیت فوق‌العاده",
+   "comment": "بعد از نصب تفاوت ترمزگیری کاملاً حس می‌شود. بسته‌بندی هم سالم رسید.",
+   "created_at": "2026-12-14T15:08:00.857Z",
+   "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+   "product_slug": "brembo-xtra-brake-disc-front"
+  },
+  {
+   "id": 9,
+   "author_name": "بهنام قاسمی",
+   "rating": 5,
+   "title": "استارت سریع",
+   "comment": "مصرف سوخت کمی بهتر شد و موتور نرم‌تر کار می‌کند.",
+   "created_at": "2026-12-12T15:08:00.857Z",
+   "product_name": "شمع ایریدیم NGK",
+   "product_slug": "ngk-iridium-spark-plug"
+  },
+  {
+   "id": 3,
+   "author_name": "محمد کریمی",
+   "rating": 4,
+   "title": "بی‌صدا و نرم",
+   "comment": "گرد و غبار رینگ خیلی کمتر شده. فقط قیمت کمی بالاست.",
+   "created_at": "2026-12-11T15:08:00.857Z",
+   "product_name": "لنت ترمز جلو برمبو",
+   "product_slug": "brembo-front-brake-pads"
+  },
+  {
+   "id": 6,
+   "author_name": "علی صادقی",
+   "rating": 4,
+   "title": "نوردهی عالی",
+   "comment": "نور سفید و یکنواخت. نصبش نیم ساعت وقت گرفت.",
+   "created_at": "2026-12-09T15:08:00.857Z",
+   "product_name": "لامپ LED فیلیپس H7 اولتینون",
+   "product_slug": "philips-led-h7-ultinon"
+  },
+  {
+   "id": 2,
+   "author_name": "سارا محمدی",
+   "rating": 5,
+   "title": "اصل و با گارانتی",
+   "comment": "کد اصالت را استعلام کردم، تأیید شد. نصب در تعمیرگاه بدون مشکل انجام شد.",
+   "created_at": "2026-12-06T15:08:00.857Z",
+   "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+   "product_slug": "brembo-xtra-brake-disc-front"
+  },
+  {
+   "id": 7,
+   "author_name": "رضا فرهادی",
+   "rating": 4,
+   "title": "صدای عمیق",
+   "comment": "دقیقاً همان صدایی که می‌خواستم، بدون لرزش اضافه.",
+   "created_at": "2026-12-03T15:08:00.857Z",
+   "product_name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+   "product_slug": "flowmaster-super-44-exhaust"
+  },
+  {
+   "id": 4,
+   "author_name": "حسین نوری",
+   "rating": 5,
+   "title": "بهترین فیلتر",
+   "comment": "شست‌وشو راحت است و صدای موتور کمی بهتر شد.",
+   "created_at": "2026-11-29T15:08:00.857Z",
+   "product_name": "فیلتر هوای K&N مدل 33-2456",
+   "product_slug": "kn-air-filter-33-2456"
+  },
+  {
+   "id": 11,
+   "author_name": "کیوان مرادی",
+   "rating": 4,
+   "title": "راه‌اندازی قوی",
+   "comment": "در سرما هم بی‌مشکل استارت می‌زند.",
+   "created_at": "2026-11-25T15:08:00.857Z",
+   "product_name": "باتری بوش ۷۴ آمپر سیلد",
+   "product_slug": "bosch-s4-battery-74ah"
+  },
+  {
+   "id": 12,
+   "author_name": "سعید ابراهیمی",
+   "rating": 4,
+   "title": "کیت کامل",
+   "comment": "همه قطعات داخل جعبه بود و کلاچ نرم گرفته می‌شود.",
+   "created_at": "2026-11-20T15:08:00.857Z",
+   "product_name": "کیت کلاچ ساکس",
+   "product_slug": "sachs-clutch-kit"
+  }
+ ],
+ "settings": {
+  "store_name": "اتو درایو",
+  "store_name_en": "AUTO DRIVE",
+  "tagline": "عملکرد بهتر، رانندگی بهتر",
+  "phone": "۰۲۱-۹۱۰۰۲۲۳۳",
+  "mobile": "۰۹۱۲۳۴۵۶۷۸۹",
+  "email": "support@autodrive.ir",
+  "address": "تهران، بزرگراه شهید همت، مجتمع تجاری خودرو، پلاک ۱۲",
+  "work_hours": "شنبه تا پنجشنبه ۹ تا ۱۸",
+  "free_shipping_threshold": 5000000,
+  "shipping_cost": 45000,
+  "express_shipping_cost": 120000,
+  "instagram": "https://instagram.com/autodrive",
+  "telegram": "https://t.me/autodrive",
+  "whatsapp": "https://wa.me/989123456789",
+  "announcement": [
+   "ارسال رایگان برای سفارش‌های بالای ۵ میلیون تومان",
+   "تخفیف ویژه اولین خرید با کد WELCOME10",
+   "ضمانت بازگشت کالا تا ۳۰ روز"
+  ]
+ },
+ "products": [
+  {
+   "id": 5,
+   "slug": "philips-led-h7-ultinon",
+   "name": "لامپ LED فیلیپس H7 اولتینون",
+   "sku": "PHL-LED-H7",
+   "price": 1650000,
+   "comparePrice": 2100000,
+   "discountPercent": 21,
+   "stock": 40,
+   "inStock": true,
+   "rating": 4.6,
+   "reviewCount": 1102,
+   "image": "/images/products/led.jpg",
+   "gallery": [
+    "/images/products/led.jpg"
+   ],
+   "shortDesc": "نور سفید ۶۰۰۰ کلوین با مصرف پایین و نصب بدون تغییر سیم‌کشی.",
+   "description": "لامپ LED فیلیپس اولتینون با تراشه‌های باکیفیت و سیستم خنک‌کاری فعال، نوردهی یکنواخت و عمر طولانی دارد. الگوی نور مطابق استاندارد است تا چشم رانندگان مقابل را آزار ندهد.",
+   "specs": [
+    {
+     "label": "سوکت",
+     "value": "H7"
+    },
+    {
+     "label": "دمای رنگ",
+     "value": "۶۰۰۰ کلوین"
+    },
+    {
+     "label": "توان",
+     "value": "۲۰ وات"
+    },
+    {
+     "label": "عمر مفید",
+     "value": "۳۰۰۰ ساعت"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 512,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 8,
+    "name": "Philips",
+    "slug": "philips"
+   },
+   "category": {
+    "id": 6,
+    "name": "چراغ و روشنایی",
+    "slug": "lighting"
+   }
+  },
+  {
+   "id": 2,
+   "slug": "brembo-front-brake-pads",
+   "name": "لنت ترمز جلو برمبو",
+   "sku": "BRM-PD-0912",
+   "price": 1890000,
+   "comparePrice": 2350000,
+   "discountPercent": 20,
+   "stock": 34,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 1245,
+   "image": "/images/products/pads.jpg",
+   "gallery": [
+    "/images/products/pads.jpg"
+   ],
+   "shortDesc": "لنت سرامیکی با گرد و غبار کم و ترمزگیری نرم و بی‌صدا.",
+   "description": "لنت ترمز برمبو با ترکیب سرامیکی، عملکرد یکنواخت در دماهای مختلف و گرد و غبار بسیار کم را ارائه می‌کند. صفحه پشتی با پوشش ضدزنگ و شیم‌های ضدلرزش، صدای ترمز را به حداقل می‌رساند.",
+   "specs": [
+    {
+     "label": "ترکیب",
+     "value": "سرامیکی"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور جلو"
+    },
+    {
+     "label": "تعداد در بسته",
+     "value": "۴ عدد"
+    },
+    {
+     "label": "دمای کارکرد",
+     "value": "تا ۶۵۰ درجه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 410,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   }
+  },
+  {
+   "id": 1,
+   "slug": "brembo-xtra-brake-disc-front",
+   "name": "دیسک ترمز برمبو سری Xtra جلو",
+   "sku": "BRM-XT-2456",
+   "price": 4850000,
+   "comparePrice": 6200000,
+   "discountPercent": 22,
+   "stock": 18,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 842,
+   "image": "/images/products/disc.jpg",
+   "gallery": [
+    "/images/products/disc.jpg"
+   ],
+   "shortDesc": "دیسک ترمز سوراخ‌دار با خنک‌کاری بالا و پایداری در ترمزهای شدید.",
+   "description": "دیسک ترمز برمبو سری Xtra با الگوی سوراخ‌کاری و شیاردار، پایداری حرارتی بالایی در رانندگی شهری و ورزشی ارائه می‌دهد. آلیاژ چدن با کربن بالا، مقاومت در برابر تاب‌برداشتن و لرزش را افزایش می‌دهد و همراه با لنت‌های استاندارد عملکردی، مسافت ترمز را کاهش می‌دهد.",
+   "specs": [
+    {
+     "label": "قطر دیسک",
+     "value": "۳۳۰ میلی‌متر"
+    },
+    {
+     "label": "ضخامت",
+     "value": "۲۸ میلی‌متر"
+    },
+    {
+     "label": "نوع",
+     "value": "سوراخ‌دار و شیاردار"
+    },
+    {
+     "label": "جنس",
+     "value": "چدن با کربن بالا"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور جلو"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه ضمانت اصالت"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 320,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   }
+  },
+  {
+   "id": 3,
+   "slug": "kn-air-filter-33-2456",
+   "name": "فیلتر هوای K&N مدل 33-2456",
+   "sku": "KN-33-2456",
+   "price": 3250000,
+   "comparePrice": 4100000,
+   "discountPercent": 21,
+   "stock": 22,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 961,
+   "image": "/images/products/airfilter.jpg",
+   "gallery": [
+    "/images/products/airfilter.jpg"
+   ],
+   "shortDesc": "فیلتر پنلی قابل شست‌وشو با جریان هوای بالا و گارانتی یک میلیون کیلومتر.",
+   "description": "فیلتر هوای K&N با لایه‌های روغن‌اندود شده، ذرات ریز را جدا می‌کند و در عین حال جریان هوا را افزایش می‌دهد. قابل شست‌وشو و استفاده مجدد است و برای خودروهای توربو و تنفس طبیعی مناسب است.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "پنلی قابل شست‌وشو"
+    },
+    {
+     "label": "جنس",
+     "value": "پنبه‌ای چندلایه"
+    },
+    {
+     "label": "افزایش جریان هوا",
+     "value": "تا ۵۰٪"
+    },
+    {
+     "label": "گارانتی",
+     "value": "یک میلیون کیلومتر"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 288,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 4,
+    "name": "K&N",
+    "slug": "kn"
+   },
+   "category": {
+    "id": 2,
+    "name": "فیلترها",
+    "slug": "filters"
+   }
+  },
+  {
+   "id": 4,
+   "slug": "bilstein-b6-shock-absorber",
+   "name": "کمک فنر بیلشتاین B6",
+   "sku": "BLS-B6-4412",
+   "price": 6900000,
+   "comparePrice": 8500000,
+   "discountPercent": 19,
+   "stock": 12,
+   "inStock": true,
+   "rating": 4.7,
+   "reviewCount": 634,
+   "image": "/images/products/shock.jpg",
+   "gallery": [
+    "/images/products/shock.jpg"
+   ],
+   "shortDesc": "کمک فنر گازی با کنترل دقیق بدنه در پیچ‌ها و جاده‌های ناهموار.",
+   "description": "کمک فنر بیلشتاین B6 با فناوری گاز نیتروژن و شیرهای دقیق، تماس لاستیک با جاده را حفظ می‌کند و فرمان‌پذیری را در سرعت‌های بالا بهبود می‌دهد. مناسب جایگزینی قطعه اصلی با کیفیت بالاتر.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "گازی مونوتوب"
+    },
+    {
+     "label": "محل نصب",
+     "value": "جلو"
+    },
+    {
+     "label": "سازگاری",
+     "value": "بدون تغییر ارتفاع"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۲۴ ماه"
+    }
+   ],
+   "badges": [
+    "پیشنهاد ویژه"
+   ],
+   "isFeatured": true,
+   "soldCount": 152,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 7,
+    "name": "Bilstein",
+    "slug": "bilstein"
+   },
+   "category": {
+    "id": 3,
+    "name": "سیستم تعلیق",
+    "slug": "suspension"
+   }
+  },
+  {
+   "id": 6,
+   "slug": "flowmaster-super-44-exhaust",
+   "name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+   "sku": "FLM-S44-8821",
+   "price": 7450000,
+   "comparePrice": 9000000,
+   "discountPercent": 17,
+   "stock": 7,
+   "inStock": true,
+   "rating": 4.5,
+   "reviewCount": 753,
+   "image": "/images/products/exhaust.jpg",
+   "gallery": [
+    "/images/products/exhaust.jpg"
+   ],
+   "shortDesc": "صدای عمیق و افزایش جریان گازهای خروجی با فولاد ضدزنگ.",
+   "description": "اگزوز فلوماستر سوپر ۴۴ با طراحی محفظه داخلی اختصاصی، صدای عمیق و کم‌لرزش ایجاد می‌کند و جریان گازهای خروجی را بهبود می‌دهد. بدنه فولاد ضدزنگ ۴۰۹ با جوش‌های تمام‌نفوذ.",
+   "specs": [
+    {
+     "label": "جنس",
+     "value": "فولاد ضدزنگ ۴۰۹"
+    },
+    {
+     "label": "قطر ورودی",
+     "value": "۲.۵ اینچ"
+    },
+    {
+     "label": "نوع",
+     "value": "تک‌محفظه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": true,
+   "soldCount": 96,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 6,
+    "name": "Flowmaster",
+    "slug": "flowmaster"
+   },
+   "category": {
+    "id": 5,
+    "name": "اگزوز",
+    "slug": "exhaust"
+   }
+  },
+  {
+   "id": 7,
+   "slug": "rtx-alloy-wheel-17",
+   "name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+   "sku": "RTX-17-7635",
+   "price": 14900000,
+   "comparePrice": 17500000,
+   "discountPercent": 15,
+   "stock": 9,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 632,
+   "image": "/images/products/rim.svg",
+   "gallery": [
+    "/images/products/rim.svg"
+   ],
+   "shortDesc": "رینگ ریخته‌گری کم‌وزن با پوشش مشکی مات مقاوم.",
+   "description": "رینگ RTX با طراحی پنج‌پره و ریخته‌گری کم‌فشار، وزن را کاهش و خنک‌کاری ترمز را بهبود می‌دهد. پوشش پودری مشکی مات در برابر نمک و رطوبت مقاوم است.",
+   "specs": [
+    {
+     "label": "قطر",
+     "value": "۱۷ اینچ"
+    },
+    {
+     "label": "فاصله پیچ",
+     "value": "۵×۱۱۴.۳"
+    },
+    {
+     "label": "رنگ",
+     "value": "مشکی مات"
+    },
+    {
+     "label": "جنس",
+     "value": "آلومینیوم A356"
+    }
+   ],
+   "badges": [
+    "پیشنهاد ویژه"
+   ],
+   "isFeatured": true,
+   "soldCount": 74,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 11,
+    "name": "RTX",
+    "slug": "rtx"
+   },
+   "category": {
+    "id": 8,
+    "name": "رینگ و لاستیک",
+    "slug": "wheels"
+   }
+  },
+  {
+   "id": 10,
+   "slug": "castrol-edge-5w30-oil",
+   "name": "روغن موتور کاسترول EDGE 5W-30",
+   "sku": "CST-EDGE-530",
+   "price": 1250000,
+   "comparePrice": 1480000,
+   "discountPercent": 16,
+   "stock": 60,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 2140,
+   "image": "/images/products/oil.svg",
+   "gallery": [
+    "/images/products/oil.svg"
+   ],
+   "shortDesc": "روغن تمام‌سنتتیک با محافظت بالا در دماهای شدید.",
+   "description": "روغن کاسترول EDGE با فناوری Fluid Titanium، اصطکاک را کاهش می‌دهد و در شرایط سخت شهری از موتور محافظت می‌کند. مناسب موتورهای بنزینی مدرن با توربو.",
+   "specs": [
+    {
+     "label": "گرانروی",
+     "value": "5W-30"
+    },
+    {
+     "label": "نوع",
+     "value": "تمام‌سنتتیک"
+    },
+    {
+     "label": "حجم",
+     "value": "۴ لیتر"
+    },
+    {
+     "label": "استاندارد",
+     "value": "API SN/CF"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": false,
+   "soldCount": 1200,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 9,
+    "name": "Castrol",
+    "slug": "castrol"
+   },
+   "category": {
+    "id": 12,
+    "name": "روغن و روانکارها",
+    "slug": "oils"
+   }
+  },
+  {
+   "id": 9,
+   "slug": "ngk-iridium-spark-plug",
+   "name": "شمع ایریدیم NGK",
+   "sku": "NGK-IR-7789",
+   "price": 480000,
+   "comparePrice": 620000,
+   "discountPercent": 23,
+   "stock": 120,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 1876,
+   "image": "/images/products/plugs.svg",
+   "gallery": [
+    "/images/products/plugs.svg"
+   ],
+   "shortDesc": "احتراق کامل‌تر، استارت سریع‌تر و مصرف سوخت بهینه.",
+   "description": "شمع ایریدیم NGK با الکترود مرکزی باریک، ولتاژ کمتر برای جرقه‌زنی نیاز دارد و احتراق کامل‌تری ایجاد می‌کند. عمر مفید بالاتر و پایداری در دورهای بالا از مزایای آن است.",
+   "specs": [
+    {
+     "label": "جنس الکترود",
+     "value": "ایریدیم"
+    },
+    {
+     "label": "فاصله الکترود",
+     "value": "۰.۸ میلی‌متر"
+    },
+    {
+     "label": "تعداد در بسته",
+     "value": "۱ عدد"
+    },
+    {
+     "label": "عمر مفید",
+     "value": "۸۰٬۰۰۰ کیلومتر"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": false,
+   "soldCount": 940,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 3,
+    "name": "NGK",
+    "slug": "ngk"
+   },
+   "category": {
+    "id": 4,
+    "name": "قطعات موتور",
+    "slug": "engine"
+   }
+  },
+  {
+   "id": 8,
+   "slug": "bosch-s4-battery-74ah",
+   "name": "باتری بوش ۷۴ آمپر سیلد",
+   "sku": "BSH-S4-74",
+   "price": 5600000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 15,
+   "inStock": true,
+   "rating": 4.7,
+   "reviewCount": 508,
+   "image": "/images/products/battery.svg",
+   "gallery": [
+    "/images/products/battery.svg"
+   ],
+   "shortDesc": "باتری بدون نیاز به سرویس با جریان راه‌اندازی بالا.",
+   "description": "باتری بوش S4 با فناوری سیلد و شبکه سربی مقاوم، جریان راه‌اندازی بالا و عمر طولانی دارد. مناسب خودروهای با تجهیزات برقی زیاد.",
+   "specs": [
+    {
+     "label": "ظرفیت",
+     "value": "۷۴ آمپر ساعت"
+    },
+    {
+     "label": "جریان راه‌اندازی",
+     "value": "۶۸۰ آمپر"
+    },
+    {
+     "label": "نوع",
+     "value": "سیلد بدون سرویس"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 230,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 2,
+    "name": "Bosch",
+    "slug": "bosch"
+   },
+   "category": {
+    "id": 7,
+    "name": "باتری",
+    "slug": "battery"
+   }
+  },
+  {
+   "id": 14,
+   "slug": "autodrive-care-kit",
+   "name": "کیت مراقبت و ابزار خودرو اتو درایو",
+   "sku": "AD-KIT-0042",
+   "price": 1150000,
+   "comparePrice": 1450000,
+   "discountPercent": 21,
+   "stock": 45,
+   "inStock": true,
+   "rating": 4.3,
+   "reviewCount": 402,
+   "image": "/images/products/accessory.svg",
+   "gallery": [
+    "/images/products/accessory.svg"
+   ],
+   "shortDesc": "ست کامل ابزار، دستمال میکروفایبر و پولیش بدنه.",
+   "description": "کیت مراقبت اتو درایو شامل ۲۴ قطعه ابزار دستی، دستمال میکروفایبر، شامپو بدنه و واکس محافظ است. کیف حمل مقاوم در برابر آب.",
+   "specs": [
+    {
+     "label": "تعداد قطعات",
+     "value": "۲۴ عدد"
+    },
+    {
+     "label": "جنس ابزار",
+     "value": "فولاد کروم وانادیوم"
+    },
+    {
+     "label": "کیف حمل",
+     "value": "دارد"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": false,
+   "soldCount": 190,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 2,
+    "name": "Bosch",
+    "slug": "bosch"
+   },
+   "category": {
+    "id": 10,
+    "name": "لوازم جانبی خودرو",
+    "slug": "accessories"
+   }
+  },
+  {
+   "id": 15,
+   "slug": "brembo-xtra-brake-disc-rear",
+   "name": "دیسک ترمز برمبو سری Xtra عقب",
+   "sku": "BRM-XT-2457",
+   "price": 3950000,
+   "comparePrice": 4800000,
+   "discountPercent": 18,
+   "stock": 0,
+   "inStock": false,
+   "rating": 4.7,
+   "reviewCount": 289,
+   "image": "/images/products/disc.jpg",
+   "gallery": [
+    "/images/products/disc.jpg"
+   ],
+   "shortDesc": "دیسک عقب سوراخ‌دار با پایداری حرارتی بالا.",
+   "description": "دیسک ترمز عقب برمبو سری Xtra با همان فناوری سری جلو، تعادل ترمز و پایداری در مسیرهای طولانی را بهبود می‌دهد.",
+   "specs": [
+    {
+     "label": "قطر دیسک",
+     "value": "۳۰۰ میلی‌متر"
+    },
+    {
+     "label": "ضخامت",
+     "value": "۲۰ میلی‌متر"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور عقب"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 112,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   }
+  },
+  {
+   "id": 13,
+   "slug": "power-mirror-body-part",
+   "name": "آینه بغل برقی با راهنما",
+   "sku": "BDY-MR-5521",
+   "price": 4200000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 11,
+   "inStock": true,
+   "rating": 4.4,
+   "reviewCount": 187,
+   "image": "/images/products/mirror.svg",
+   "gallery": [
+    "/images/products/mirror.svg"
+   ],
+   "shortDesc": "آینه برقی تاشو با گرم‌کن و چراغ راهنمای LED.",
+   "description": "آینه بغل برقی با موتور تاشو، گرم‌کن شیشه و چراغ راهنمای LED. پوسته با رنگ مشکی آماده رنگ‌آمیزی مطابق رنگ بدنه.",
+   "specs": [
+    {
+     "label": "عملکرد",
+     "value": "برقی تاشو"
+    },
+    {
+     "label": "گرم‌کن",
+     "value": "دارد"
+    },
+    {
+     "label": "راهنمای LED",
+     "value": "دارد"
+    },
+    {
+     "label": "سمت",
+     "value": "چپ"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 66,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 12,
+    "name": "Valeo",
+    "slug": "valeo"
+   },
+   "category": {
+    "id": 9,
+    "name": "قطعات بدنه",
+    "slug": "body"
+   }
+  },
+  {
+   "id": 11,
+   "slug": "sachs-clutch-kit",
+   "name": "کیت کلاچ ساکس",
+   "sku": "SCH-KIT-3200",
+   "price": 9800000,
+   "comparePrice": 11900000,
+   "discountPercent": 18,
+   "stock": 6,
+   "inStock": true,
+   "rating": 4.6,
+   "reviewCount": 318,
+   "image": "/images/products/clutch.svg",
+   "gallery": [
+    "/images/products/clutch.svg"
+   ],
+   "shortDesc": "کیت کامل شامل دیسک، صفحه فشار و بلبرینگ رهاکن.",
+   "description": "کیت کلاچ ساکس با دیسک آج‌دار و صفحه فشار کالیبره، انتقال قدرت نرم و پایداری در بارهای سنگین را تضمین می‌کند. شامل بلبرینگ رهاکن و ابزار تراز.",
+   "specs": [
+    {
+     "label": "محتویات",
+     "value": "دیسک، صفحه فشار، بلبرینگ"
+    },
+    {
+     "label": "قطر",
+     "value": "۲۲۸ میلی‌متر"
+    },
+    {
+     "label": "نوع",
+     "value": "خشک تک‌صفحه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": false,
+   "soldCount": 58,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 10,
+    "name": "Sachs",
+    "slug": "sachs"
+   },
+   "category": {
+    "id": 11,
+    "name": "سیستم انتقال قدرت",
+    "slug": "drivetrain"
+   }
+  },
+  {
+   "id": 12,
+   "slug": "valeo-headlight-assembly",
+   "name": "چراغ جلوی کامل والئو",
+   "sku": "VLO-HL-9012",
+   "price": 8900000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 4,
+   "inStock": true,
+   "rating": 4.5,
+   "reviewCount": 216,
+   "image": "/images/products/headlight.svg",
+   "gallery": [
+    "/images/products/headlight.svg"
+   ],
+   "shortDesc": "چراغ جلو پروجکتوری با لنز شفاف و تنظیم برقی.",
+   "description": "چراغ جلوی والئو با لنز پلی‌کربنات ضدخش و رفلکتور چندوجهی، نوردهی دقیق و ظاهری مدرن ارائه می‌دهد. سازگار با تنظیم ارتفاع برقی خودرو.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "پروجکتوری"
+    },
+    {
+     "label": "لنز",
+     "value": "پلی‌کربنات ضدخش"
+    },
+    {
+     "label": "سمت",
+     "value": "راست"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 41,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 12,
+    "name": "Valeo",
+    "slug": "valeo"
+   },
+   "category": {
+    "id": 6,
+    "name": "چراغ و روشنایی",
+    "slug": "lighting"
+   }
+  }
+ ],
+ "productDetails": {
+  "philips-led-h7-ultinon": {
+   "id": 5,
+   "slug": "philips-led-h7-ultinon",
+   "name": "لامپ LED فیلیپس H7 اولتینون",
+   "sku": "PHL-LED-H7",
+   "price": 1650000,
+   "comparePrice": 2100000,
+   "discountPercent": 21,
+   "stock": 40,
+   "inStock": true,
+   "rating": 4.6,
+   "reviewCount": 1102,
+   "image": "/images/products/led.jpg",
+   "gallery": [
+    "/images/products/led.jpg"
+   ],
+   "shortDesc": "نور سفید ۶۰۰۰ کلوین با مصرف پایین و نصب بدون تغییر سیم‌کشی.",
+   "description": "لامپ LED فیلیپس اولتینون با تراشه‌های باکیفیت و سیستم خنک‌کاری فعال، نوردهی یکنواخت و عمر طولانی دارد. الگوی نور مطابق استاندارد است تا چشم رانندگان مقابل را آزار ندهد.",
+   "specs": [
+    {
+     "label": "سوکت",
+     "value": "H7"
+    },
+    {
+     "label": "دمای رنگ",
+     "value": "۶۰۰۰ کلوین"
+    },
+    {
+     "label": "توان",
+     "value": "۲۰ وات"
+    },
+    {
+     "label": "عمر مفید",
+     "value": "۳۰۰۰ ساعت"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 512,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 8,
+    "name": "Philips",
+    "slug": "philips"
+   },
+   "category": {
+    "id": 6,
+    "name": "چراغ و روشنایی",
+    "slug": "lighting"
+   },
+   "vehicles": [
+    {
+     "id": 9,
+     "make": "Hyundai",
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 12,
+     "make": "Kia",
+     "model": "Cerato",
+     "yearFrom": 2015,
+     "yearTo": 2020
+    },
+    {
+     "id": 13,
+     "make": "Peugeot",
+     "model": "206",
+     "yearFrom": 2005,
+     "yearTo": 2012
+    },
+    {
+     "id": 15,
+     "make": "Peugeot",
+     "model": "Pars",
+     "yearFrom": 2003,
+     "yearTo": 2011
+    }
+   ],
+   "reviews": [
+    {
+     "id": 6,
+     "author_name": "علی صادقی",
+     "rating": 4,
+     "title": "نوردهی عالی",
+     "comment": "نور سفید و یکنواخت. نصبش نیم ساعت وقت گرفت.",
+     "created_at": "2026-12-09T15:08:00.857Z"
+    }
+   ],
+   "related": [
+    {
+     "id": 12,
+     "slug": "valeo-headlight-assembly",
+     "name": "چراغ جلوی کامل والئو",
+     "sku": "VLO-HL-9012",
+     "price": 8900000,
+     "comparePrice": null,
+     "discountPercent": 0,
+     "stock": 4,
+     "inStock": true,
+     "rating": 4.5,
+     "reviewCount": 216,
+     "image": "/images/products/headlight.svg",
+     "gallery": [
+      "/images/products/headlight.svg"
+     ],
+     "shortDesc": "چراغ جلو پروجکتوری با لنز شفاف و تنظیم برقی.",
+     "description": "چراغ جلوی والئو با لنز پلی‌کربنات ضدخش و رفلکتور چندوجهی، نوردهی دقیق و ظاهری مدرن ارائه می‌دهد. سازگار با تنظیم ارتفاع برقی خودرو.",
+     "specs": [
+      {
+       "label": "نوع",
+       "value": "پروجکتوری"
+      },
+      {
+       "label": "لنز",
+       "value": "پلی‌کربنات ضدخش"
+      },
+      {
+       "label": "سمت",
+       "value": "راست"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۲ ماه"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 41,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 12,
+      "name": "Valeo",
+      "slug": "valeo"
+     },
+     "category": {
+      "id": 6,
+      "name": "چراغ و روشنایی",
+      "slug": "lighting"
+     }
+    }
+   ]
+  },
+  "brembo-front-brake-pads": {
+   "id": 2,
+   "slug": "brembo-front-brake-pads",
+   "name": "لنت ترمز جلو برمبو",
+   "sku": "BRM-PD-0912",
+   "price": 1890000,
+   "comparePrice": 2350000,
+   "discountPercent": 20,
+   "stock": 34,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 1245,
+   "image": "/images/products/pads.jpg",
+   "gallery": [
+    "/images/products/pads.jpg"
+   ],
+   "shortDesc": "لنت سرامیکی با گرد و غبار کم و ترمزگیری نرم و بی‌صدا.",
+   "description": "لنت ترمز برمبو با ترکیب سرامیکی، عملکرد یکنواخت در دماهای مختلف و گرد و غبار بسیار کم را ارائه می‌کند. صفحه پشتی با پوشش ضدزنگ و شیم‌های ضدلرزش، صدای ترمز را به حداقل می‌رساند.",
+   "specs": [
+    {
+     "label": "ترکیب",
+     "value": "سرامیکی"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور جلو"
+    },
+    {
+     "label": "تعداد در بسته",
+     "value": "۴ عدد"
+    },
+    {
+     "label": "دمای کارکرد",
+     "value": "تا ۶۵۰ درجه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 410,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 10,
+     "make": "Hyundai",
+     "model": "Sonata",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [
+    {
+     "id": 3,
+     "author_name": "محمد کریمی",
+     "rating": 4,
+     "title": "بی‌صدا و نرم",
+     "comment": "گرد و غبار رینگ خیلی کمتر شده. فقط قیمت کمی بالاست.",
+     "created_at": "2026-12-11T15:08:00.857Z"
+    }
+   ],
+   "related": [
+    {
+     "id": 1,
+     "slug": "brembo-xtra-brake-disc-front",
+     "name": "دیسک ترمز برمبو سری Xtra جلو",
+     "sku": "BRM-XT-2456",
+     "price": 4850000,
+     "comparePrice": 6200000,
+     "discountPercent": 22,
+     "stock": 18,
+     "inStock": true,
+     "rating": 4.9,
+     "reviewCount": 842,
+     "image": "/images/products/disc.jpg",
+     "gallery": [
+      "/images/products/disc.jpg"
+     ],
+     "shortDesc": "دیسک ترمز سوراخ‌دار با خنک‌کاری بالا و پایداری در ترمزهای شدید.",
+     "description": "دیسک ترمز برمبو سری Xtra با الگوی سوراخ‌کاری و شیاردار، پایداری حرارتی بالایی در رانندگی شهری و ورزشی ارائه می‌دهد. آلیاژ چدن با کربن بالا، مقاومت در برابر تاب‌برداشتن و لرزش را افزایش می‌دهد و همراه با لنت‌های استاندارد عملکردی، مسافت ترمز را کاهش می‌دهد.",
+     "specs": [
+      {
+       "label": "قطر دیسک",
+       "value": "۳۳۰ میلی‌متر"
+      },
+      {
+       "label": "ضخامت",
+       "value": "۲۸ میلی‌متر"
+      },
+      {
+       "label": "نوع",
+       "value": "سوراخ‌دار و شیاردار"
+      },
+      {
+       "label": "جنس",
+       "value": "چدن با کربن بالا"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور جلو"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۸ ماه ضمانت اصالت"
+      }
+     ],
+     "badges": [
+      "پرفروش"
+     ],
+     "isFeatured": true,
+     "soldCount": 320,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    },
+    {
+     "id": 15,
+     "slug": "brembo-xtra-brake-disc-rear",
+     "name": "دیسک ترمز برمبو سری Xtra عقب",
+     "sku": "BRM-XT-2457",
+     "price": 3950000,
+     "comparePrice": 4800000,
+     "discountPercent": 18,
+     "stock": 0,
+     "inStock": false,
+     "rating": 4.7,
+     "reviewCount": 289,
+     "image": "/images/products/disc.jpg",
+     "gallery": [
+      "/images/products/disc.jpg"
+     ],
+     "shortDesc": "دیسک عقب سوراخ‌دار با پایداری حرارتی بالا.",
+     "description": "دیسک ترمز عقب برمبو سری Xtra با همان فناوری سری جلو، تعادل ترمز و پایداری در مسیرهای طولانی را بهبود می‌دهد.",
+     "specs": [
+      {
+       "label": "قطر دیسک",
+       "value": "۳۰۰ میلی‌متر"
+      },
+      {
+       "label": "ضخامت",
+       "value": "۲۰ میلی‌متر"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور عقب"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۸ ماه"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 112,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    }
+   ]
+  },
+  "brembo-xtra-brake-disc-front": {
+   "id": 1,
+   "slug": "brembo-xtra-brake-disc-front",
+   "name": "دیسک ترمز برمبو سری Xtra جلو",
+   "sku": "BRM-XT-2456",
+   "price": 4850000,
+   "comparePrice": 6200000,
+   "discountPercent": 22,
+   "stock": 18,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 842,
+   "image": "/images/products/disc.jpg",
+   "gallery": [
+    "/images/products/disc.jpg"
+   ],
+   "shortDesc": "دیسک ترمز سوراخ‌دار با خنک‌کاری بالا و پایداری در ترمزهای شدید.",
+   "description": "دیسک ترمز برمبو سری Xtra با الگوی سوراخ‌کاری و شیاردار، پایداری حرارتی بالایی در رانندگی شهری و ورزشی ارائه می‌دهد. آلیاژ چدن با کربن بالا، مقاومت در برابر تاب‌برداشتن و لرزش را افزایش می‌دهد و همراه با لنت‌های استاندارد عملکردی، مسافت ترمز را کاهش می‌دهد.",
+   "specs": [
+    {
+     "label": "قطر دیسک",
+     "value": "۳۳۰ میلی‌متر"
+    },
+    {
+     "label": "ضخامت",
+     "value": "۲۸ میلی‌متر"
+    },
+    {
+     "label": "نوع",
+     "value": "سوراخ‌دار و شیاردار"
+    },
+    {
+     "label": "جنس",
+     "value": "چدن با کربن بالا"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور جلو"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه ضمانت اصالت"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 320,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 2,
+     "make": "BMW",
+     "model": "520i",
+     "yearFrom": 2017,
+     "yearTo": 2022
+    },
+    {
+     "id": 4,
+     "make": "Mercedes-Benz",
+     "model": "C200",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    }
+   ],
+   "reviews": [
+    {
+     "id": 1,
+     "author_name": "امیر رضایی",
+     "rating": 5,
+     "title": "کیفیت فوق‌العاده",
+     "comment": "بعد از نصب تفاوت ترمزگیری کاملاً حس می‌شود. بسته‌بندی هم سالم رسید.",
+     "created_at": "2026-12-14T15:08:00.857Z"
+    },
+    {
+     "id": 2,
+     "author_name": "سارا محمدی",
+     "rating": 5,
+     "title": "اصل و با گارانتی",
+     "comment": "کد اصالت را استعلام کردم، تأیید شد. نصب در تعمیرگاه بدون مشکل انجام شد.",
+     "created_at": "2026-12-06T15:08:00.857Z"
+    }
+   ],
+   "related": [
+    {
+     "id": 2,
+     "slug": "brembo-front-brake-pads",
+     "name": "لنت ترمز جلو برمبو",
+     "sku": "BRM-PD-0912",
+     "price": 1890000,
+     "comparePrice": 2350000,
+     "discountPercent": 20,
+     "stock": 34,
+     "inStock": true,
+     "rating": 4.8,
+     "reviewCount": 1245,
+     "image": "/images/products/pads.jpg",
+     "gallery": [
+      "/images/products/pads.jpg"
+     ],
+     "shortDesc": "لنت سرامیکی با گرد و غبار کم و ترمزگیری نرم و بی‌صدا.",
+     "description": "لنت ترمز برمبو با ترکیب سرامیکی، عملکرد یکنواخت در دماهای مختلف و گرد و غبار بسیار کم را ارائه می‌کند. صفحه پشتی با پوشش ضدزنگ و شیم‌های ضدلرزش، صدای ترمز را به حداقل می‌رساند.",
+     "specs": [
+      {
+       "label": "ترکیب",
+       "value": "سرامیکی"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور جلو"
+      },
+      {
+       "label": "تعداد در بسته",
+       "value": "۴ عدد"
+      },
+      {
+       "label": "دمای کارکرد",
+       "value": "تا ۶۵۰ درجه"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۲ ماه"
+      }
+     ],
+     "badges": [
+      "پرفروش"
+     ],
+     "isFeatured": true,
+     "soldCount": 410,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    },
+    {
+     "id": 15,
+     "slug": "brembo-xtra-brake-disc-rear",
+     "name": "دیسک ترمز برمبو سری Xtra عقب",
+     "sku": "BRM-XT-2457",
+     "price": 3950000,
+     "comparePrice": 4800000,
+     "discountPercent": 18,
+     "stock": 0,
+     "inStock": false,
+     "rating": 4.7,
+     "reviewCount": 289,
+     "image": "/images/products/disc.jpg",
+     "gallery": [
+      "/images/products/disc.jpg"
+     ],
+     "shortDesc": "دیسک عقب سوراخ‌دار با پایداری حرارتی بالا.",
+     "description": "دیسک ترمز عقب برمبو سری Xtra با همان فناوری سری جلو، تعادل ترمز و پایداری در مسیرهای طولانی را بهبود می‌دهد.",
+     "specs": [
+      {
+       "label": "قطر دیسک",
+       "value": "۳۰۰ میلی‌متر"
+      },
+      {
+       "label": "ضخامت",
+       "value": "۲۰ میلی‌متر"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور عقب"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۸ ماه"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 112,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    }
+   ]
+  },
+  "kn-air-filter-33-2456": {
+   "id": 3,
+   "slug": "kn-air-filter-33-2456",
+   "name": "فیلتر هوای K&N مدل 33-2456",
+   "sku": "KN-33-2456",
+   "price": 3250000,
+   "comparePrice": 4100000,
+   "discountPercent": 21,
+   "stock": 22,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 961,
+   "image": "/images/products/airfilter.jpg",
+   "gallery": [
+    "/images/products/airfilter.jpg"
+   ],
+   "shortDesc": "فیلتر پنلی قابل شست‌وشو با جریان هوای بالا و گارانتی یک میلیون کیلومتر.",
+   "description": "فیلتر هوای K&N با لایه‌های روغن‌اندود شده، ذرات ریز را جدا می‌کند و در عین حال جریان هوا را افزایش می‌دهد. قابل شست‌وشو و استفاده مجدد است و برای خودروهای توربو و تنفس طبیعی مناسب است.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "پنلی قابل شست‌وشو"
+    },
+    {
+     "label": "جنس",
+     "value": "پنبه‌ای چندلایه"
+    },
+    {
+     "label": "افزایش جریان هوا",
+     "value": "تا ۵۰٪"
+    },
+    {
+     "label": "گارانتی",
+     "value": "یک میلیون کیلومتر"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": true,
+   "soldCount": 288,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 4,
+    "name": "K&N",
+    "slug": "kn"
+   },
+   "category": {
+    "id": 2,
+    "name": "فیلترها",
+    "slug": "filters"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 9,
+     "make": "Hyundai",
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 11,
+     "make": "Kia",
+     "model": "Sportage",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    }
+   ],
+   "reviews": [
+    {
+     "id": 4,
+     "author_name": "حسین نوری",
+     "rating": 5,
+     "title": "بهترین فیلتر",
+     "comment": "شست‌وشو راحت است و صدای موتور کمی بهتر شد.",
+     "created_at": "2026-11-29T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "bilstein-b6-shock-absorber": {
+   "id": 4,
+   "slug": "bilstein-b6-shock-absorber",
+   "name": "کمک فنر بیلشتاین B6",
+   "sku": "BLS-B6-4412",
+   "price": 6900000,
+   "comparePrice": 8500000,
+   "discountPercent": 19,
+   "stock": 12,
+   "inStock": true,
+   "rating": 4.7,
+   "reviewCount": 634,
+   "image": "/images/products/shock.jpg",
+   "gallery": [
+    "/images/products/shock.jpg"
+   ],
+   "shortDesc": "کمک فنر گازی با کنترل دقیق بدنه در پیچ‌ها و جاده‌های ناهموار.",
+   "description": "کمک فنر بیلشتاین B6 با فناوری گاز نیتروژن و شیرهای دقیق، تماس لاستیک با جاده را حفظ می‌کند و فرمان‌پذیری را در سرعت‌های بالا بهبود می‌دهد. مناسب جایگزینی قطعه اصلی با کیفیت بالاتر.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "گازی مونوتوب"
+    },
+    {
+     "label": "محل نصب",
+     "value": "جلو"
+    },
+    {
+     "label": "سازگاری",
+     "value": "بدون تغییر ارتفاع"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۲۴ ماه"
+    }
+   ],
+   "badges": [
+    "پیشنهاد ویژه"
+   ],
+   "isFeatured": true,
+   "soldCount": 152,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 7,
+    "name": "Bilstein",
+    "slug": "bilstein"
+   },
+   "category": {
+    "id": 3,
+    "name": "سیستم تعلیق",
+    "slug": "suspension"
+   },
+   "vehicles": [
+    {
+     "id": 2,
+     "make": "BMW",
+     "model": "520i",
+     "yearFrom": 2017,
+     "yearTo": 2022
+    },
+    {
+     "id": 5,
+     "make": "Mercedes-Benz",
+     "model": "E250",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 7,
+     "make": "Toyota",
+     "model": "Corolla",
+     "yearFrom": 2014,
+     "yearTo": 2022
+    }
+   ],
+   "reviews": [
+    {
+     "id": 5,
+     "author_name": "نگار احمدی",
+     "rating": 5,
+     "title": "سواری متحول شد",
+     "comment": "جاده‌های ناهموار کاملاً محسوس بهتر شد. ارزش خرید دارد.",
+     "created_at": "2026-12-17T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "flowmaster-super-44-exhaust": {
+   "id": 6,
+   "slug": "flowmaster-super-44-exhaust",
+   "name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+   "sku": "FLM-S44-8821",
+   "price": 7450000,
+   "comparePrice": 9000000,
+   "discountPercent": 17,
+   "stock": 7,
+   "inStock": true,
+   "rating": 4.5,
+   "reviewCount": 753,
+   "image": "/images/products/exhaust.jpg",
+   "gallery": [
+    "/images/products/exhaust.jpg"
+   ],
+   "shortDesc": "صدای عمیق و افزایش جریان گازهای خروجی با فولاد ضدزنگ.",
+   "description": "اگزوز فلوماستر سوپر ۴۴ با طراحی محفظه داخلی اختصاصی، صدای عمیق و کم‌لرزش ایجاد می‌کند و جریان گازهای خروجی را بهبود می‌دهد. بدنه فولاد ضدزنگ ۴۰۹ با جوش‌های تمام‌نفوذ.",
+   "specs": [
+    {
+     "label": "جنس",
+     "value": "فولاد ضدزنگ ۴۰۹"
+    },
+    {
+     "label": "قطر ورودی",
+     "value": "۲.۵ اینچ"
+    },
+    {
+     "label": "نوع",
+     "value": "تک‌محفظه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": true,
+   "soldCount": 96,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 6,
+    "name": "Flowmaster",
+    "slug": "flowmaster"
+   },
+   "category": {
+    "id": 5,
+    "name": "اگزوز",
+    "slug": "exhaust"
+   },
+   "vehicles": [
+    {
+     "id": 10,
+     "make": "Hyundai",
+     "model": "Sonata",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "id": 11,
+     "make": "Kia",
+     "model": "Sportage",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [
+    {
+     "id": 7,
+     "author_name": "رضا فرهادی",
+     "rating": 4,
+     "title": "صدای عمیق",
+     "comment": "دقیقاً همان صدایی که می‌خواستم، بدون لرزش اضافه.",
+     "created_at": "2026-12-03T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "rtx-alloy-wheel-17": {
+   "id": 7,
+   "slug": "rtx-alloy-wheel-17",
+   "name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+   "sku": "RTX-17-7635",
+   "price": 14900000,
+   "comparePrice": 17500000,
+   "discountPercent": 15,
+   "stock": 9,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 632,
+   "image": "/images/products/rim.svg",
+   "gallery": [
+    "/images/products/rim.svg"
+   ],
+   "shortDesc": "رینگ ریخته‌گری کم‌وزن با پوشش مشکی مات مقاوم.",
+   "description": "رینگ RTX با طراحی پنج‌پره و ریخته‌گری کم‌فشار، وزن را کاهش و خنک‌کاری ترمز را بهبود می‌دهد. پوشش پودری مشکی مات در برابر نمک و رطوبت مقاوم است.",
+   "specs": [
+    {
+     "label": "قطر",
+     "value": "۱۷ اینچ"
+    },
+    {
+     "label": "فاصله پیچ",
+     "value": "۵×۱۱۴.۳"
+    },
+    {
+     "label": "رنگ",
+     "value": "مشکی مات"
+    },
+    {
+     "label": "جنس",
+     "value": "آلومینیوم A356"
+    }
+   ],
+   "badges": [
+    "پیشنهاد ویژه"
+   ],
+   "isFeatured": true,
+   "soldCount": 74,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 11,
+    "name": "RTX",
+    "slug": "rtx"
+   },
+   "category": {
+    "id": 8,
+    "name": "رینگ و لاستیک",
+    "slug": "wheels"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 11,
+     "make": "Kia",
+     "model": "Sportage",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [
+    {
+     "id": 8,
+     "author_name": "مریم حسینی",
+     "rating": 5,
+     "title": "سبک و شیک",
+     "comment": "وزنش کم است و ظاهر خودرو را کاملاً عوض کرد.",
+     "created_at": "2026-12-15T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "castrol-edge-5w30-oil": {
+   "id": 10,
+   "slug": "castrol-edge-5w30-oil",
+   "name": "روغن موتور کاسترول EDGE 5W-30",
+   "sku": "CST-EDGE-530",
+   "price": 1250000,
+   "comparePrice": 1480000,
+   "discountPercent": 16,
+   "stock": 60,
+   "inStock": true,
+   "rating": 4.8,
+   "reviewCount": 2140,
+   "image": "/images/products/oil.svg",
+   "gallery": [
+    "/images/products/oil.svg"
+   ],
+   "shortDesc": "روغن تمام‌سنتتیک با محافظت بالا در دماهای شدید.",
+   "description": "روغن کاسترول EDGE با فناوری Fluid Titanium، اصطکاک را کاهش می‌دهد و در شرایط سخت شهری از موتور محافظت می‌کند. مناسب موتورهای بنزینی مدرن با توربو.",
+   "specs": [
+    {
+     "label": "گرانروی",
+     "value": "5W-30"
+    },
+    {
+     "label": "نوع",
+     "value": "تمام‌سنتتیک"
+    },
+    {
+     "label": "حجم",
+     "value": "۴ لیتر"
+    },
+    {
+     "label": "استاندارد",
+     "value": "API SN/CF"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": false,
+   "soldCount": 1200,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 9,
+    "name": "Castrol",
+    "slug": "castrol"
+   },
+   "category": {
+    "id": 12,
+    "name": "روغن و روانکارها",
+    "slug": "oils"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 9,
+     "make": "Hyundai",
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 19,
+     "make": "Iran Khodro",
+     "model": "Dena",
+     "yearFrom": 2012,
+     "yearTo": 2021
+    }
+   ],
+   "reviews": [
+    {
+     "id": 10,
+     "author_name": "فاطمه زارعی",
+     "rating": 5,
+     "title": "اصل",
+     "comment": "بارکد و هولوگرام سالم بود. ارسال سریع.",
+     "created_at": "2026-12-18T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "ngk-iridium-spark-plug": {
+   "id": 9,
+   "slug": "ngk-iridium-spark-plug",
+   "name": "شمع ایریدیم NGK",
+   "sku": "NGK-IR-7789",
+   "price": 480000,
+   "comparePrice": 620000,
+   "discountPercent": 23,
+   "stock": 120,
+   "inStock": true,
+   "rating": 4.9,
+   "reviewCount": 1876,
+   "image": "/images/products/plugs.svg",
+   "gallery": [
+    "/images/products/plugs.svg"
+   ],
+   "shortDesc": "احتراق کامل‌تر، استارت سریع‌تر و مصرف سوخت بهینه.",
+   "description": "شمع ایریدیم NGK با الکترود مرکزی باریک، ولتاژ کمتر برای جرقه‌زنی نیاز دارد و احتراق کامل‌تری ایجاد می‌کند. عمر مفید بالاتر و پایداری در دورهای بالا از مزایای آن است.",
+   "specs": [
+    {
+     "label": "جنس الکترود",
+     "value": "ایریدیم"
+    },
+    {
+     "label": "فاصله الکترود",
+     "value": "۰.۸ میلی‌متر"
+    },
+    {
+     "label": "تعداد در بسته",
+     "value": "۱ عدد"
+    },
+    {
+     "label": "عمر مفید",
+     "value": "۸۰٬۰۰۰ کیلومتر"
+    }
+   ],
+   "badges": [
+    "پرفروش"
+   ],
+   "isFeatured": false,
+   "soldCount": 940,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 3,
+    "name": "NGK",
+    "slug": "ngk"
+   },
+   "category": {
+    "id": 4,
+    "name": "قطعات موتور",
+    "slug": "engine"
+   },
+   "vehicles": [
+    {
+     "id": 12,
+     "make": "Kia",
+     "model": "Cerato",
+     "yearFrom": 2015,
+     "yearTo": 2020
+    },
+    {
+     "id": 13,
+     "make": "Peugeot",
+     "model": "206",
+     "yearFrom": 2005,
+     "yearTo": 2012
+    },
+    {
+     "id": 15,
+     "make": "Peugeot",
+     "model": "Pars",
+     "yearFrom": 2003,
+     "yearTo": 2011
+    },
+    {
+     "id": 21,
+     "make": "Saipa",
+     "model": "Quick",
+     "yearFrom": 2009,
+     "yearTo": 2019
+    }
+   ],
+   "reviews": [
+    {
+     "id": 9,
+     "author_name": "بهنام قاسمی",
+     "rating": 5,
+     "title": "استارت سریع",
+     "comment": "مصرف سوخت کمی بهتر شد و موتور نرم‌تر کار می‌کند.",
+     "created_at": "2026-12-12T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "bosch-s4-battery-74ah": {
+   "id": 8,
+   "slug": "bosch-s4-battery-74ah",
+   "name": "باتری بوش ۷۴ آمپر سیلد",
+   "sku": "BSH-S4-74",
+   "price": 5600000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 15,
+   "inStock": true,
+   "rating": 4.7,
+   "reviewCount": 508,
+   "image": "/images/products/battery.svg",
+   "gallery": [
+    "/images/products/battery.svg"
+   ],
+   "shortDesc": "باتری بدون نیاز به سرویس با جریان راه‌اندازی بالا.",
+   "description": "باتری بوش S4 با فناوری سیلد و شبکه سربی مقاوم، جریان راه‌اندازی بالا و عمر طولانی دارد. مناسب خودروهای با تجهیزات برقی زیاد.",
+   "specs": [
+    {
+     "label": "ظرفیت",
+     "value": "۷۴ آمپر ساعت"
+    },
+    {
+     "label": "جریان راه‌اندازی",
+     "value": "۶۸۰ آمپر"
+    },
+    {
+     "label": "نوع",
+     "value": "سیلد بدون سرویس"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 230,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 2,
+    "name": "Bosch",
+    "slug": "bosch"
+   },
+   "category": {
+    "id": 7,
+    "name": "باتری",
+    "slug": "battery"
+   },
+   "vehicles": [
+    {
+     "id": 9,
+     "make": "Hyundai",
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 18,
+     "make": "Iran Khodro",
+     "model": "Samand",
+     "yearFrom": 2003,
+     "yearTo": 2019
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [
+    {
+     "id": 11,
+     "author_name": "کیوان مرادی",
+     "rating": 4,
+     "title": "راه‌اندازی قوی",
+     "comment": "در سرما هم بی‌مشکل استارت می‌زند.",
+     "created_at": "2026-11-25T15:08:00.857Z"
+    }
+   ],
+   "related": [
+    {
+     "id": 14,
+     "slug": "autodrive-care-kit",
+     "name": "کیت مراقبت و ابزار خودرو اتو درایو",
+     "sku": "AD-KIT-0042",
+     "price": 1150000,
+     "comparePrice": 1450000,
+     "discountPercent": 21,
+     "stock": 45,
+     "inStock": true,
+     "rating": 4.3,
+     "reviewCount": 402,
+     "image": "/images/products/accessory.svg",
+     "gallery": [
+      "/images/products/accessory.svg"
+     ],
+     "shortDesc": "ست کامل ابزار، دستمال میکروفایبر و پولیش بدنه.",
+     "description": "کیت مراقبت اتو درایو شامل ۲۴ قطعه ابزار دستی، دستمال میکروفایبر، شامپو بدنه و واکس محافظ است. کیف حمل مقاوم در برابر آب.",
+     "specs": [
+      {
+       "label": "تعداد قطعات",
+       "value": "۲۴ عدد"
+      },
+      {
+       "label": "جنس ابزار",
+       "value": "فولاد کروم وانادیوم"
+      },
+      {
+       "label": "کیف حمل",
+       "value": "دارد"
+      }
+     ],
+     "badges": [
+      "جدید"
+     ],
+     "isFeatured": false,
+     "soldCount": 190,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 2,
+      "name": "Bosch",
+      "slug": "bosch"
+     },
+     "category": {
+      "id": 10,
+      "name": "لوازم جانبی خودرو",
+      "slug": "accessories"
+     }
+    }
+   ]
+  },
+  "autodrive-care-kit": {
+   "id": 14,
+   "slug": "autodrive-care-kit",
+   "name": "کیت مراقبت و ابزار خودرو اتو درایو",
+   "sku": "AD-KIT-0042",
+   "price": 1150000,
+   "comparePrice": 1450000,
+   "discountPercent": 21,
+   "stock": 45,
+   "inStock": true,
+   "rating": 4.3,
+   "reviewCount": 402,
+   "image": "/images/products/accessory.svg",
+   "gallery": [
+    "/images/products/accessory.svg"
+   ],
+   "shortDesc": "ست کامل ابزار، دستمال میکروفایبر و پولیش بدنه.",
+   "description": "کیت مراقبت اتو درایو شامل ۲۴ قطعه ابزار دستی، دستمال میکروفایبر، شامپو بدنه و واکس محافظ است. کیف حمل مقاوم در برابر آب.",
+   "specs": [
+    {
+     "label": "تعداد قطعات",
+     "value": "۲۴ عدد"
+    },
+    {
+     "label": "جنس ابزار",
+     "value": "فولاد کروم وانادیوم"
+    },
+    {
+     "label": "کیف حمل",
+     "value": "دارد"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": false,
+   "soldCount": 190,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 2,
+    "name": "Bosch",
+    "slug": "bosch"
+   },
+   "category": {
+    "id": 10,
+    "name": "لوازم جانبی خودرو",
+    "slug": "accessories"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 13,
+     "make": "Peugeot",
+     "model": "206",
+     "yearFrom": 2005,
+     "yearTo": 2012
+    },
+    {
+     "id": 7,
+     "make": "Toyota",
+     "model": "Corolla",
+     "yearFrom": 2014,
+     "yearTo": 2022
+    }
+   ],
+   "reviews": [],
+   "related": [
+    {
+     "id": 8,
+     "slug": "bosch-s4-battery-74ah",
+     "name": "باتری بوش ۷۴ آمپر سیلد",
+     "sku": "BSH-S4-74",
+     "price": 5600000,
+     "comparePrice": null,
+     "discountPercent": 0,
+     "stock": 15,
+     "inStock": true,
+     "rating": 4.7,
+     "reviewCount": 508,
+     "image": "/images/products/battery.svg",
+     "gallery": [
+      "/images/products/battery.svg"
+     ],
+     "shortDesc": "باتری بدون نیاز به سرویس با جریان راه‌اندازی بالا.",
+     "description": "باتری بوش S4 با فناوری سیلد و شبکه سربی مقاوم، جریان راه‌اندازی بالا و عمر طولانی دارد. مناسب خودروهای با تجهیزات برقی زیاد.",
+     "specs": [
+      {
+       "label": "ظرفیت",
+       "value": "۷۴ آمپر ساعت"
+      },
+      {
+       "label": "جریان راه‌اندازی",
+       "value": "۶۸۰ آمپر"
+      },
+      {
+       "label": "نوع",
+       "value": "سیلد بدون سرویس"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۸ ماه"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 230,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 2,
+      "name": "Bosch",
+      "slug": "bosch"
+     },
+     "category": {
+      "id": 7,
+      "name": "باتری",
+      "slug": "battery"
+     }
+    }
+   ]
+  },
+  "brembo-xtra-brake-disc-rear": {
+   "id": 15,
+   "slug": "brembo-xtra-brake-disc-rear",
+   "name": "دیسک ترمز برمبو سری Xtra عقب",
+   "sku": "BRM-XT-2457",
+   "price": 3950000,
+   "comparePrice": 4800000,
+   "discountPercent": 18,
+   "stock": 0,
+   "inStock": false,
+   "rating": 4.7,
+   "reviewCount": 289,
+   "image": "/images/products/disc.jpg",
+   "gallery": [
+    "/images/products/disc.jpg"
+   ],
+   "shortDesc": "دیسک عقب سوراخ‌دار با پایداری حرارتی بالا.",
+   "description": "دیسک ترمز عقب برمبو سری Xtra با همان فناوری سری جلو، تعادل ترمز و پایداری در مسیرهای طولانی را بهبود می‌دهد.",
+   "specs": [
+    {
+     "label": "قطر دیسک",
+     "value": "۳۰۰ میلی‌متر"
+    },
+    {
+     "label": "ضخامت",
+     "value": "۲۰ میلی‌متر"
+    },
+    {
+     "label": "محل نصب",
+     "value": "محور عقب"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۸ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 112,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 1,
+    "name": "Brembo",
+    "slug": "brembo"
+   },
+   "category": {
+    "id": 1,
+    "name": "ترمزها",
+    "slug": "brakes"
+   },
+   "vehicles": [
+    {
+     "id": 1,
+     "make": "BMW",
+     "model": "320i",
+     "yearFrom": 2016,
+     "yearTo": 2023
+    },
+    {
+     "id": 4,
+     "make": "Mercedes-Benz",
+     "model": "C200",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [],
+   "related": [
+    {
+     "id": 2,
+     "slug": "brembo-front-brake-pads",
+     "name": "لنت ترمز جلو برمبو",
+     "sku": "BRM-PD-0912",
+     "price": 1890000,
+     "comparePrice": 2350000,
+     "discountPercent": 20,
+     "stock": 34,
+     "inStock": true,
+     "rating": 4.8,
+     "reviewCount": 1245,
+     "image": "/images/products/pads.jpg",
+     "gallery": [
+      "/images/products/pads.jpg"
+     ],
+     "shortDesc": "لنت سرامیکی با گرد و غبار کم و ترمزگیری نرم و بی‌صدا.",
+     "description": "لنت ترمز برمبو با ترکیب سرامیکی، عملکرد یکنواخت در دماهای مختلف و گرد و غبار بسیار کم را ارائه می‌کند. صفحه پشتی با پوشش ضدزنگ و شیم‌های ضدلرزش، صدای ترمز را به حداقل می‌رساند.",
+     "specs": [
+      {
+       "label": "ترکیب",
+       "value": "سرامیکی"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور جلو"
+      },
+      {
+       "label": "تعداد در بسته",
+       "value": "۴ عدد"
+      },
+      {
+       "label": "دمای کارکرد",
+       "value": "تا ۶۵۰ درجه"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۲ ماه"
+      }
+     ],
+     "badges": [
+      "پرفروش"
+     ],
+     "isFeatured": true,
+     "soldCount": 410,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    },
+    {
+     "id": 1,
+     "slug": "brembo-xtra-brake-disc-front",
+     "name": "دیسک ترمز برمبو سری Xtra جلو",
+     "sku": "BRM-XT-2456",
+     "price": 4850000,
+     "comparePrice": 6200000,
+     "discountPercent": 22,
+     "stock": 18,
+     "inStock": true,
+     "rating": 4.9,
+     "reviewCount": 842,
+     "image": "/images/products/disc.jpg",
+     "gallery": [
+      "/images/products/disc.jpg"
+     ],
+     "shortDesc": "دیسک ترمز سوراخ‌دار با خنک‌کاری بالا و پایداری در ترمزهای شدید.",
+     "description": "دیسک ترمز برمبو سری Xtra با الگوی سوراخ‌کاری و شیاردار، پایداری حرارتی بالایی در رانندگی شهری و ورزشی ارائه می‌دهد. آلیاژ چدن با کربن بالا، مقاومت در برابر تاب‌برداشتن و لرزش را افزایش می‌دهد و همراه با لنت‌های استاندارد عملکردی، مسافت ترمز را کاهش می‌دهد.",
+     "specs": [
+      {
+       "label": "قطر دیسک",
+       "value": "۳۳۰ میلی‌متر"
+      },
+      {
+       "label": "ضخامت",
+       "value": "۲۸ میلی‌متر"
+      },
+      {
+       "label": "نوع",
+       "value": "سوراخ‌دار و شیاردار"
+      },
+      {
+       "label": "جنس",
+       "value": "چدن با کربن بالا"
+      },
+      {
+       "label": "محل نصب",
+       "value": "محور جلو"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۸ ماه ضمانت اصالت"
+      }
+     ],
+     "badges": [
+      "پرفروش"
+     ],
+     "isFeatured": true,
+     "soldCount": 320,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 1,
+      "name": "Brembo",
+      "slug": "brembo"
+     },
+     "category": {
+      "id": 1,
+      "name": "ترمزها",
+      "slug": "brakes"
+     }
+    }
+   ]
+  },
+  "power-mirror-body-part": {
+   "id": 13,
+   "slug": "power-mirror-body-part",
+   "name": "آینه بغل برقی با راهنما",
+   "sku": "BDY-MR-5521",
+   "price": 4200000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 11,
+   "inStock": true,
+   "rating": 4.4,
+   "reviewCount": 187,
+   "image": "/images/products/mirror.svg",
+   "gallery": [
+    "/images/products/mirror.svg"
+   ],
+   "shortDesc": "آینه برقی تاشو با گرم‌کن و چراغ راهنمای LED.",
+   "description": "آینه بغل برقی با موتور تاشو، گرم‌کن شیشه و چراغ راهنمای LED. پوسته با رنگ مشکی آماده رنگ‌آمیزی مطابق رنگ بدنه.",
+   "specs": [
+    {
+     "label": "عملکرد",
+     "value": "برقی تاشو"
+    },
+    {
+     "label": "گرم‌کن",
+     "value": "دارد"
+    },
+    {
+     "label": "راهنمای LED",
+     "value": "دارد"
+    },
+    {
+     "label": "سمت",
+     "value": "چپ"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 66,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 12,
+    "name": "Valeo",
+    "slug": "valeo"
+   },
+   "category": {
+    "id": 9,
+    "name": "قطعات بدنه",
+    "slug": "body"
+   },
+   "vehicles": [
+    {
+     "id": 9,
+     "make": "Hyundai",
+     "model": "Tucson",
+     "yearFrom": 2016,
+     "yearTo": 2022
+    },
+    {
+     "id": 18,
+     "make": "Iran Khodro",
+     "model": "Samand",
+     "yearFrom": 2003,
+     "yearTo": 2019
+    },
+    {
+     "id": 6,
+     "make": "Toyota",
+     "model": "Camry",
+     "yearFrom": 2015,
+     "yearTo": 2023
+    }
+   ],
+   "reviews": [],
+   "related": [
+    {
+     "id": 12,
+     "slug": "valeo-headlight-assembly",
+     "name": "چراغ جلوی کامل والئو",
+     "sku": "VLO-HL-9012",
+     "price": 8900000,
+     "comparePrice": null,
+     "discountPercent": 0,
+     "stock": 4,
+     "inStock": true,
+     "rating": 4.5,
+     "reviewCount": 216,
+     "image": "/images/products/headlight.svg",
+     "gallery": [
+      "/images/products/headlight.svg"
+     ],
+     "shortDesc": "چراغ جلو پروجکتوری با لنز شفاف و تنظیم برقی.",
+     "description": "چراغ جلوی والئو با لنز پلی‌کربنات ضدخش و رفلکتور چندوجهی، نوردهی دقیق و ظاهری مدرن ارائه می‌دهد. سازگار با تنظیم ارتفاع برقی خودرو.",
+     "specs": [
+      {
+       "label": "نوع",
+       "value": "پروجکتوری"
+      },
+      {
+       "label": "لنز",
+       "value": "پلی‌کربنات ضدخش"
+      },
+      {
+       "label": "سمت",
+       "value": "راست"
+      },
+      {
+       "label": "گارانتی",
+       "value": "۱۲ ماه"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 41,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 12,
+      "name": "Valeo",
+      "slug": "valeo"
+     },
+     "category": {
+      "id": 6,
+      "name": "چراغ و روشنایی",
+      "slug": "lighting"
+     }
+    }
+   ]
+  },
+  "sachs-clutch-kit": {
+   "id": 11,
+   "slug": "sachs-clutch-kit",
+   "name": "کیت کلاچ ساکس",
+   "sku": "SCH-KIT-3200",
+   "price": 9800000,
+   "comparePrice": 11900000,
+   "discountPercent": 18,
+   "stock": 6,
+   "inStock": true,
+   "rating": 4.6,
+   "reviewCount": 318,
+   "image": "/images/products/clutch.svg",
+   "gallery": [
+    "/images/products/clutch.svg"
+   ],
+   "shortDesc": "کیت کامل شامل دیسک، صفحه فشار و بلبرینگ رهاکن.",
+   "description": "کیت کلاچ ساکس با دیسک آج‌دار و صفحه فشار کالیبره، انتقال قدرت نرم و پایداری در بارهای سنگین را تضمین می‌کند. شامل بلبرینگ رهاکن و ابزار تراز.",
+   "specs": [
+    {
+     "label": "محتویات",
+     "value": "دیسک، صفحه فشار، بلبرینگ"
+    },
+    {
+     "label": "قطر",
+     "value": "۲۲۸ میلی‌متر"
+    },
+    {
+     "label": "نوع",
+     "value": "خشک تک‌صفحه"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [
+    "جدید"
+   ],
+   "isFeatured": false,
+   "soldCount": 58,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 10,
+    "name": "Sachs",
+    "slug": "sachs"
+   },
+   "category": {
+    "id": 11,
+    "name": "سیستم انتقال قدرت",
+    "slug": "drivetrain"
+   },
+   "vehicles": [
+    {
+     "id": 14,
+     "make": "Peugeot",
+     "model": "405",
+     "yearFrom": 1995,
+     "yearTo": 2003
+    },
+    {
+     "id": 15,
+     "make": "Peugeot",
+     "model": "Pars",
+     "yearFrom": 2003,
+     "yearTo": 2011
+    },
+    {
+     "id": 16,
+     "make": "Renault",
+     "model": "L90",
+     "yearFrom": 2007,
+     "yearTo": 2013
+    }
+   ],
+   "reviews": [
+    {
+     "id": 12,
+     "author_name": "سعید ابراهیمی",
+     "rating": 4,
+     "title": "کیت کامل",
+     "comment": "همه قطعات داخل جعبه بود و کلاچ نرم گرفته می‌شود.",
+     "created_at": "2026-11-20T15:08:00.857Z"
+    }
+   ],
+   "related": []
+  },
+  "valeo-headlight-assembly": {
+   "id": 12,
+   "slug": "valeo-headlight-assembly",
+   "name": "چراغ جلوی کامل والئو",
+   "sku": "VLO-HL-9012",
+   "price": 8900000,
+   "comparePrice": null,
+   "discountPercent": 0,
+   "stock": 4,
+   "inStock": true,
+   "rating": 4.5,
+   "reviewCount": 216,
+   "image": "/images/products/headlight.svg",
+   "gallery": [
+    "/images/products/headlight.svg"
+   ],
+   "shortDesc": "چراغ جلو پروجکتوری با لنز شفاف و تنظیم برقی.",
+   "description": "چراغ جلوی والئو با لنز پلی‌کربنات ضدخش و رفلکتور چندوجهی، نوردهی دقیق و ظاهری مدرن ارائه می‌دهد. سازگار با تنظیم ارتفاع برقی خودرو.",
+   "specs": [
+    {
+     "label": "نوع",
+     "value": "پروجکتوری"
+    },
+    {
+     "label": "لنز",
+     "value": "پلی‌کربنات ضدخش"
+    },
+    {
+     "label": "سمت",
+     "value": "راست"
+    },
+    {
+     "label": "گارانتی",
+     "value": "۱۲ ماه"
+    }
+   ],
+   "badges": [],
+   "isFeatured": false,
+   "soldCount": 41,
+   "isActive": true,
+   "createdAt": "2026-12-20T15:08:00.857Z",
+   "brand": {
+    "id": 12,
+    "name": "Valeo",
+    "slug": "valeo"
+   },
+   "category": {
+    "id": 6,
+    "name": "چراغ و روشنایی",
+    "slug": "lighting"
+   },
+   "vehicles": [
+    {
+     "id": 10,
+     "make": "Hyundai",
+     "model": "Sonata",
+     "yearFrom": 2015,
+     "yearTo": 2021
+    },
+    {
+     "id": 12,
+     "make": "Kia",
+     "model": "Cerato",
+     "yearFrom": 2015,
+     "yearTo": 2020
+    },
+    {
+     "id": 7,
+     "make": "Toyota",
+     "model": "Corolla",
+     "yearFrom": 2014,
+     "yearTo": 2022
+    }
+   ],
+   "reviews": [],
+   "related": [
+    {
+     "id": 5,
+     "slug": "philips-led-h7-ultinon",
+     "name": "لامپ LED فیلیپس H7 اولتینون",
+     "sku": "PHL-LED-H7",
+     "price": 1650000,
+     "comparePrice": 2100000,
+     "discountPercent": 21,
+     "stock": 40,
+     "inStock": true,
+     "rating": 4.6,
+     "reviewCount": 1102,
+     "image": "/images/products/led.jpg",
+     "gallery": [
+      "/images/products/led.jpg"
+     ],
+     "shortDesc": "نور سفید ۶۰۰۰ کلوین با مصرف پایین و نصب بدون تغییر سیم‌کشی.",
+     "description": "لامپ LED فیلیپس اولتینون با تراشه‌های باکیفیت و سیستم خنک‌کاری فعال، نوردهی یکنواخت و عمر طولانی دارد. الگوی نور مطابق استاندارد است تا چشم رانندگان مقابل را آزار ندهد.",
+     "specs": [
+      {
+       "label": "سوکت",
+       "value": "H7"
+      },
+      {
+       "label": "دمای رنگ",
+       "value": "۶۰۰۰ کلوین"
+      },
+      {
+       "label": "توان",
+       "value": "۲۰ وات"
+      },
+      {
+       "label": "عمر مفید",
+       "value": "۳۰۰۰ ساعت"
+      }
+     ],
+     "badges": [
+      "پرفروش"
+     ],
+     "isFeatured": true,
+     "soldCount": 512,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 8,
+      "name": "Philips",
+      "slug": "philips"
+     },
+     "category": {
+      "id": 6,
+      "name": "چراغ و روشنایی",
+      "slug": "lighting"
+     }
+    },
+    {
+     "id": 13,
+     "slug": "power-mirror-body-part",
+     "name": "آینه بغل برقی با راهنما",
+     "sku": "BDY-MR-5521",
+     "price": 4200000,
+     "comparePrice": null,
+     "discountPercent": 0,
+     "stock": 11,
+     "inStock": true,
+     "rating": 4.4,
+     "reviewCount": 187,
+     "image": "/images/products/mirror.svg",
+     "gallery": [
+      "/images/products/mirror.svg"
+     ],
+     "shortDesc": "آینه برقی تاشو با گرم‌کن و چراغ راهنمای LED.",
+     "description": "آینه بغل برقی با موتور تاشو، گرم‌کن شیشه و چراغ راهنمای LED. پوسته با رنگ مشکی آماده رنگ‌آمیزی مطابق رنگ بدنه.",
+     "specs": [
+      {
+       "label": "عملکرد",
+       "value": "برقی تاشو"
+      },
+      {
+       "label": "گرم‌کن",
+       "value": "دارد"
+      },
+      {
+       "label": "راهنمای LED",
+       "value": "دارد"
+      },
+      {
+       "label": "سمت",
+       "value": "چپ"
+      }
+     ],
+     "badges": [],
+     "isFeatured": false,
+     "soldCount": 66,
+     "isActive": true,
+     "createdAt": "2026-12-20T15:08:00.857Z",
+     "brand": {
+      "id": 12,
+      "name": "Valeo",
+      "slug": "valeo"
+     },
+     "category": {
+      "id": 9,
+      "name": "قطعات بدنه",
+      "slug": "body"
+     }
+    }
+   ]
+  }
+ },
+ "customerProfile": {
+  "id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+  "firstName": "کاربر",
+  "lastName": "نمونه",
+  "email": "user@autodrive.ir",
+  "phone": "09121111111",
+  "role": "customer",
+  "createdAt": "2026-12-20T15:08:00.857Z"
+ },
+ "customerOrders": [
+  {
+   "id": 1,
+   "orderNumber": "AD-14030000",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "unpaid",
+   "subtotal": 6740000,
+   "discount": 0,
+   "total": 6740000,
+   "couponCode": null,
+   "status": "pending",
+   "trackingCode": null,
+   "createdAt": "2026-12-19T15:08:00.857Z",
+   "updatedAt": "2026-12-19T15:08:00.857Z",
+   "items": [],
+   "itemCount": 2,
+   "firstImage": "/images/products/disc.jpg",
+   "firstItem": "دیسک ترمز برمبو سری Xtra جلو"
+  },
+  {
+   "id": 2,
+   "orderNumber": "AD-14030001",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 45000,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 1920000,
+   "discount": 0,
+   "total": 1965000,
+   "couponCode": null,
+   "status": "processing",
+   "trackingCode": null,
+   "createdAt": "2026-12-17T15:08:00.857Z",
+   "updatedAt": "2026-12-17T15:08:00.857Z",
+   "items": [],
+   "itemCount": 1,
+   "firstImage": "/images/products/plugs.svg",
+   "firstItem": "شمع ایریدیم NGK"
+  },
+  {
+   "id": 3,
+   "orderNumber": "AD-14030002",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 5750000,
+   "discount": 0,
+   "total": 5750000,
+   "couponCode": null,
+   "status": "shipped",
+   "trackingCode": "IR1015838",
+   "createdAt": "2026-12-14T15:08:00.857Z",
+   "updatedAt": "2026-12-14T15:08:00.857Z",
+   "items": [],
+   "itemCount": 2,
+   "firstImage": "/images/products/oil.svg",
+   "firstItem": "روغن موتور کاسترول EDGE 5W-30"
+  },
+  {
+   "id": 4,
+   "orderNumber": "AD-14030003",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 14900000,
+   "discount": 0,
+   "total": 14900000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1023757",
+   "createdAt": "2026-12-11T15:08:00.857Z",
+   "updatedAt": "2026-12-11T15:08:00.857Z",
+   "items": [],
+   "itemCount": 1,
+   "firstImage": "/images/products/rim.svg",
+   "firstItem": "رینگ آلومینیومی RTX ۱۷ اینچ"
+  },
+  {
+   "id": 5,
+   "orderNumber": "AD-14030004",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 45000,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 3300000,
+   "discount": 0,
+   "total": 3345000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1031676",
+   "createdAt": "2026-12-08T15:08:00.857Z",
+   "updatedAt": "2026-12-08T15:08:00.857Z",
+   "items": [],
+   "itemCount": 1,
+   "firstImage": "/images/products/led.jpg",
+   "firstItem": "لامپ LED فیلیپس H7 اولتینون"
+  },
+  {
+   "id": 6,
+   "orderNumber": "AD-14030005",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "refunded",
+   "subtotal": 5600000,
+   "discount": 0,
+   "total": 5600000,
+   "couponCode": null,
+   "status": "cancelled",
+   "trackingCode": null,
+   "createdAt": "2026-12-04T15:08:00.857Z",
+   "updatedAt": "2026-12-04T15:08:00.857Z",
+   "items": [],
+   "itemCount": 1,
+   "firstImage": "/images/products/battery.svg",
+   "firstItem": "باتری بوش ۷۴ آمپر سیلد"
+  },
+  {
+   "id": 7,
+   "orderNumber": "AD-14030006",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 13800000,
+   "discount": 0,
+   "total": 13800000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1047514",
+   "createdAt": "2026-11-29T15:08:00.857Z",
+   "updatedAt": "2026-11-29T15:08:00.857Z",
+   "items": [],
+   "itemCount": 1,
+   "firstImage": "/images/products/shock.jpg",
+   "firstItem": "کمک فنر بیلشتاین B6"
+  },
+  {
+   "id": 8,
+   "orderNumber": "AD-14030007",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 11720000,
+   "discount": 0,
+   "total": 11720000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1055433",
+   "createdAt": "2026-11-24T15:08:00.857Z",
+   "updatedAt": "2026-11-24T15:08:00.857Z",
+   "items": [],
+   "itemCount": 2,
+   "firstImage": "/images/products/clutch.svg",
+   "firstItem": "کیت کلاچ ساکس"
+  }
+ ],
+ "customerOrderDetails": {
+  "1": {
+   "id": 1,
+   "orderNumber": "AD-14030000",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "unpaid",
+   "subtotal": 6740000,
+   "discount": 0,
+   "total": 6740000,
+   "couponCode": null,
+   "status": "pending",
+   "trackingCode": null,
+   "createdAt": "2026-12-19T15:08:00.857Z",
+   "updatedAt": "2026-12-19T15:08:00.857Z",
+   "items": [
+    {
+     "id": 1,
+     "productId": 1,
+     "name": "دیسک ترمز برمبو سری Xtra جلو",
+     "sku": "BRM-XT-2456",
+     "image": "/images/products/disc.jpg",
+     "price": 4850000,
+     "quantity": 1
+    },
+    {
+     "id": 2,
+     "productId": 2,
+     "name": "لنت ترمز جلو برمبو",
+     "sku": "BRM-PD-0912",
+     "image": "/images/products/pads.jpg",
+     "price": 1890000,
+     "quantity": 1
+    }
+   ]
+  },
+  "2": {
+   "id": 2,
+   "orderNumber": "AD-14030001",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 45000,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 1920000,
+   "discount": 0,
+   "total": 1965000,
+   "couponCode": null,
+   "status": "processing",
+   "trackingCode": null,
+   "createdAt": "2026-12-17T15:08:00.857Z",
+   "updatedAt": "2026-12-17T15:08:00.857Z",
+   "items": [
+    {
+     "id": 3,
+     "productId": 9,
+     "name": "شمع ایریدیم NGK",
+     "sku": "NGK-IR-7789",
+     "image": "/images/products/plugs.svg",
+     "price": 480000,
+     "quantity": 4
+    }
+   ]
+  },
+  "3": {
+   "id": 3,
+   "orderNumber": "AD-14030002",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 5750000,
+   "discount": 0,
+   "total": 5750000,
+   "couponCode": null,
+   "status": "shipped",
+   "trackingCode": "IR1015838",
+   "createdAt": "2026-12-14T15:08:00.857Z",
+   "updatedAt": "2026-12-14T15:08:00.857Z",
+   "items": [
+    {
+     "id": 4,
+     "productId": 10,
+     "name": "روغن موتور کاسترول EDGE 5W-30",
+     "sku": "CST-EDGE-530",
+     "image": "/images/products/oil.svg",
+     "price": 1250000,
+     "quantity": 2
+    },
+    {
+     "id": 5,
+     "productId": 3,
+     "name": "فیلتر هوای K&N مدل 33-2456",
+     "sku": "KN-33-2456",
+     "image": "/images/products/airfilter.jpg",
+     "price": 3250000,
+     "quantity": 1
+    }
+   ]
+  },
+  "4": {
+   "id": 4,
+   "orderNumber": "AD-14030003",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 14900000,
+   "discount": 0,
+   "total": 14900000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1023757",
+   "createdAt": "2026-12-11T15:08:00.857Z",
+   "updatedAt": "2026-12-11T15:08:00.857Z",
+   "items": [
+    {
+     "id": 6,
+     "productId": 7,
+     "name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+     "sku": "RTX-17-7635",
+     "image": "/images/products/rim.svg",
+     "price": 14900000,
+     "quantity": 1
+    }
+   ]
+  },
+  "5": {
+   "id": 5,
+   "orderNumber": "AD-14030004",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 45000,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 3300000,
+   "discount": 0,
+   "total": 3345000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1031676",
+   "createdAt": "2026-12-08T15:08:00.857Z",
+   "updatedAt": "2026-12-08T15:08:00.857Z",
+   "items": [
+    {
+     "id": 7,
+     "productId": 5,
+     "name": "لامپ LED فیلیپس H7 اولتینون",
+     "sku": "PHL-LED-H7",
+     "image": "/images/products/led.jpg",
+     "price": 1650000,
+     "quantity": 2
+    }
+   ]
+  },
+  "6": {
+   "id": 6,
+   "orderNumber": "AD-14030005",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "refunded",
+   "subtotal": 5600000,
+   "discount": 0,
+   "total": 5600000,
+   "couponCode": null,
+   "status": "cancelled",
+   "trackingCode": null,
+   "createdAt": "2026-12-04T15:08:00.857Z",
+   "updatedAt": "2026-12-04T15:08:00.857Z",
+   "items": [
+    {
+     "id": 8,
+     "productId": 8,
+     "name": "باتری بوش ۷۴ آمپر سیلد",
+     "sku": "BSH-S4-74",
+     "image": "/images/products/battery.svg",
+     "price": 5600000,
+     "quantity": 1
+    }
+   ]
+  },
+  "7": {
+   "id": 7,
+   "orderNumber": "AD-14030006",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 13800000,
+   "discount": 0,
+   "total": 13800000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1047514",
+   "createdAt": "2026-11-29T15:08:00.857Z",
+   "updatedAt": "2026-11-29T15:08:00.857Z",
+   "items": [
+    {
+     "id": 9,
+     "productId": 4,
+     "name": "کمک فنر بیلشتاین B6",
+     "sku": "BLS-B6-4412",
+     "image": "/images/products/shock.jpg",
+     "price": 6900000,
+     "quantity": 2
+    }
+   ]
+  },
+  "8": {
+   "id": 8,
+   "orderNumber": "AD-14030007",
+   "userId": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+   "customer": {
+    "firstName": "کاربر",
+    "lastName": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postalCode": "1234567890",
+    "note": null
+   },
+   "shippingMethod": "standard",
+   "shippingCost": 0,
+   "paymentMethod": "online",
+   "paymentStatus": "paid",
+   "subtotal": 11720000,
+   "discount": 0,
+   "total": 11720000,
+   "couponCode": null,
+   "status": "delivered",
+   "trackingCode": "IR1055433",
+   "createdAt": "2026-11-24T15:08:00.857Z",
+   "updatedAt": "2026-11-24T15:08:00.857Z",
+   "items": [
+    {
+     "id": 10,
+     "productId": 11,
+     "name": "کیت کلاچ ساکس",
+     "sku": "SCH-KIT-3200",
+     "image": "/images/products/clutch.svg",
+     "price": 9800000,
+     "quantity": 1
+    },
+    {
+     "id": 11,
+     "productId": 9,
+     "name": "شمع ایریدیم NGK",
+     "sku": "NGK-IR-7789",
+     "image": "/images/products/plugs.svg",
+     "price": 480000,
+     "quantity": 4
+    }
+   ]
+  }
+ },
+ "addresses": [],
+ "wishlist": [],
+ "adminProfile": {
+  "id": "7e4a9666-4030-426a-b722-77282afb5f7f",
+  "firstName": "مدیر",
+  "lastName": "اتو درایو",
+  "email": "admin@autodrive.ir",
+  "phone": "09120000000",
+  "role": "admin",
+  "createdAt": "2026-12-20T15:08:00.857Z"
+ },
+ "admin": {
+  "stats": {
+   "orders_total": 8,
+   "orders_pending": 1,
+   "orders_processing": 1,
+   "orders_shipped": 1,
+   "revenue_total": 51480000,
+   "revenue_today": 0,
+   "revenue_month": 25960000,
+   "customers": 1,
+   "products_total": 15,
+   "products_out": 1,
+   "reviews_pending": 0,
+   "subscribers": 0,
+   "unread_messages": 0,
+   "chart": [
+    {
+     "day": "2026-12-07",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-08",
+     "revenue": 3345000,
+     "orders": 1
+    },
+    {
+     "day": "2026-12-09",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-10",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-11",
+     "revenue": 14900000,
+     "orders": 1
+    },
+    {
+     "day": "2026-12-12",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-13",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-14",
+     "revenue": 5750000,
+     "orders": 1
+    },
+    {
+     "day": "2026-12-15",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-16",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-17",
+     "revenue": 1965000,
+     "orders": 1
+    },
+    {
+     "day": "2026-12-18",
+     "revenue": 0,
+     "orders": 0
+    },
+    {
+     "day": "2026-12-19",
+     "revenue": 0,
+     "orders": 1
+    },
+    {
+     "day": "2026-12-20",
+     "revenue": 0,
+     "orders": 0
+    }
+   ],
+   "recentOrders": [
+    {
+     "id": 1,
+     "order_number": "AD-14030000",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "6740000",
+     "status": "pending",
+     "payment_status": "unpaid",
+     "created_at": "2026-12-19T15:08:00.857Z"
+    },
+    {
+     "id": 2,
+     "order_number": "AD-14030001",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "1965000",
+     "status": "processing",
+     "payment_status": "paid",
+     "created_at": "2026-12-17T15:08:00.857Z"
+    },
+    {
+     "id": 3,
+     "order_number": "AD-14030002",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "5750000",
+     "status": "shipped",
+     "payment_status": "paid",
+     "created_at": "2026-12-14T15:08:00.857Z"
+    },
+    {
+     "id": 4,
+     "order_number": "AD-14030003",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "14900000",
+     "status": "delivered",
+     "payment_status": "paid",
+     "created_at": "2026-12-11T15:08:00.857Z"
+    },
+    {
+     "id": 5,
+     "order_number": "AD-14030004",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "3345000",
+     "status": "delivered",
+     "payment_status": "paid",
+     "created_at": "2026-12-08T15:08:00.857Z"
+    },
+    {
+     "id": 6,
+     "order_number": "AD-14030005",
+     "first_name": "کاربر",
+     "last_name": "نمونه",
+     "total": "5600000",
+     "status": "cancelled",
+     "payment_status": "refunded",
+     "created_at": "2026-12-04T15:08:00.857Z"
+    }
+   ],
+   "topProducts": [
+    {
+     "id": 10,
+     "name": "روغن موتور کاسترول EDGE 5W-30",
+     "image": "/images/products/oil.svg",
+     "price": 1250000,
+     "sold_count": 1200,
+     "stock": 60
+    },
+    {
+     "id": 9,
+     "name": "شمع ایریدیم NGK",
+     "image": "/images/products/plugs.svg",
+     "price": 480000,
+     "sold_count": 940,
+     "stock": 120
+    },
+    {
+     "id": 5,
+     "name": "لامپ LED فیلیپس H7 اولتینون",
+     "image": "/images/products/led.jpg",
+     "price": 1650000,
+     "sold_count": 512,
+     "stock": 40
+    },
+    {
+     "id": 2,
+     "name": "لنت ترمز جلو برمبو",
+     "image": "/images/products/pads.jpg",
+     "price": 1890000,
+     "sold_count": 410,
+     "stock": 34
+    },
+    {
+     "id": 1,
+     "name": "دیسک ترمز برمبو سری Xtra جلو",
+     "image": "/images/products/disc.jpg",
+     "price": 4850000,
+     "sold_count": 320,
+     "stock": 18
+    }
+   ]
+  },
+  "products": [
+   {
+    "id": 15,
+    "slug": "brembo-xtra-brake-disc-rear",
+    "name": "دیسک ترمز برمبو سری Xtra عقب",
+    "sku": "BRM-XT-2457",
+    "price": 3950000,
+    "comparePrice": 4800000,
+    "discountPercent": 18,
+    "stock": 0,
+    "inStock": false,
+    "rating": 4.7,
+    "reviewCount": 289,
+    "image": "/images/products/disc.jpg",
+    "gallery": [
+     "/images/products/disc.jpg"
+    ],
+    "shortDesc": "دیسک عقب سوراخ‌دار با پایداری حرارتی بالا.",
+    "description": "دیسک ترمز عقب برمبو سری Xtra با همان فناوری سری جلو، تعادل ترمز و پایداری در مسیرهای طولانی را بهبود می‌دهد.",
+    "specs": [
+     {
+      "label": "قطر دیسک",
+      "value": "۳۰۰ میلی‌متر"
+     },
+     {
+      "label": "ضخامت",
+      "value": "۲۰ میلی‌متر"
+     },
+     {
+      "label": "محل نصب",
+      "value": "محور عقب"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۸ ماه"
+     }
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "soldCount": 112,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 1,
+     "name": "Brembo",
+     "slug": "brembo"
+    },
+    "category": {
+     "id": 1,
+     "name": "ترمزها",
+     "slug": "brakes"
+    }
+   },
+   {
+    "id": 14,
+    "slug": "autodrive-care-kit",
+    "name": "کیت مراقبت و ابزار خودرو اتو درایو",
+    "sku": "AD-KIT-0042",
+    "price": 1150000,
+    "comparePrice": 1450000,
+    "discountPercent": 21,
+    "stock": 45,
+    "inStock": true,
+    "rating": 4.3,
+    "reviewCount": 402,
+    "image": "/images/products/accessory.svg",
+    "gallery": [
+     "/images/products/accessory.svg"
+    ],
+    "shortDesc": "ست کامل ابزار، دستمال میکروفایبر و پولیش بدنه.",
+    "description": "کیت مراقبت اتو درایو شامل ۲۴ قطعه ابزار دستی، دستمال میکروفایبر، شامپو بدنه و واکس محافظ است. کیف حمل مقاوم در برابر آب.",
+    "specs": [
+     {
+      "label": "تعداد قطعات",
+      "value": "۲۴ عدد"
+     },
+     {
+      "label": "جنس ابزار",
+      "value": "فولاد کروم وانادیوم"
+     },
+     {
+      "label": "کیف حمل",
+      "value": "دارد"
+     }
+    ],
+    "badges": [
+     "جدید"
+    ],
+    "isFeatured": false,
+    "soldCount": 190,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 2,
+     "name": "Bosch",
+     "slug": "bosch"
+    },
+    "category": {
+     "id": 10,
+     "name": "لوازم جانبی خودرو",
+     "slug": "accessories"
+    }
+   },
+   {
+    "id": 13,
+    "slug": "power-mirror-body-part",
+    "name": "آینه بغل برقی با راهنما",
+    "sku": "BDY-MR-5521",
+    "price": 4200000,
+    "comparePrice": null,
+    "discountPercent": 0,
+    "stock": 11,
+    "inStock": true,
+    "rating": 4.4,
+    "reviewCount": 187,
+    "image": "/images/products/mirror.svg",
+    "gallery": [
+     "/images/products/mirror.svg"
+    ],
+    "shortDesc": "آینه برقی تاشو با گرم‌کن و چراغ راهنمای LED.",
+    "description": "آینه بغل برقی با موتور تاشو، گرم‌کن شیشه و چراغ راهنمای LED. پوسته با رنگ مشکی آماده رنگ‌آمیزی مطابق رنگ بدنه.",
+    "specs": [
+     {
+      "label": "عملکرد",
+      "value": "برقی تاشو"
+     },
+     {
+      "label": "گرم‌کن",
+      "value": "دارد"
+     },
+     {
+      "label": "راهنمای LED",
+      "value": "دارد"
+     },
+     {
+      "label": "سمت",
+      "value": "چپ"
+     }
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "soldCount": 66,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 12,
+     "name": "Valeo",
+     "slug": "valeo"
+    },
+    "category": {
+     "id": 9,
+     "name": "قطعات بدنه",
+     "slug": "body"
+    }
+   },
+   {
+    "id": 12,
+    "slug": "valeo-headlight-assembly",
+    "name": "چراغ جلوی کامل والئو",
+    "sku": "VLO-HL-9012",
+    "price": 8900000,
+    "comparePrice": null,
+    "discountPercent": 0,
+    "stock": 4,
+    "inStock": true,
+    "rating": 4.5,
+    "reviewCount": 216,
+    "image": "/images/products/headlight.svg",
+    "gallery": [
+     "/images/products/headlight.svg"
+    ],
+    "shortDesc": "چراغ جلو پروجکتوری با لنز شفاف و تنظیم برقی.",
+    "description": "چراغ جلوی والئو با لنز پلی‌کربنات ضدخش و رفلکتور چندوجهی، نوردهی دقیق و ظاهری مدرن ارائه می‌دهد. سازگار با تنظیم ارتفاع برقی خودرو.",
+    "specs": [
+     {
+      "label": "نوع",
+      "value": "پروجکتوری"
+     },
+     {
+      "label": "لنز",
+      "value": "پلی‌کربنات ضدخش"
+     },
+     {
+      "label": "سمت",
+      "value": "راست"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۲ ماه"
+     }
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "soldCount": 41,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 12,
+     "name": "Valeo",
+     "slug": "valeo"
+    },
+    "category": {
+     "id": 6,
+     "name": "چراغ و روشنایی",
+     "slug": "lighting"
+    }
+   },
+   {
+    "id": 11,
+    "slug": "sachs-clutch-kit",
+    "name": "کیت کلاچ ساکس",
+    "sku": "SCH-KIT-3200",
+    "price": 9800000,
+    "comparePrice": 11900000,
+    "discountPercent": 18,
+    "stock": 6,
+    "inStock": true,
+    "rating": 4.6,
+    "reviewCount": 318,
+    "image": "/images/products/clutch.svg",
+    "gallery": [
+     "/images/products/clutch.svg"
+    ],
+    "shortDesc": "کیت کامل شامل دیسک، صفحه فشار و بلبرینگ رهاکن.",
+    "description": "کیت کلاچ ساکس با دیسک آج‌دار و صفحه فشار کالیبره، انتقال قدرت نرم و پایداری در بارهای سنگین را تضمین می‌کند. شامل بلبرینگ رهاکن و ابزار تراز.",
+    "specs": [
+     {
+      "label": "محتویات",
+      "value": "دیسک، صفحه فشار، بلبرینگ"
+     },
+     {
+      "label": "قطر",
+      "value": "۲۲۸ میلی‌متر"
+     },
+     {
+      "label": "نوع",
+      "value": "خشک تک‌صفحه"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۲ ماه"
+     }
+    ],
+    "badges": [
+     "جدید"
+    ],
+    "isFeatured": false,
+    "soldCount": 58,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 10,
+     "name": "Sachs",
+     "slug": "sachs"
+    },
+    "category": {
+     "id": 11,
+     "name": "سیستم انتقال قدرت",
+     "slug": "drivetrain"
+    }
+   },
+   {
+    "id": 10,
+    "slug": "castrol-edge-5w30-oil",
+    "name": "روغن موتور کاسترول EDGE 5W-30",
+    "sku": "CST-EDGE-530",
+    "price": 1250000,
+    "comparePrice": 1480000,
+    "discountPercent": 16,
+    "stock": 60,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 2140,
+    "image": "/images/products/oil.svg",
+    "gallery": [
+     "/images/products/oil.svg"
+    ],
+    "shortDesc": "روغن تمام‌سنتتیک با محافظت بالا در دماهای شدید.",
+    "description": "روغن کاسترول EDGE با فناوری Fluid Titanium، اصطکاک را کاهش می‌دهد و در شرایط سخت شهری از موتور محافظت می‌کند. مناسب موتورهای بنزینی مدرن با توربو.",
+    "specs": [
+     {
+      "label": "گرانروی",
+      "value": "5W-30"
+     },
+     {
+      "label": "نوع",
+      "value": "تمام‌سنتتیک"
+     },
+     {
+      "label": "حجم",
+      "value": "۴ لیتر"
+     },
+     {
+      "label": "استاندارد",
+      "value": "API SN/CF"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": false,
+    "soldCount": 1200,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 9,
+     "name": "Castrol",
+     "slug": "castrol"
+    },
+    "category": {
+     "id": 12,
+     "name": "روغن و روانکارها",
+     "slug": "oils"
+    }
+   },
+   {
+    "id": 9,
+    "slug": "ngk-iridium-spark-plug",
+    "name": "شمع ایریدیم NGK",
+    "sku": "NGK-IR-7789",
+    "price": 480000,
+    "comparePrice": 620000,
+    "discountPercent": 23,
+    "stock": 120,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewCount": 1876,
+    "image": "/images/products/plugs.svg",
+    "gallery": [
+     "/images/products/plugs.svg"
+    ],
+    "shortDesc": "احتراق کامل‌تر، استارت سریع‌تر و مصرف سوخت بهینه.",
+    "description": "شمع ایریدیم NGK با الکترود مرکزی باریک، ولتاژ کمتر برای جرقه‌زنی نیاز دارد و احتراق کامل‌تری ایجاد می‌کند. عمر مفید بالاتر و پایداری در دورهای بالا از مزایای آن است.",
+    "specs": [
+     {
+      "label": "جنس الکترود",
+      "value": "ایریدیم"
+     },
+     {
+      "label": "فاصله الکترود",
+      "value": "۰.۸ میلی‌متر"
+     },
+     {
+      "label": "تعداد در بسته",
+      "value": "۱ عدد"
+     },
+     {
+      "label": "عمر مفید",
+      "value": "۸۰٬۰۰۰ کیلومتر"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": false,
+    "soldCount": 940,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 3,
+     "name": "NGK",
+     "slug": "ngk"
+    },
+    "category": {
+     "id": 4,
+     "name": "قطعات موتور",
+     "slug": "engine"
+    }
+   },
+   {
+    "id": 8,
+    "slug": "bosch-s4-battery-74ah",
+    "name": "باتری بوش ۷۴ آمپر سیلد",
+    "sku": "BSH-S4-74",
+    "price": 5600000,
+    "comparePrice": null,
+    "discountPercent": 0,
+    "stock": 15,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewCount": 508,
+    "image": "/images/products/battery.svg",
+    "gallery": [
+     "/images/products/battery.svg"
+    ],
+    "shortDesc": "باتری بدون نیاز به سرویس با جریان راه‌اندازی بالا.",
+    "description": "باتری بوش S4 با فناوری سیلد و شبکه سربی مقاوم، جریان راه‌اندازی بالا و عمر طولانی دارد. مناسب خودروهای با تجهیزات برقی زیاد.",
+    "specs": [
+     {
+      "label": "ظرفیت",
+      "value": "۷۴ آمپر ساعت"
+     },
+     {
+      "label": "جریان راه‌اندازی",
+      "value": "۶۸۰ آمپر"
+     },
+     {
+      "label": "نوع",
+      "value": "سیلد بدون سرویس"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۸ ماه"
+     }
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "soldCount": 230,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 2,
+     "name": "Bosch",
+     "slug": "bosch"
+    },
+    "category": {
+     "id": 7,
+     "name": "باتری",
+     "slug": "battery"
+    }
+   },
+   {
+    "id": 7,
+    "slug": "rtx-alloy-wheel-17",
+    "name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+    "sku": "RTX-17-7635",
+    "price": 14900000,
+    "comparePrice": 17500000,
+    "discountPercent": 15,
+    "stock": 9,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 632,
+    "image": "/images/products/rim.svg",
+    "gallery": [
+     "/images/products/rim.svg"
+    ],
+    "shortDesc": "رینگ ریخته‌گری کم‌وزن با پوشش مشکی مات مقاوم.",
+    "description": "رینگ RTX با طراحی پنج‌پره و ریخته‌گری کم‌فشار، وزن را کاهش و خنک‌کاری ترمز را بهبود می‌دهد. پوشش پودری مشکی مات در برابر نمک و رطوبت مقاوم است.",
+    "specs": [
+     {
+      "label": "قطر",
+      "value": "۱۷ اینچ"
+     },
+     {
+      "label": "فاصله پیچ",
+      "value": "۵×۱۱۴.۳"
+     },
+     {
+      "label": "رنگ",
+      "value": "مشکی مات"
+     },
+     {
+      "label": "جنس",
+      "value": "آلومینیوم A356"
+     }
+    ],
+    "badges": [
+     "پیشنهاد ویژه"
+    ],
+    "isFeatured": true,
+    "soldCount": 74,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 11,
+     "name": "RTX",
+     "slug": "rtx"
+    },
+    "category": {
+     "id": 8,
+     "name": "رینگ و لاستیک",
+     "slug": "wheels"
+    }
+   },
+   {
+    "id": 6,
+    "slug": "flowmaster-super-44-exhaust",
+    "name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+    "sku": "FLM-S44-8821",
+    "price": 7450000,
+    "comparePrice": 9000000,
+    "discountPercent": 17,
+    "stock": 7,
+    "inStock": true,
+    "rating": 4.5,
+    "reviewCount": 753,
+    "image": "/images/products/exhaust.jpg",
+    "gallery": [
+     "/images/products/exhaust.jpg"
+    ],
+    "shortDesc": "صدای عمیق و افزایش جریان گازهای خروجی با فولاد ضدزنگ.",
+    "description": "اگزوز فلوماستر سوپر ۴۴ با طراحی محفظه داخلی اختصاصی، صدای عمیق و کم‌لرزش ایجاد می‌کند و جریان گازهای خروجی را بهبود می‌دهد. بدنه فولاد ضدزنگ ۴۰۹ با جوش‌های تمام‌نفوذ.",
+    "specs": [
+     {
+      "label": "جنس",
+      "value": "فولاد ضدزنگ ۴۰۹"
+     },
+     {
+      "label": "قطر ورودی",
+      "value": "۲.۵ اینچ"
+     },
+     {
+      "label": "نوع",
+      "value": "تک‌محفظه"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۸ ماه"
+     }
+    ],
+    "badges": [
+     "جدید"
+    ],
+    "isFeatured": true,
+    "soldCount": 96,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 6,
+     "name": "Flowmaster",
+     "slug": "flowmaster"
+    },
+    "category": {
+     "id": 5,
+     "name": "اگزوز",
+     "slug": "exhaust"
+    }
+   },
+   {
+    "id": 5,
+    "slug": "philips-led-h7-ultinon",
+    "name": "لامپ LED فیلیپس H7 اولتینون",
+    "sku": "PHL-LED-H7",
+    "price": 1650000,
+    "comparePrice": 2100000,
+    "discountPercent": 21,
+    "stock": 40,
+    "inStock": true,
+    "rating": 4.6,
+    "reviewCount": 1102,
+    "image": "/images/products/led.jpg",
+    "gallery": [
+     "/images/products/led.jpg"
+    ],
+    "shortDesc": "نور سفید ۶۰۰۰ کلوین با مصرف پایین و نصب بدون تغییر سیم‌کشی.",
+    "description": "لامپ LED فیلیپس اولتینون با تراشه‌های باکیفیت و سیستم خنک‌کاری فعال، نوردهی یکنواخت و عمر طولانی دارد. الگوی نور مطابق استاندارد است تا چشم رانندگان مقابل را آزار ندهد.",
+    "specs": [
+     {
+      "label": "سوکت",
+      "value": "H7"
+     },
+     {
+      "label": "دمای رنگ",
+      "value": "۶۰۰۰ کلوین"
+     },
+     {
+      "label": "توان",
+      "value": "۲۰ وات"
+     },
+     {
+      "label": "عمر مفید",
+      "value": "۳۰۰۰ ساعت"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": true,
+    "soldCount": 512,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 8,
+     "name": "Philips",
+     "slug": "philips"
+    },
+    "category": {
+     "id": 6,
+     "name": "چراغ و روشنایی",
+     "slug": "lighting"
+    }
+   },
+   {
+    "id": 4,
+    "slug": "bilstein-b6-shock-absorber",
+    "name": "کمک فنر بیلشتاین B6",
+    "sku": "BLS-B6-4412",
+    "price": 6900000,
+    "comparePrice": 8500000,
+    "discountPercent": 19,
+    "stock": 12,
+    "inStock": true,
+    "rating": 4.7,
+    "reviewCount": 634,
+    "image": "/images/products/shock.jpg",
+    "gallery": [
+     "/images/products/shock.jpg"
+    ],
+    "shortDesc": "کمک فنر گازی با کنترل دقیق بدنه در پیچ‌ها و جاده‌های ناهموار.",
+    "description": "کمک فنر بیلشتاین B6 با فناوری گاز نیتروژن و شیرهای دقیق، تماس لاستیک با جاده را حفظ می‌کند و فرمان‌پذیری را در سرعت‌های بالا بهبود می‌دهد. مناسب جایگزینی قطعه اصلی با کیفیت بالاتر.",
+    "specs": [
+     {
+      "label": "نوع",
+      "value": "گازی مونوتوب"
+     },
+     {
+      "label": "محل نصب",
+      "value": "جلو"
+     },
+     {
+      "label": "سازگاری",
+      "value": "بدون تغییر ارتفاع"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۲۴ ماه"
+     }
+    ],
+    "badges": [
+     "پیشنهاد ویژه"
+    ],
+    "isFeatured": true,
+    "soldCount": 152,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 7,
+     "name": "Bilstein",
+     "slug": "bilstein"
+    },
+    "category": {
+     "id": 3,
+     "name": "سیستم تعلیق",
+     "slug": "suspension"
+    }
+   },
+   {
+    "id": 3,
+    "slug": "kn-air-filter-33-2456",
+    "name": "فیلتر هوای K&N مدل 33-2456",
+    "sku": "KN-33-2456",
+    "price": 3250000,
+    "comparePrice": 4100000,
+    "discountPercent": 21,
+    "stock": 22,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewCount": 961,
+    "image": "/images/products/airfilter.jpg",
+    "gallery": [
+     "/images/products/airfilter.jpg"
+    ],
+    "shortDesc": "فیلتر پنلی قابل شست‌وشو با جریان هوای بالا و گارانتی یک میلیون کیلومتر.",
+    "description": "فیلتر هوای K&N با لایه‌های روغن‌اندود شده، ذرات ریز را جدا می‌کند و در عین حال جریان هوا را افزایش می‌دهد. قابل شست‌وشو و استفاده مجدد است و برای خودروهای توربو و تنفس طبیعی مناسب است.",
+    "specs": [
+     {
+      "label": "نوع",
+      "value": "پنلی قابل شست‌وشو"
+     },
+     {
+      "label": "جنس",
+      "value": "پنبه‌ای چندلایه"
+     },
+     {
+      "label": "افزایش جریان هوا",
+      "value": "تا ۵۰٪"
+     },
+     {
+      "label": "گارانتی",
+      "value": "یک میلیون کیلومتر"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": true,
+    "soldCount": 288,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 4,
+     "name": "K&N",
+     "slug": "kn"
+    },
+    "category": {
+     "id": 2,
+     "name": "فیلترها",
+     "slug": "filters"
+    }
+   },
+   {
+    "id": 2,
+    "slug": "brembo-front-brake-pads",
+    "name": "لنت ترمز جلو برمبو",
+    "sku": "BRM-PD-0912",
+    "price": 1890000,
+    "comparePrice": 2350000,
+    "discountPercent": 20,
+    "stock": 34,
+    "inStock": true,
+    "rating": 4.8,
+    "reviewCount": 1245,
+    "image": "/images/products/pads.jpg",
+    "gallery": [
+     "/images/products/pads.jpg"
+    ],
+    "shortDesc": "لنت سرامیکی با گرد و غبار کم و ترمزگیری نرم و بی‌صدا.",
+    "description": "لنت ترمز برمبو با ترکیب سرامیکی، عملکرد یکنواخت در دماهای مختلف و گرد و غبار بسیار کم را ارائه می‌کند. صفحه پشتی با پوشش ضدزنگ و شیم‌های ضدلرزش، صدای ترمز را به حداقل می‌رساند.",
+    "specs": [
+     {
+      "label": "ترکیب",
+      "value": "سرامیکی"
+     },
+     {
+      "label": "محل نصب",
+      "value": "محور جلو"
+     },
+     {
+      "label": "تعداد در بسته",
+      "value": "۴ عدد"
+     },
+     {
+      "label": "دمای کارکرد",
+      "value": "تا ۶۵۰ درجه"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۲ ماه"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": true,
+    "soldCount": 410,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 1,
+     "name": "Brembo",
+     "slug": "brembo"
+    },
+    "category": {
+     "id": 1,
+     "name": "ترمزها",
+     "slug": "brakes"
+    }
+   },
+   {
+    "id": 1,
+    "slug": "brembo-xtra-brake-disc-front",
+    "name": "دیسک ترمز برمبو سری Xtra جلو",
+    "sku": "BRM-XT-2456",
+    "price": 4850000,
+    "comparePrice": 6200000,
+    "discountPercent": 22,
+    "stock": 18,
+    "inStock": true,
+    "rating": 4.9,
+    "reviewCount": 842,
+    "image": "/images/products/disc.jpg",
+    "gallery": [
+     "/images/products/disc.jpg"
+    ],
+    "shortDesc": "دیسک ترمز سوراخ‌دار با خنک‌کاری بالا و پایداری در ترمزهای شدید.",
+    "description": "دیسک ترمز برمبو سری Xtra با الگوی سوراخ‌کاری و شیاردار، پایداری حرارتی بالایی در رانندگی شهری و ورزشی ارائه می‌دهد. آلیاژ چدن با کربن بالا، مقاومت در برابر تاب‌برداشتن و لرزش را افزایش می‌دهد و همراه با لنت‌های استاندارد عملکردی، مسافت ترمز را کاهش می‌دهد.",
+    "specs": [
+     {
+      "label": "قطر دیسک",
+      "value": "۳۳۰ میلی‌متر"
+     },
+     {
+      "label": "ضخامت",
+      "value": "۲۸ میلی‌متر"
+     },
+     {
+      "label": "نوع",
+      "value": "سوراخ‌دار و شیاردار"
+     },
+     {
+      "label": "جنس",
+      "value": "چدن با کربن بالا"
+     },
+     {
+      "label": "محل نصب",
+      "value": "محور جلو"
+     },
+     {
+      "label": "گارانتی",
+      "value": "۱۸ ماه ضمانت اصالت"
+     }
+    ],
+    "badges": [
+     "پرفروش"
+    ],
+    "isFeatured": true,
+    "soldCount": 320,
+    "isActive": true,
+    "createdAt": "2026-12-20T15:08:00.857Z",
+    "brand": {
+     "id": 1,
+     "name": "Brembo",
+     "slug": "brembo"
+    },
+    "category": {
+     "id": 1,
+     "name": "ترمزها",
+     "slug": "brakes"
+    }
+   }
+  ],
+  "orders": [
+   {
+    "id": 1,
+    "orderNumber": "AD-14030000",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 6740000,
+    "status": "pending",
+    "paymentStatus": "unpaid",
+    "paymentMethod": "online",
+    "itemCount": 2,
+    "trackingCode": null,
+    "createdAt": "2026-12-19T15:08:00.857Z"
+   },
+   {
+    "id": 2,
+    "orderNumber": "AD-14030001",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 1965000,
+    "status": "processing",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 1,
+    "trackingCode": null,
+    "createdAt": "2026-12-17T15:08:00.857Z"
+   },
+   {
+    "id": 3,
+    "orderNumber": "AD-14030002",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 5750000,
+    "status": "shipped",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 2,
+    "trackingCode": "IR1015838",
+    "createdAt": "2026-12-14T15:08:00.857Z"
+   },
+   {
+    "id": 4,
+    "orderNumber": "AD-14030003",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 14900000,
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 1,
+    "trackingCode": "IR1023757",
+    "createdAt": "2026-12-11T15:08:00.857Z"
+   },
+   {
+    "id": 5,
+    "orderNumber": "AD-14030004",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 3345000,
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 1,
+    "trackingCode": "IR1031676",
+    "createdAt": "2026-12-08T15:08:00.857Z"
+   },
+   {
+    "id": 6,
+    "orderNumber": "AD-14030005",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 5600000,
+    "status": "cancelled",
+    "paymentStatus": "refunded",
+    "paymentMethod": "online",
+    "itemCount": 1,
+    "trackingCode": null,
+    "createdAt": "2026-12-04T15:08:00.857Z"
+   },
+   {
+    "id": 7,
+    "orderNumber": "AD-14030006",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 13800000,
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 1,
+    "trackingCode": "IR1047514",
+    "createdAt": "2026-11-29T15:08:00.857Z"
+   },
+   {
+    "id": 8,
+    "orderNumber": "AD-14030007",
+    "customerName": "کاربر نمونه",
+    "phone": "09121111111",
+    "city": "تهران",
+    "province": "تهران",
+    "total": 11720000,
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "paymentMethod": "online",
+    "itemCount": 2,
+    "trackingCode": "IR1055433",
+    "createdAt": "2026-11-24T15:08:00.857Z"
+   }
+  ],
+  "orderDetails": {
+   "1": {
+    "id": 1,
+    "order_number": "AD-14030000",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "unpaid",
+    "subtotal": "6740000",
+    "discount": "0",
+    "total": "6740000",
+    "coupon_code": null,
+    "status": "pending",
+    "tracking_code": null,
+    "created_at": "2026-12-19T15:08:00.857Z",
+    "updated_at": "2026-12-19T15:08:00.857Z",
+    "items": [
+     {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 1,
+      "name": "دیسک ترمز برمبو سری Xtra جلو",
+      "sku": "BRM-XT-2456",
+      "image": "/images/products/disc.jpg",
+      "price": "4850000",
+      "quantity": 1
+     },
+     {
+      "id": 2,
+      "order_id": 1,
+      "product_id": 2,
+      "name": "لنت ترمز جلو برمبو",
+      "sku": "BRM-PD-0912",
+      "image": "/images/products/pads.jpg",
+      "price": "1890000",
+      "quantity": 1
+     }
+    ]
+   },
+   "2": {
+    "id": 2,
+    "order_number": "AD-14030001",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "45000",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "1920000",
+    "discount": "0",
+    "total": "1965000",
+    "coupon_code": null,
+    "status": "processing",
+    "tracking_code": null,
+    "created_at": "2026-12-17T15:08:00.857Z",
+    "updated_at": "2026-12-17T15:08:00.857Z",
+    "items": [
+     {
+      "id": 3,
+      "order_id": 2,
+      "product_id": 9,
+      "name": "شمع ایریدیم NGK",
+      "sku": "NGK-IR-7789",
+      "image": "/images/products/plugs.svg",
+      "price": "480000",
+      "quantity": 4
+     }
+    ]
+   },
+   "3": {
+    "id": 3,
+    "order_number": "AD-14030002",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "5750000",
+    "discount": "0",
+    "total": "5750000",
+    "coupon_code": null,
+    "status": "shipped",
+    "tracking_code": "IR1015838",
+    "created_at": "2026-12-14T15:08:00.857Z",
+    "updated_at": "2026-12-14T15:08:00.857Z",
+    "items": [
+     {
+      "id": 4,
+      "order_id": 3,
+      "product_id": 10,
+      "name": "روغن موتور کاسترول EDGE 5W-30",
+      "sku": "CST-EDGE-530",
+      "image": "/images/products/oil.svg",
+      "price": "1250000",
+      "quantity": 2
+     },
+     {
+      "id": 5,
+      "order_id": 3,
+      "product_id": 3,
+      "name": "فیلتر هوای K&N مدل 33-2456",
+      "sku": "KN-33-2456",
+      "image": "/images/products/airfilter.jpg",
+      "price": "3250000",
+      "quantity": 1
+     }
+    ]
+   },
+   "4": {
+    "id": 4,
+    "order_number": "AD-14030003",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "14900000",
+    "discount": "0",
+    "total": "14900000",
+    "coupon_code": null,
+    "status": "delivered",
+    "tracking_code": "IR1023757",
+    "created_at": "2026-12-11T15:08:00.857Z",
+    "updated_at": "2026-12-11T15:08:00.857Z",
+    "items": [
+     {
+      "id": 6,
+      "order_id": 4,
+      "product_id": 7,
+      "name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+      "sku": "RTX-17-7635",
+      "image": "/images/products/rim.svg",
+      "price": "14900000",
+      "quantity": 1
+     }
+    ]
+   },
+   "5": {
+    "id": 5,
+    "order_number": "AD-14030004",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "45000",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "3300000",
+    "discount": "0",
+    "total": "3345000",
+    "coupon_code": null,
+    "status": "delivered",
+    "tracking_code": "IR1031676",
+    "created_at": "2026-12-08T15:08:00.857Z",
+    "updated_at": "2026-12-08T15:08:00.857Z",
+    "items": [
+     {
+      "id": 7,
+      "order_id": 5,
+      "product_id": 5,
+      "name": "لامپ LED فیلیپس H7 اولتینون",
+      "sku": "PHL-LED-H7",
+      "image": "/images/products/led.jpg",
+      "price": "1650000",
+      "quantity": 2
+     }
+    ]
+   },
+   "6": {
+    "id": 6,
+    "order_number": "AD-14030005",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "refunded",
+    "subtotal": "5600000",
+    "discount": "0",
+    "total": "5600000",
+    "coupon_code": null,
+    "status": "cancelled",
+    "tracking_code": null,
+    "created_at": "2026-12-04T15:08:00.857Z",
+    "updated_at": "2026-12-04T15:08:00.857Z",
+    "items": [
+     {
+      "id": 8,
+      "order_id": 6,
+      "product_id": 8,
+      "name": "باتری بوش ۷۴ آمپر سیلد",
+      "sku": "BSH-S4-74",
+      "image": "/images/products/battery.svg",
+      "price": "5600000",
+      "quantity": 1
+     }
+    ]
+   },
+   "7": {
+    "id": 7,
+    "order_number": "AD-14030006",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "13800000",
+    "discount": "0",
+    "total": "13800000",
+    "coupon_code": null,
+    "status": "delivered",
+    "tracking_code": "IR1047514",
+    "created_at": "2026-11-29T15:08:00.857Z",
+    "updated_at": "2026-11-29T15:08:00.857Z",
+    "items": [
+     {
+      "id": 9,
+      "order_id": 7,
+      "product_id": 4,
+      "name": "کمک فنر بیلشتاین B6",
+      "sku": "BLS-B6-4412",
+      "image": "/images/products/shock.jpg",
+      "price": "6900000",
+      "quantity": 2
+     }
+    ]
+   },
+   "8": {
+    "id": 8,
+    "order_number": "AD-14030007",
+    "user_id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "phone": "09121111111",
+    "email": "user@autodrive.ir",
+    "province": "تهران",
+    "city": "تهران",
+    "address": "خیابان ولیعصر، کوچه بهار، پلاک ۱۰",
+    "postal_code": "1234567890",
+    "note": null,
+    "shipping_method": "standard",
+    "shipping_cost": "0",
+    "payment_method": "online",
+    "payment_status": "paid",
+    "subtotal": "11720000",
+    "discount": "0",
+    "total": "11720000",
+    "coupon_code": null,
+    "status": "delivered",
+    "tracking_code": "IR1055433",
+    "created_at": "2026-11-24T15:08:00.857Z",
+    "updated_at": "2026-11-24T15:08:00.857Z",
+    "items": [
+     {
+      "id": 10,
+      "order_id": 8,
+      "product_id": 11,
+      "name": "کیت کلاچ ساکس",
+      "sku": "SCH-KIT-3200",
+      "image": "/images/products/clutch.svg",
+      "price": "9800000",
+      "quantity": 1
+     },
+     {
+      "id": 11,
+      "order_id": 8,
+      "product_id": 9,
+      "name": "شمع ایریدیم NGK",
+      "sku": "NGK-IR-7789",
+      "image": "/images/products/plugs.svg",
+      "price": "480000",
+      "quantity": 4
+     }
+    ]
+   }
+  },
+  "customers": [
+   {
+    "id": "39c1384d-2fbb-4c35-8643-d0b501d868be",
+    "first_name": "کاربر",
+    "last_name": "نمونه",
+    "email": "user@autodrive.ir",
+    "phone": "09121111111",
+    "role": "customer",
+    "is_active": true,
+    "created_at": "2026-12-20T15:08:00.857Z",
+    "orders_count": 8,
+    "spent": 51480000
+   },
+   {
+    "id": "7e4a9666-4030-426a-b722-77282afb5f7f",
+    "first_name": "مدیر",
+    "last_name": "اتو درایو",
+    "email": "admin@autodrive.ir",
+    "phone": "09120000000",
+    "role": "admin",
+    "is_active": true,
+    "created_at": "2026-12-20T15:08:00.857Z",
+    "orders_count": 0,
+    "spent": 0
+   }
+  ],
+  "categories": [
+   {
+    "id": 1,
+    "slug": "brakes",
+    "name": "ترمزها",
+    "description": "دیسک، لنت و کالیپر ترمز با استانداردهای ایمنی جهانی.",
+    "image": "/images/products/disc.jpg",
+    "icon": null,
+    "sort_order": 1,
+    "is_active": true,
+    "product_count": 3
+   },
+   {
+    "id": 2,
+    "slug": "filters",
+    "name": "فیلترها",
+    "description": "فیلتر هوا، روغن و کابین برای تنفس سالم موتور.",
+    "image": "/images/products/airfilter.jpg",
+    "icon": null,
+    "sort_order": 2,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 3,
+    "slug": "suspension",
+    "name": "سیستم تعلیق",
+    "description": "کمک فنر، فنر لول و قطعات تعلیق برای سواری پایدار.",
+    "image": "/images/products/shock.jpg",
+    "icon": null,
+    "sort_order": 3,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 4,
+    "slug": "engine",
+    "name": "قطعات موتور",
+    "description": "شمع، تسمه تایم و قطعات اصلی موتور.",
+    "image": "/images/products/plugs.svg",
+    "icon": null,
+    "sort_order": 4,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 5,
+    "slug": "exhaust",
+    "name": "اگزوز",
+    "description": "اگزوز اسپرت و منیفولد با صدای اصیل.",
+    "image": "/images/products/exhaust.jpg",
+    "icon": null,
+    "sort_order": 5,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 6,
+    "slug": "lighting",
+    "name": "چراغ و روشنایی",
+    "description": "چراغ جلو، لامپ LED و زنون با نوردهی بالا.",
+    "image": "/images/products/headlight.svg",
+    "icon": null,
+    "sort_order": 6,
+    "is_active": true,
+    "product_count": 2
+   },
+   {
+    "id": 7,
+    "slug": "battery",
+    "name": "باتری",
+    "description": "باتری‌های سیلد و AGM با گارانتی معتبر.",
+    "image": "/images/products/battery.svg",
+    "icon": null,
+    "sort_order": 7,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 8,
+    "slug": "wheels",
+    "name": "رینگ و لاستیک",
+    "description": "رینگ آلومینیومی و لاستیک‌های عملکردی.",
+    "image": "/images/products/rim.svg",
+    "icon": null,
+    "sort_order": 8,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 9,
+    "slug": "body",
+    "name": "قطعات بدنه",
+    "description": "آینه، سپر و قطعات بدنه با رنگ کارخانه.",
+    "image": "/images/products/mirror.svg",
+    "icon": null,
+    "sort_order": 9,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 10,
+    "slug": "accessories",
+    "name": "لوازم جانبی خودرو",
+    "description": "لوازم مراقبت، ابزار و تجهیزات خودرو.",
+    "image": "/images/products/accessory.svg",
+    "icon": null,
+    "sort_order": 10,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 11,
+    "slug": "drivetrain",
+    "name": "سیستم انتقال قدرت",
+    "description": "کیت کلاچ، دیسک و بلبرینگ انتقال قدرت.",
+    "image": "/images/products/clutch.svg",
+    "icon": null,
+    "sort_order": 11,
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 12,
+    "slug": "oils",
+    "name": "روغن و روانکارها",
+    "description": "روغن موتور و روانکارهای تمام‌سنتتیک.",
+    "image": "/images/products/oil.svg",
+    "icon": null,
+    "sort_order": 12,
+    "is_active": true,
+    "product_count": 1
+   }
+  ],
+  "brands": [
+   {
+    "id": 7,
+    "slug": "bilstein",
+    "name": "Bilstein",
+    "logo_text": "Bilstein",
+    "description": "کمک فنرهای عملکردی برای رانندگی دقیق.",
+    "country": "آلمان",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 2,
+    "slug": "bosch",
+    "name": "Bosch",
+    "logo_text": "Bosch",
+    "description": "تأمین‌کننده اصلی قطعات برقی و مصرفی خودرو.",
+    "country": "آلمان",
+    "is_active": true,
+    "product_count": 2
+   },
+   {
+    "id": 1,
+    "slug": "brembo",
+    "name": "Brembo",
+    "logo_text": "Brembo",
+    "description": "پیشرو جهانی در سیستم‌های ترمز عملکردی.",
+    "country": "ایتالیا",
+    "is_active": true,
+    "product_count": 3
+   },
+   {
+    "id": 9,
+    "slug": "castrol",
+    "name": "Castrol",
+    "logo_text": "Castrol",
+    "description": "روانکارهای موتوری با فرمول مسابقه‌ای.",
+    "country": "انگلستان",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 6,
+    "slug": "flowmaster",
+    "name": "Flowmaster",
+    "logo_text": "Flowmaster",
+    "description": "اگزوزهای اسپرت با آکوستیک اختصاصی.",
+    "country": "آمریکا",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 4,
+    "slug": "kn",
+    "name": "K&N",
+    "logo_text": "K&N",
+    "description": "فیلترهای هوای قابل شست‌وشو با جریان بالا.",
+    "country": "آمریکا",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 5,
+    "slug": "kyb",
+    "name": "KYB",
+    "logo_text": "KYB",
+    "description": "کمک فنر و سیستم تعلیق OEM.",
+    "country": "ژاپن",
+    "is_active": true,
+    "product_count": 0
+   },
+   {
+    "id": 3,
+    "slug": "ngk",
+    "name": "NGK",
+    "logo_text": "NGK",
+    "description": "تخصص در شمع و سنسورهای احتراق.",
+    "country": "ژاپن",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 8,
+    "slug": "philips",
+    "name": "Philips",
+    "logo_text": "Philips",
+    "description": "روشنایی خودرو با فناوری LED.",
+    "country": "هلند",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 11,
+    "slug": "rtx",
+    "name": "RTX",
+    "logo_text": "RTX",
+    "description": "رینگ‌های آلومینیومی سبک و مقاوم.",
+    "country": "کانادا",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 10,
+    "slug": "sachs",
+    "name": "Sachs",
+    "logo_text": "Sachs",
+    "description": "کلاچ و قطعات انتقال قدرت.",
+    "country": "آلمان",
+    "is_active": true,
+    "product_count": 1
+   },
+   {
+    "id": 12,
+    "slug": "valeo",
+    "name": "Valeo",
+    "logo_text": "Valeo",
+    "description": "روشنایی و سیستم‌های الکترونیکی خودرو.",
+    "country": "فرانسه",
+    "is_active": true,
+    "product_count": 2
+   }
+  ],
+  "banners": [
+   {
+    "id": 1,
+    "title": "پیشنهاد محدود زمانی",
+    "subtitle": "تا ۱۸٪ تخفیف",
+    "text": "روی قطعات عملکردی منتخب",
+    "image": "/images/banner-brakes.jpg",
+    "cta_label": "همین حالا خرید کنید",
+    "cta_link": "/shop?discounted=1",
+    "position": "promo",
+    "is_active": true,
+    "sort_order": 1
+   },
+   {
+    "id": 2,
+    "title": "برندهای برتر، کیفیت تضمین‌شده",
+    "subtitle": "قطعاتی که عملکرد خودرو را افزایش می‌دهند.",
+    "text": "بیش از ۲۰ برند معتبر جهانی در یک فروشگاه",
+    "image": "/images/banner-brands.jpg",
+    "cta_label": "مشاهده بیشتر",
+    "cta_link": "/brands",
+    "position": "promo",
+    "is_active": true,
+    "sort_order": 2
+   }
+  ],
+  "coupons": [
+   {
+    "id": 3,
+    "code": "FREESHIP50",
+    "type": "fixed",
+    "value": "500000",
+    "min_subtotal": "3000000",
+    "max_discount": null,
+    "is_active": true,
+    "expires_at": null,
+    "usage_limit": 100,
+    "used_count": 0
+   },
+   {
+    "id": 2,
+    "code": "AUTODRIVE15",
+    "type": "percent",
+    "value": "15",
+    "min_subtotal": "5000000",
+    "max_discount": "3000000",
+    "is_active": true,
+    "expires_at": null,
+    "usage_limit": 200,
+    "used_count": 0
+   },
+   {
+    "id": 1,
+    "code": "WELCOME10",
+    "type": "percent",
+    "value": "10",
+    "min_subtotal": "2000000",
+    "max_discount": "1500000",
+    "is_active": true,
+    "expires_at": null,
+    "usage_limit": 500,
+    "used_count": 0
+   }
+  ],
+  "reviews": {
+   "all": [
+    {
+     "id": 10,
+     "product_id": 10,
+     "user_id": null,
+     "author_name": "فاطمه زارعی",
+     "rating": 5,
+     "title": "اصل",
+     "comment": "بارکد و هولوگرام سالم بود. ارسال سریع.",
+     "status": "approved",
+     "created_at": "2026-12-18T15:08:00.857Z",
+     "product_name": "روغن موتور کاسترول EDGE 5W-30",
+     "product_slug": "castrol-edge-5w30-oil"
+    },
+    {
+     "id": 5,
+     "product_id": 4,
+     "user_id": null,
+     "author_name": "نگار احمدی",
+     "rating": 5,
+     "title": "سواری متحول شد",
+     "comment": "جاده‌های ناهموار کاملاً محسوس بهتر شد. ارزش خرید دارد.",
+     "status": "approved",
+     "created_at": "2026-12-17T15:08:00.857Z",
+     "product_name": "کمک فنر بیلشتاین B6",
+     "product_slug": "bilstein-b6-shock-absorber"
+    },
+    {
+     "id": 8,
+     "product_id": 7,
+     "user_id": null,
+     "author_name": "مریم حسینی",
+     "rating": 5,
+     "title": "سبک و شیک",
+     "comment": "وزنش کم است و ظاهر خودرو را کاملاً عوض کرد.",
+     "status": "approved",
+     "created_at": "2026-12-15T15:08:00.857Z",
+     "product_name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+     "product_slug": "rtx-alloy-wheel-17"
+    },
+    {
+     "id": 1,
+     "product_id": 1,
+     "user_id": null,
+     "author_name": "امیر رضایی",
+     "rating": 5,
+     "title": "کیفیت فوق‌العاده",
+     "comment": "بعد از نصب تفاوت ترمزگیری کاملاً حس می‌شود. بسته‌بندی هم سالم رسید.",
+     "status": "approved",
+     "created_at": "2026-12-14T15:08:00.857Z",
+     "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+     "product_slug": "brembo-xtra-brake-disc-front"
+    },
+    {
+     "id": 9,
+     "product_id": 9,
+     "user_id": null,
+     "author_name": "بهنام قاسمی",
+     "rating": 5,
+     "title": "استارت سریع",
+     "comment": "مصرف سوخت کمی بهتر شد و موتور نرم‌تر کار می‌کند.",
+     "status": "approved",
+     "created_at": "2026-12-12T15:08:00.857Z",
+     "product_name": "شمع ایریدیم NGK",
+     "product_slug": "ngk-iridium-spark-plug"
+    },
+    {
+     "id": 3,
+     "product_id": 2,
+     "user_id": null,
+     "author_name": "محمد کریمی",
+     "rating": 4,
+     "title": "بی‌صدا و نرم",
+     "comment": "گرد و غبار رینگ خیلی کمتر شده. فقط قیمت کمی بالاست.",
+     "status": "approved",
+     "created_at": "2026-12-11T15:08:00.857Z",
+     "product_name": "لنت ترمز جلو برمبو",
+     "product_slug": "brembo-front-brake-pads"
+    },
+    {
+     "id": 6,
+     "product_id": 5,
+     "user_id": null,
+     "author_name": "علی صادقی",
+     "rating": 4,
+     "title": "نوردهی عالی",
+     "comment": "نور سفید و یکنواخت. نصبش نیم ساعت وقت گرفت.",
+     "status": "approved",
+     "created_at": "2026-12-09T15:08:00.857Z",
+     "product_name": "لامپ LED فیلیپس H7 اولتینون",
+     "product_slug": "philips-led-h7-ultinon"
+    },
+    {
+     "id": 2,
+     "product_id": 1,
+     "user_id": null,
+     "author_name": "سارا محمدی",
+     "rating": 5,
+     "title": "اصل و با گارانتی",
+     "comment": "کد اصالت را استعلام کردم، تأیید شد. نصب در تعمیرگاه بدون مشکل انجام شد.",
+     "status": "approved",
+     "created_at": "2026-12-06T15:08:00.857Z",
+     "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+     "product_slug": "brembo-xtra-brake-disc-front"
+    },
+    {
+     "id": 7,
+     "product_id": 6,
+     "user_id": null,
+     "author_name": "رضا فرهادی",
+     "rating": 4,
+     "title": "صدای عمیق",
+     "comment": "دقیقاً همان صدایی که می‌خواستم، بدون لرزش اضافه.",
+     "status": "approved",
+     "created_at": "2026-12-03T15:08:00.857Z",
+     "product_name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+     "product_slug": "flowmaster-super-44-exhaust"
+    },
+    {
+     "id": 4,
+     "product_id": 3,
+     "user_id": null,
+     "author_name": "حسین نوری",
+     "rating": 5,
+     "title": "بهترین فیلتر",
+     "comment": "شست‌وشو راحت است و صدای موتور کمی بهتر شد.",
+     "status": "approved",
+     "created_at": "2026-11-29T15:08:00.857Z",
+     "product_name": "فیلتر هوای K&N مدل 33-2456",
+     "product_slug": "kn-air-filter-33-2456"
+    },
+    {
+     "id": 11,
+     "product_id": 8,
+     "user_id": null,
+     "author_name": "کیوان مرادی",
+     "rating": 4,
+     "title": "راه‌اندازی قوی",
+     "comment": "در سرما هم بی‌مشکل استارت می‌زند.",
+     "status": "approved",
+     "created_at": "2026-11-25T15:08:00.857Z",
+     "product_name": "باتری بوش ۷۴ آمپر سیلد",
+     "product_slug": "bosch-s4-battery-74ah"
+    },
+    {
+     "id": 12,
+     "product_id": 11,
+     "user_id": null,
+     "author_name": "سعید ابراهیمی",
+     "rating": 4,
+     "title": "کیت کامل",
+     "comment": "همه قطعات داخل جعبه بود و کلاچ نرم گرفته می‌شود.",
+     "status": "approved",
+     "created_at": "2026-11-20T15:08:00.857Z",
+     "product_name": "کیت کلاچ ساکس",
+     "product_slug": "sachs-clutch-kit"
+    }
+   ],
+   "pending": [],
+   "approved": [
+    {
+     "id": 10,
+     "product_id": 10,
+     "user_id": null,
+     "author_name": "فاطمه زارعی",
+     "rating": 5,
+     "title": "اصل",
+     "comment": "بارکد و هولوگرام سالم بود. ارسال سریع.",
+     "status": "approved",
+     "created_at": "2026-12-18T15:08:00.857Z",
+     "product_name": "روغن موتور کاسترول EDGE 5W-30",
+     "product_slug": "castrol-edge-5w30-oil"
+    },
+    {
+     "id": 5,
+     "product_id": 4,
+     "user_id": null,
+     "author_name": "نگار احمدی",
+     "rating": 5,
+     "title": "سواری متحول شد",
+     "comment": "جاده‌های ناهموار کاملاً محسوس بهتر شد. ارزش خرید دارد.",
+     "status": "approved",
+     "created_at": "2026-12-17T15:08:00.857Z",
+     "product_name": "کمک فنر بیلشتاین B6",
+     "product_slug": "bilstein-b6-shock-absorber"
+    },
+    {
+     "id": 8,
+     "product_id": 7,
+     "user_id": null,
+     "author_name": "مریم حسینی",
+     "rating": 5,
+     "title": "سبک و شیک",
+     "comment": "وزنش کم است و ظاهر خودرو را کاملاً عوض کرد.",
+     "status": "approved",
+     "created_at": "2026-12-15T15:08:00.857Z",
+     "product_name": "رینگ آلومینیومی RTX ۱۷ اینچ",
+     "product_slug": "rtx-alloy-wheel-17"
+    },
+    {
+     "id": 1,
+     "product_id": 1,
+     "user_id": null,
+     "author_name": "امیر رضایی",
+     "rating": 5,
+     "title": "کیفیت فوق‌العاده",
+     "comment": "بعد از نصب تفاوت ترمزگیری کاملاً حس می‌شود. بسته‌بندی هم سالم رسید.",
+     "status": "approved",
+     "created_at": "2026-12-14T15:08:00.857Z",
+     "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+     "product_slug": "brembo-xtra-brake-disc-front"
+    },
+    {
+     "id": 9,
+     "product_id": 9,
+     "user_id": null,
+     "author_name": "بهنام قاسمی",
+     "rating": 5,
+     "title": "استارت سریع",
+     "comment": "مصرف سوخت کمی بهتر شد و موتور نرم‌تر کار می‌کند.",
+     "status": "approved",
+     "created_at": "2026-12-12T15:08:00.857Z",
+     "product_name": "شمع ایریدیم NGK",
+     "product_slug": "ngk-iridium-spark-plug"
+    },
+    {
+     "id": 3,
+     "product_id": 2,
+     "user_id": null,
+     "author_name": "محمد کریمی",
+     "rating": 4,
+     "title": "بی‌صدا و نرم",
+     "comment": "گرد و غبار رینگ خیلی کمتر شده. فقط قیمت کمی بالاست.",
+     "status": "approved",
+     "created_at": "2026-12-11T15:08:00.857Z",
+     "product_name": "لنت ترمز جلو برمبو",
+     "product_slug": "brembo-front-brake-pads"
+    },
+    {
+     "id": 6,
+     "product_id": 5,
+     "user_id": null,
+     "author_name": "علی صادقی",
+     "rating": 4,
+     "title": "نوردهی عالی",
+     "comment": "نور سفید و یکنواخت. نصبش نیم ساعت وقت گرفت.",
+     "status": "approved",
+     "created_at": "2026-12-09T15:08:00.857Z",
+     "product_name": "لامپ LED فیلیپس H7 اولتینون",
+     "product_slug": "philips-led-h7-ultinon"
+    },
+    {
+     "id": 2,
+     "product_id": 1,
+     "user_id": null,
+     "author_name": "سارا محمدی",
+     "rating": 5,
+     "title": "اصل و با گارانتی",
+     "comment": "کد اصالت را استعلام کردم، تأیید شد. نصب در تعمیرگاه بدون مشکل انجام شد.",
+     "status": "approved",
+     "created_at": "2026-12-06T15:08:00.857Z",
+     "product_name": "دیسک ترمز برمبو سری Xtra جلو",
+     "product_slug": "brembo-xtra-brake-disc-front"
+    },
+    {
+     "id": 7,
+     "product_id": 6,
+     "user_id": null,
+     "author_name": "رضا فرهادی",
+     "rating": 4,
+     "title": "صدای عمیق",
+     "comment": "دقیقاً همان صدایی که می‌خواستم، بدون لرزش اضافه.",
+     "status": "approved",
+     "created_at": "2026-12-03T15:08:00.857Z",
+     "product_name": "اگزوز اسپرت فلوماستر سوپر ۴۴",
+     "product_slug": "flowmaster-super-44-exhaust"
+    },
+    {
+     "id": 4,
+     "product_id": 3,
+     "user_id": null,
+     "author_name": "حسین نوری",
+     "rating": 5,
+     "title": "بهترین فیلتر",
+     "comment": "شست‌وشو راحت است و صدای موتور کمی بهتر شد.",
+     "status": "approved",
+     "created_at": "2026-11-29T15:08:00.857Z",
+     "product_name": "فیلتر هوای K&N مدل 33-2456",
+     "product_slug": "kn-air-filter-33-2456"
+    },
+    {
+     "id": 11,
+     "product_id": 8,
+     "user_id": null,
+     "author_name": "کیوان مرادی",
+     "rating": 4,
+     "title": "راه‌اندازی قوی",
+     "comment": "در سرما هم بی‌مشکل استارت می‌زند.",
+     "status": "approved",
+     "created_at": "2026-11-25T15:08:00.857Z",
+     "product_name": "باتری بوش ۷۴ آمپر سیلد",
+     "product_slug": "bosch-s4-battery-74ah"
+    },
+    {
+     "id": 12,
+     "product_id": 11,
+     "user_id": null,
+     "author_name": "سعید ابراهیمی",
+     "rating": 4,
+     "title": "کیت کامل",
+     "comment": "همه قطعات داخل جعبه بود و کلاچ نرم گرفته می‌شود.",
+     "status": "approved",
+     "created_at": "2026-11-20T15:08:00.857Z",
+     "product_name": "کیت کلاچ ساکس",
+     "product_slug": "sachs-clutch-kit"
+    }
+   ],
+   "rejected": []
+  },
+  "newsletter": [],
+  "messages": [],
+  "settings": {
+   "store_name": "اتو درایو",
+   "store_name_en": "AUTO DRIVE",
+   "tagline": "عملکرد بهتر، رانندگی بهتر",
+   "phone": "۰۲۱-۹۱۰۰۲۲۳۳",
+   "mobile": "۰۹۱۲۳۴۵۶۷۸۹",
+   "email": "support@autodrive.ir",
+   "address": "تهران، بزرگراه شهید همت، مجتمع تجاری خودرو، پلاک ۱۲",
+   "work_hours": "شنبه تا پنجشنبه ۹ تا ۱۸",
+   "free_shipping_threshold": 5000000,
+   "shipping_cost": 45000,
+   "express_shipping_cost": 120000,
+   "instagram": "https://instagram.com/autodrive",
+   "telegram": "https://t.me/autodrive",
+   "whatsapp": "https://wa.me/989123456789",
+   "announcement": [
+    "ارسال رایگان برای سفارش‌های بالای ۵ میلیون تومان",
+    "تخفیف ویژه اولین خرید با کد WELCOME10",
+    "ضمانت بازگشت کالا تا ۳۰ روز"
+   ]
+  }
+ }
+}

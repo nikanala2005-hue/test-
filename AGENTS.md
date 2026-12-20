@@ -67,6 +67,28 @@ orders, which is what makes the admin dashboard charts and revenue stats non-emp
 * Admin: sign in as the seeded admin, then `/admin`, `/admin/products`, `/admin/orders`
 * Mobile: the storefront switches to a 2-column product grid and a drawer menu under 720px
 
+## Static demo package (plain HTML export)
+
+`apps/web/scripts/export-static.mjs` builds an upload-ready static copy of the store:
+one `.html` file per route, `assets/js|css|img|fonts`, relative paths, no Node on the
+host. It is a separate build — the normal dev/prod app is untouched.
+
+* `docker compose -f docker-compose.base44.yml exec -T web node scripts/snapshot-data.mjs`
+  refreshes `apps/web/static-data/demo-data.json` from the running API (stack must be up).
+  Commit that file: the export reads it instead of the database.
+* `docker compose -f docker-compose.base44.yml exec -T web node scripts/export-static.mjs`
+  writes `apps/web/dist-static/site/` and `apps/web/dist-static/autodrive-static-demo.zip`
+  (both git-ignored).
+* `vite.static.config.js` aliases `react-router-dom` to `src/static/router-static.jsx`
+  (memory router seeded from `window.__STATIC_ROUTE__`, links render `.html` hrefs) and
+  emits a single classic IIFE script, so the package also runs from `file://`.
+  It forces `NODE_ENV=production`; the dev container exports `development`, which would
+  otherwise ship the dev JSX runtime into the bundle.
+* `src/static/api-static.js` answers every `api.*` call from the snapshot plus
+  localStorage (cart, wishlist, session, new orders). `src/lib/api.js` delegates to it
+  only when `window.__AUTODRIVE_STATIC__` is set.
+* Demo accounts in the package are the seeded ones above; the admin panel is read-only.
+
 ## Sandbox-only configuration
 
 `apps/web/vite.config.js` relaxes Vite's host check **only** when
