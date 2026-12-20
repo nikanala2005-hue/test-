@@ -1,0 +1,62 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: on-failure
+    environment:
+      POSTGRES_USER: papernest
+      POSTGRES_PASSWORD: papernest_dev
+      POSTGRES_DB: papernest
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U papernest -d papernest"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    image: node:22-bookworm
+    restart: on-failure
+    working_dir: /workspace
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./.env.base44-defaults
+      - /run/base44/app.env
+    environment:
+      DATABASE_URL: postgresql://papernest:papernest_dev@db:5432/papernest?schema=public
+      NEXT_TELEMETRY_DISABLED: "1"
+      WATCHPACK_POLLING: "true"
+      CHOKIDAR_USEPOLLING: "true"
+      BASE44_PREVIEW_MODE: ${BASE44_PREVIEW_MODE:-}
+      BASE44_PUBLIC_HOST_SUFFIX: ${BASE44_PUBLIC_HOST_SUFFIX:-}
+      BASE44_SANDBOX_HOST_DOMAIN: ${BASE44_SANDBOX_HOST_DOMAIN:-}
+    volumes:
+      - ${BASE44_PROJECT_ROOT:-.}:/workspace
+      - node_modules:/workspace/node_modules
+      - next_cache:/workspace/.next
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        npx prisma db push --skip-generate
+        npx prisma generate
+        node prisma/seed.mjs
+        exec npm run dev
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - node -e "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 10s
+      retries: 6
+      start_period: 240s
+
+volumes:
+  pgdata:
+  node_modules:
+  next_cache:

@@ -1,0 +1,23 @@
+{
+  "previewPort": 3000,
+  "healthPath": "/",
+  "startCommand": "docker compose -f docker-compose.base44.yml up -d",
+  "secrets": [
+    {
+      "name": "AUTH_SECRET",
+      "description": "کلید امضای نشست کاربران (JWT). برای محیط واقعی مقدار امن اختصاصی تعیین کنید.",
+      "requiredAtBoot": true,
+      "generatedForDevelopment": true
+    },
+    {
+      "name": "SEED_ADMIN_EMAIL",
+      "description": "ایمیل حساب مدیر که هنگام seed ساخته می‌شود (پیش‌فرض: admin@papernest.ir).",
+      "requiredAtBoot": false
+    },
+    {
+      "name": "SEED_ADMIN_PASSWORD",
+      "description": "رمز عبور حساب مدیر برای seed (پیش‌فرض توسعه: PaperNest@1404). پیش از انتشار تغییر دهید.",
+      "requiredAtBoot": false
+    }
+  ]
+}

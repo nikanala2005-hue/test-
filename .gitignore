@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+build
+.env
+.env.local
+.env*.local
+!.env.base44-defaults
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+/public/uploads
+npm-debug.log*
