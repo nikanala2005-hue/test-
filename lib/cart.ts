@@ -82,7 +82,7 @@ export async function getCartSummary(): Promise<CartSummary> {
         productId: i.productId,
         slug: i.product.slug,
         name: i.product.name,
-        image: i.product.images[0]?.url || "/images/products/notebooks.svg",
+        image: i.product.images[0]?.url || "/images/products/notebooks.jpg",
         variant: i.variant,
         quantity: i.quantity,
         unitPrice,

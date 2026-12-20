@@ -27,7 +27,7 @@ export function toCard(p: any): ProductCardData {
     reviewCount: p.reviewCount,
     badge: p.badge ?? null,
     stock: p.stock,
-    image: p.images?.[0]?.url || "/images/products/notebooks.svg",
+    image: p.images?.[0]?.url || "/images/products/notebooks.jpg",
     categoryName: p.category?.name,
     isBestSeller: p.isBestSeller,
   };

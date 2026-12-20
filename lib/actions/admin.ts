@@ -115,7 +115,7 @@ export async function saveProductAction(_prev: AdminState, formData: FormData): 
         data: {
           ...payload,
           images: {
-            create: (images.length ? images : ["/images/products/notebooks.svg"]).map((url, i) => ({
+            create: (images.length ? images : ["/images/products/notebooks.jpg"]).map((url, i) => ({
               url,
               alt: data.name,
               sortOrder: i,
@@ -329,7 +329,7 @@ export async function saveBlogPostAction(_prev: AdminState, formData: FormData):
     slug,
     excerpt,
     content,
-    image: image || "/images/products/notebooks.svg",
+    image: image || "/images/products/notebooks.jpg",
     categoryId,
     isPublished: formData.get("isPublished") === "on",
     readMinutes: Math.max(2, Math.round(content.length / 900)),

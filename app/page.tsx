@@ -78,7 +78,7 @@ export default async function HomePage() {
       title: COLLECTION_TITLES[c.slug].title,
       subtitle: COLLECTION_TITLES[c.slug].subtitle,
       href: `/products?category=${c.slug}`,
-      image: c.image || "/images/products/notebooks.svg",
+      image: c.image || "/images/products/notebooks.jpg",
     }));
 
   const jsonLd = {

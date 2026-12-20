@@ -34,7 +34,7 @@ export async function GET(request: Request) {
       name: p.name,
       slug: p.slug,
       price: p.price,
-      image: p.images[0]?.url || "/images/products/notebooks.svg",
+      image: p.images[0]?.url || "/images/products/notebooks.jpg",
     })),
     categories,
     brands,

@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, Expand, X, ZoomIn } from "lucide-react";
 type Img = { url: string; alt: string };
 
 export function ProductGallery({ images }: { images: Img[] }) {
-  const list = images.length ? images : [{ url: "/images/products/notebooks.svg", alt: "محصول" }];
+  const list = images.length ? images : [{ url: "/images/products/notebooks.jpg", alt: "محصول" }];
   const [active, setActive] = useState(0);
   const [zoom, setZoom] = useState(false);
   const [lightbox, setLightbox] = useState(false);

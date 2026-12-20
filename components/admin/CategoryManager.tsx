@@ -74,7 +74,7 @@ export function CategoryManager({ categories }: { categories: Category[] }) {
           </div>
           <label className="block">
             <span className="label">تصویر (نشانی)</span>
-            <input name="image" defaultValue={editing?.image ?? ""} dir="ltr" className="input" placeholder="/images/products/notebooks.svg" />
+            <input name="image" defaultValue={editing?.image ?? ""} dir="ltr" className="input" placeholder="/images/products/notebooks.jpg" />
           </label>
           <label className="block">
             <span className="label">توضیح کوتاه</span>

@@ -191,7 +191,7 @@ export function ProductForm({
               onChange={(e) => setUrlInput(e.target.value)}
               dir="ltr"
               className="input"
-              placeholder="/images/products/notebooks.svg"
+              placeholder="/images/products/notebooks.jpg"
             />
           </label>
           <button type="button" onClick={addUrl} className="btn-outline px-4 py-2.5 text-xs">

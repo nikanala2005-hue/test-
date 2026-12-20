@@ -9,7 +9,8 @@ Non-obvious things a future session needs; manifests and README cover the rest.
 - Use the **full** `node:22-bookworm` image, not `-slim`: Prisma's schema engine needs OpenSSL, and the slim image
   fails `db push` with "Schema engine error" / "failed to detect libssl".
 - `prisma/seed.mjs` is idempotent (`upsert` with `update: {}`), so admin edits survive restarts. Product/category
-  image paths are seeded as `*.svg` under `public/images/**`.
+  image paths are seeded as `*.jpg` photos under `public/images/**` (Unsplash licence, downloaded at 1000×1000
+  for products and 1200×825 / 1400×960 for hero slides and promo banners).
 - Node dependencies live in the `node_modules` named volume and `.next` in `next_cache`; the source is bind-mounted.
 - Type check inside the container: `docker compose ... exec -T web npx tsc --noEmit`. Ignore stale errors coming
   from `.next/types/validator.ts` (regenerated when the dev server compiles the route).

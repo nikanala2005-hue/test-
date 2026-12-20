@@ -254,7 +254,7 @@ export default async function ProductPage({ params }: Props) {
           slug: product.slug,
           name: product.name,
           price: product.price,
-          image: product.images[0]?.url ?? "/images/products/notebooks.svg",
+          image: product.images[0]?.url ?? "/images/products/notebooks.jpg",
         }}
       />
     </div>

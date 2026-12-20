@@ -138,7 +138,7 @@ export function HeroSlidesManager({ slides }: { slides: HeroSlide[] }) {
               required
               dir="ltr"
               className="input"
-              placeholder="/images/hero/slide.svg"
+              placeholder="/images/hero/slide.jpg"
             />
           </label>
           <label className="block">
