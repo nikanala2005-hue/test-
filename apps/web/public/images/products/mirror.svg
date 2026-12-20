@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="آینه بغل خودرو">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#e8e8e8"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a4a4a"/><stop offset="0.45" stop-color="#1f1f1f"/><stop offset="1" stop-color="#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4f8"/><stop offset="0.5" stop-color="#c3d3dd"/><stop offset="1" stop-color="#8fa3b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g opacity="0.5" stroke="#dcdcdc" stroke-width="1">
+    <path d="M0 150h600M0 300h600M0 450h600M150 0v600M300 0v600M450 0v600"/>
+  </g>
+  <ellipse cx="300" cy="474" rx="170" ry="22" fill="#000" opacity="0.10"/>
+  <path d="M150 246c0-42 34-76 76-76h140c44 0 80 36 80 80v56c0 44-36 80-80 80H232c-46 0-82-36-82-82z" fill="url(#shell)"/>
+  <path d="M150 246c0-42 34-76 76-76h140c44 0 80 36 80 80v56c0 44-36 80-80 80H232c-46 0-82-36-82-82z" fill="none" stroke="#000" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M186 240c0-30 24-54 54-54h108c32 0 58 26 58 58v44c0 32-26 58-58 58H240c-32 0-58-26-58-58z" fill="url(#glass)"/>
+  <path d="M196 268c0-26 20-46 46-46h96" stroke="#ffffff" stroke-opacity="0.7" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M300 386v54" stroke="#2b2b2b" stroke-width="22"/>
+  <path d="M256 440h96c18 0 32 14 32 32v10H224v-10c0-18 14-32 32-32z" fill="#242424"/>
+  <path d="M214 352c-4 26 8 44 30 50" stroke="#D71920" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <circle cx="420" cy="300" r="10" fill="#5a5a5a"/>
+</svg>

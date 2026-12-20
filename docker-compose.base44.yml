@@ -1,0 +1,104 @@
+name: autodrive
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: autodrive
+      POSTGRES_PASSWORD: autodrive
+      POSTGRES_DB: autodrive
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U autodrive -d autodrive"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    restart: on-failure
+
+  # One-shot: installs API deps, applies schema and seeds the catalogue.
+  setup:
+    image: node:22-alpine
+    working_dir: /app/apps/api
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        node db/migrate.js
+        node db/seed.js
+    environment:
+      DATABASE_URL: postgres://autodrive:autodrive@db:5432/autodrive
+    volumes:
+      - "${BASE44_PROJECT_ROOT}:/app"
+      - api_modules:/app/apps/api/node_modules
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    image: node:22-alpine
+    working_dir: /app/apps/api
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        exec node --watch src/index.js
+    environment:
+      NODE_ENV: development
+      PORT: "8000"
+      DATABASE_URL: postgres://autodrive:autodrive@db:5432/autodrive
+      BASE44_PREVIEW_MODE: ${BASE44_PREVIEW_MODE:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - "${BASE44_PROJECT_ROOT}:/app"
+      - api_modules:/app/apps/api/node_modules
+    depends_on:
+      db:
+        condition: service_healthy
+      setup:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8000/api/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: on-failure
+
+  web:
+    image: node:22-alpine
+    working_dir: /app/apps/web
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        exec npx vite --host 0.0.0.0 --port 5173
+    environment:
+      NODE_ENV: development
+      BASE44_PREVIEW_MODE: ${BASE44_PREVIEW_MODE:-}
+      VITE_API_PROXY_TARGET: http://api:8000
+      __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS: ${BASE44_SANDBOX_HOST_DOMAIN}
+    ports:
+      - "3000:5173"
+    volumes:
+      - "${BASE44_PROJECT_ROOT}:/app"
+      - web_modules:/app/apps/web/node_modules
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:5173/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: on-failure
+
+volumes:
+  pgdata:
+  api_modules:
+  web_modules:
