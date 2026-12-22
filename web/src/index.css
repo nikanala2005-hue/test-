@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-feature-settings: 'ss01';
+  }
+
+  ::selection {
+    @apply bg-lime/35 text-ink;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-lime ring-offset-2 ring-offset-white;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-10;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-[6px] text-[13px] font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-ink px-6 py-3 text-white hover:bg-ink2 active:scale-[0.98];
+  }
+
+  .btn-outline {
+    @apply btn border border-line bg-white px-6 py-3 text-ink hover:border-ink;
+  }
+
+  .btn-lime {
+    @apply btn bg-lime px-6 py-3 text-ink hover:bg-lime-dark;
+  }
+
+  .btn-ghost {
+    @apply btn px-4 py-2 text-ink hover:bg-cloud;
+  }
+
+  .field {
+    @apply w-full rounded-[6px] border border-line bg-white px-3.5 py-2.5 text-[13px] text-ink placeholder:text-muted/70 focus:border-ink focus:outline-none;
+  }
+
+  .label {
+    @apply mb-1.5 block text-[12px] font-medium text-ink;
+  }
+
+  .card {
+    @apply rounded-lg border border-line bg-white;
+  }
+
+  .section-title {
+    @apply text-[20px] font-extrabold tracking-tight text-ink sm:text-[22px];
+  }
+
+  .muted-link {
+    @apply text-[12px] font-medium text-muted transition-colors hover:text-ink;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.6s ease-out,
+      transform 0.6s ease-out;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,88 @@
+name: stride
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: stride
+      POSTGRES_PASSWORD: stride_dev_pw
+      POSTGRES_DB: stride
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stride -d stride"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    restart: on-failure
+
+  api:
+    image: node:22-bookworm-slim
+    working_dir: /app/server
+    volumes:
+      - "${BASE44_PROJECT_ROOT}:/app"
+      - api_node_modules:/app/server/node_modules
+    environment:
+      NODE_ENV: development
+      PORT: "4000"
+      DATABASE_URL: postgres://stride:stride_dev_pw@db:5432/stride
+      BASE44_PREVIEW_MODE: ${BASE44_PREVIEW_MODE:-}
+    env_file:
+      - /run/base44/app.env
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        node src/migrate.js
+        exec node --watch src/index.js
+    ports:
+      - "4000:4000"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - node -e "fetch('http://127.0.0.1:4000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 40s
+    restart: on-failure
+
+  web:
+    image: node:22-bookworm-slim
+    working_dir: /app/web
+    volumes:
+      - "${BASE44_PROJECT_ROOT}:/app"
+      - web_node_modules:/app/web/node_modules
+    environment:
+      BASE44_PREVIEW_MODE: ${BASE44_PREVIEW_MODE:-}
+      BASE44_PUBLIC_HOST_SUFFIX: ${BASE44_PUBLIC_HOST_SUFFIX:-}
+      BASE44_SANDBOX_HOST_DOMAIN: ${BASE44_SANDBOX_HOST_DOMAIN:-}
+    command:
+      - sh
+      - -ec
+      - |
+        npm install --no-audit --no-fund
+        exec npm run dev -- --host 0.0.0.0 --port 3000
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - node -e "fetch('http://127.0.0.1:3000/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+    restart: on-failure
+
+volumes:
+  db_data:
+  api_node_modules:
+  web_node_modules:

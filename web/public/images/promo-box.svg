@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460" role="img" aria-label="جعبه کفش STRIDE">
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141414"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="300" cy="392" rx="215" ry="34" fill="url(#shadow)"/>
+
+  <!-- box body -->
+  <g>
+    <path d="M120 300 L300 232 L480 300 L480 372 L300 440 L120 372 Z" fill="url(#front)"/>
+    <path d="M120 300 L300 232 L480 300 L300 368 Z" fill="url(#lid)"/>
+    <path d="M300 368 L480 300 L480 372 L300 440 Z" fill="url(#side)"/>
+  </g>
+
+  <!-- lime accent stripe on the lid edge -->
+  <path d="M120 300 L300 232 L480 300" fill="none" stroke="#A5C900" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- wordmark on the front-left face -->
+  <g transform="translate(300 404) scale(0.72) translate(-300 -404)">
+    <text x="300" y="386" text-anchor="middle" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="7">STRIDE</text>
+    <text x="300" y="410" text-anchor="middle" fill="#A5C900" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="7">SNEAKERS</text>
+  </g>
+
+  <!-- tissue paper peeking out -->
+  <path d="M300 368 C 250 340, 210 344, 168 322 L 196 310 C 236 330, 272 336, 300 352 Z" fill="#f4f4f2" opacity="0.9"/>
+  <path d="M300 368 C 350 340, 396 344, 432 322 L 406 310 C 366 330, 330 336, 300 352 Z" fill="#e8e8e4" opacity="0.85"/>
+</svg>
